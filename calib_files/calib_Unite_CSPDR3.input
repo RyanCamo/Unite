@@ -1,0 +1,29 @@
+SN_SED: Hsiao07.dat
+BD17_SED:  bd_17d4708_stisnic_007.dat
+
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+FILTPATH:   $Unite/SALT3/filters/CSP_TAMU/
+
+#                                                  BD17 natural mags | Unite offsets
+SURVEY: CSP
+FILTER: CSP-u  u_tel_ccd_atm_ext_1.2.dat           10.518
+FILTER: CSP-g  g_tel_ccd_atm_ext_1.2.dat            9.644+0.0025
+FILTER: CSP-r  r_tel_ccd_atm_ext_1.2.dat            9.352-0.0026
+FILTER: CSP-i  i_tel_ccd_atm_ext_1.2.dat            9.250-0.0171
+FILTER: CSP-B  B_tel_ccd_atm_ext_1.2.dat+50         9.896-0.0056
+FILTER: CSP-V  V_LC9844_tel_ccd_atm_ext_1.2.dat+-50 9.494-0.0127  # V for snoopy
+FILTER: CSP-o  V_LC3009_tel_ccd_atm_ext_1.2.dat     9.488-0.0101  # V1
+FILTER: CSP-m  V_LC3014_tel_ccd_atm_ext_1.2.dat     9.492+0.0028  # V0
+FILTER: CSP-n  V_LC9844_tel_ccd_atm_ext_1.2.dat     9.494+0.0042  # V
+FILTER: CSP-Y  Y_SWO_TAM_scan_atm.dat               8.632
+FILTER: CSP-y  Y_DUP_TAM_scan_atm.dat               8.620  # Ydw
+FILTER: CSP-J  Jrc1_SWO_TAM_scan_atm.dat            8.409
+FILTER: CSP-j  Jrc2_SWO_TAM_scan_atm.dat            8.418  # Jrc2
+FILTER: CSP-H  H_SWO_TAM_scan_atm.dat               8.123
+FILTER: CSP-h  H_DUP_TAM_scan_atm.dat               8.123  # Hdw
+
+
+LAMBDA_RANGE: 2100 20000  # for SN templates
+
+OUTFILE: calib_Unite_CSPDR3.fits

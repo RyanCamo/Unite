@@ -1,0 +1,36 @@
+SURVEY:   SWIFT
+SNID:     2005mz
+IAUC:     2005mz
+SNTYPE:   1
+RA:       49.957830  # deg
+DEC:      41.505170  # deg
+FILTERS:  BUV
+FAKE:     0  # data 
+MWEBV:    0.1401 +- 0.0070  # MW E(B-V) 
+PEAKMJD:  53747.199     # estimate for LC fit codes
+
+REDSHIFT_HELIO:   0.017560 +- 0.000037  # Helio 
+REDSHIFT_FINAL:   0.017022 +- 0.000037  # CMB (no VPEC corr) 
+VPEC:               322.06 +- 250.00      # v_pec correction
+
+HOSTGAL_NMATCH:      1  
+HOSTGAL_NMATCH2:     1  
+HOSTGAL_OBJID:       0     
+HOSTGAL_FLAG:        0  
+HOSTGAL_CONFUSION:  -99.000  
+HOSTGAL_LOGMASS:     8.537 +- 0.016   # log10(Mgal/Msolar)
+HOSTGAL_LOGsSFR:     -8.833e+00 +- 0.000e+00  # specific SFR
+
+
+
+# ============================================ 
+# TEXT LIGHT CURVE OUTPUT: 
+#
+NOBS: 3 
+NVAR: 7 
+VARLIST: MJD BAND FIELD FLUXCAL FLUXCALERR MAG MAGERR 
+OBS:  53747.2000  UVOT-U  VOID  7.97260e+03  6.5353e+02  17.746  0.089
+OBS:  53747.2000  UVOT-B  VOID  1.33906e+04  8.6332e+02  17.183  0.070
+OBS:  53747.2000  UVOT-V  VOID  2.34855e+04  1.6439e+03  16.573  0.076
+END_PHOTOMETRY: 
+

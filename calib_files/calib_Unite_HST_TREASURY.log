@@ -1,0 +1,119 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_HST_TREASURY.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=2->2)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/ZPOFF.DAT => no ZP offsets. 
+    ( 1) F110W_NIC2-0  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F110W_NIC2.dat 
+    ( 2) F160W_NIC2-1  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F160W_NIC2.dat 
+    ( 3) F606W_ACS-2  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F606W_ACS.dat 
+    ( 4) F675W_WFPC2-3  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F675W_WFPC2.dat 
+    ( 5) F775W_ACS-4  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F775W_ACS.dat 
+    ( 6) F814W_WFPC2-5  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F814W_WFPC2.dat 
+    ( 7) F850LP_ACS-6  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F850LP_ACS.dat 
+	 NPRIMARY:          2 
+	 SN Ia templates:   Hsiao07.extrap.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from    300 to  40000 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_HST_TREASURY.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F110W_NIC2.dat 
+	 Filter-01 F110W_NIC2-0 : 1677 values from  7610 to 15990 A, <lam>=11402 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F160W_NIC2.dat 
+	 Filter-02 F160W_NIC2-1 : 1607 values from 11980 to 20010 A, <lam>=16103 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F606W_ACS.dat 
+	 Filter-03 F606W_ACS-2 : 552 values from  4560 to  7315 A, <lam>= 5956 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F675W_WFPC2.dat 
+	 Filter-04 F675W_WFPC2-3 : 439 values from  5840 to  8030 A, <lam>= 6714 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F775W_ACS.dat 
+	 Filter-05 F775W_ACS-4 : 459 values from  6500 to  8790 A, <lam>= 7705 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F814W_WFPC2.dat 
+	 Filter-06 F814W_WFPC2-5 : 921 values from  5980 to 10580 A, <lam>= 8174 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_GOODS/F850LP_ACS.dat 
+	 Filter-07 F850LP_ACS-6 : 656 values from  7725 to 11000 A, <lam>= 9072 
+
+ Global wave range of all filters: 4560 to 20010 A 
+ Final wavelength storage range: 4560 to 20010 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.extrap.dat 
+  Finished reading Hsiao07.extrap.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 2471 lambda bins with binsize = 10.00 A . 
+  Spectra stored between    300 and  25000 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=2) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3587 lambda bins from 1000 to 19992 A  
+   Re-bin AB to uniform (10 A) lambda bins from 4560 to 20010 A
+	 Flam(AB,LAM=4560.0) = 5.235004e-09 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+        F110W_NIC2-0 (    AB)   2.384e+05  -0.0000  -0.0680  -0.0680  
+        F160W_NIC2-1 (    AB)   2.100e+05  -0.0000  -0.0230  -0.0230  
+         F606W_ACS-2 (    AB)   8.691e+05   0.0000   0.0000   0.0000  
+       F675W_WFPC2-3 (    AB)   1.815e+05   0.0000   0.0000   0.0000  
+         F775W_ACS-4 (    AB)   4.039e+05   0.0000   0.0000   0.0000  
+       F814W_WFPC2-5 (    AB)   1.761e+05   0.0000   0.0000   0.0000  
+        F850LP_ACS-6 (    AB)   1.947e+05   0.0000   0.0000   0.0000  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   F110W_NIC2-0         (    AB)   0.9707    0.9229
+SNMAG:   F160W_NIC2-1         (    AB)   1.6291    0.5921
+SNMAG:   F606W_ACS-2          (    AB)   0.1377    0.6198
+SNMAG:   F675W_WFPC2-3        (    AB)   0.3324    0.6632
+SNMAG:   F775W_ACS-4          (    AB)   0.7474    0.7241
+SNMAG:   F814W_WFPC2-5        (    AB)   0.7155    0.5661
+SNMAG:   F850LP_ACS-6         (    AB)   0.6891    0.3930
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_HST_TREASURY.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

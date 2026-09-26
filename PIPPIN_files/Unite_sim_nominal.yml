@@ -1,0 +1,177 @@
+# Before using this input file:
+#  - check keys below with CHANGE in comment field
+#  - check optional OUTPUT redirect
+#
+# % include: Unite_anchors_nominal.yml %
+# % include: Unite_anchors_sys.yml % 
+
+#### Change the following PATH options depending on the machine/cluster you are using #####
+#### By default, everything is saved in $PIPPIN_OUTPUT
+# GLOBAL:
+#  OUTPUT:
+#    output_dir: $Unite/PIPPIN_OUTPUT
+
+SIM:
+# ### P23
+# #~~~~~~~~~~~ DES-SN5YR ~~~~~~~~~~~#
+  DATAFOUNDSIM:
+    IA:
+      <<: *found_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_found
+
+  DATADESSIM_IA:
+    IA:
+      <<: *desia_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_des
+
+  DATADESSIM_CC:
+    PECIAX:
+      BASE: $Unite/base_files/sim/sim_iax_dust.input
+      SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+    PECIA91BG:
+      BASE: $Unite/base_files/sim/sim_ia91bg.input
+      SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+    II_TEMPLATES:
+      BASE: $Unite/base_files/sim/sim_ii_v19_li11revised_nodust.input
+      SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+    Ibc_TEMPLATES:      
+      BASE: $Unite/base_files/sim/sim_ibc_v19_li11revised_nodust.input
+      SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+    GLOBAL:
+      <<: *cosmology
+      <<: *datasim_size
+      <<: *sim_data_override_des
+      SIMSED_USE_BINARY:  257
+
+# #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  DATAPS1SIM:
+    IA:
+      <<: *ps1_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_ps1
+
+  DATASNLSSIM:
+    IA:
+      <<: *snls_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_snls
+
+  DATASDSSSIM:
+    IA:
+      <<: *sdss_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_sdss
+
+  DATAHSTSIM:
+    IA:
+      <<: *hst_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_hst
+
+  DATAPPLOWZSIM: # CFA1, CFA2, CFA3, CFA4 & CSP
+    IA:
+      <<: *pplowz_nominal
+      <<: *s3_unite_sim
+    GLOBAL:
+      <<: *datasim_size
+      <<: *cosmology
+      <<: *sim_data_override_pplowz
+
+
+#### BS21
+#~~~~~~~~~~~ DES-SN5YR ~~~~~~~~~~~#
+  # DATAFOUNDSIM_BS21:
+  #   IA_BS21:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_found
+
+  # DATADESSIM_IA_BS21:
+  #   IA_BS21:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_des
+
+# #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  # DATAPS1SIM_BS21:
+  #   IA_BS21:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_ps1
+
+  # DATASNLSSIM_BS21:
+  #   IA_BS21:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_snls
+
+  # DATASDSSSIM_BS21:
+  #   IA_BS21:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_sdss
+
+  # DATAHSTSIM_BS21:
+  #   IA_BS21:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_hst
+
+  # DATAPPLOWZSIM_BS21: # CFA1, CFA2, CFA3, CFA4 & CSP
+  #   IA_BS21:
+  #     <<: *pplowz_nominal
+  #     <<: *pplowz_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *datasim_size
+  #     <<: *cosmology
+  #     <<: *sim_data_override_pplowz
+    
+# END
+

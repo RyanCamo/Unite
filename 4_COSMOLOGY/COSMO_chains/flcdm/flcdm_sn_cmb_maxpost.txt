@@ -1,0 +1,535 @@
+Deprecated: The [pipeline] quiet option is deprecated.  Set [runtime] verbosity instead.
+Setting up pipeline from pre-constructed configuration
+------------------------------------------------------
+
+Setting up module exclude_w0wa
+-------------------------------
+
+Setting up module consistency
+------------------------------
+
+Setting up module camb_cmb
+---------------------------
+
+Setting up module act-lite
+---------------------------
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+Cutting TT data to the range [1000-6500]
+Cutting TE data to the range [600-6500]
+Cutting EE data to the range [600-6500]
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+**** WARNING: Parameter 'zell_min_ee' in the [act-lite] section never used!
+
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+
+Setting up module spt3g
+------------------------
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+/global/cfs/cdirs/des/zuntz/cosmosis-global/perlmutter/env-3.21.1/lib/python3.11/site-packages/sacc/sacc.py:935: UserWarning: The FITS format without the 'sacc_ordering' column is deprecated. Assuming data rows are in the correct order as it was before version 1.0.
+  warnings.warn(
+Successfully initialised candl likelihood 'SPT-3G D1 TnE, SPTlite (Camphuis et al. 2025, Quan et al. 2025)' (type: <class 'candl.likelihood.Like'>).
+Data loaded from '/global/u2/r/ryancamo/.local/lib/python3.11/site-packages/spt_candl_data/SPT3G_D1_TnE_v0/lite/'.
+Functional likelihood form: gaussian
+--------------------------------------------------------------------------------
+It will analyse the following spectra:
+
+TT lxl       (52 bins, bin centres spanning ell = 424.7 - 2974.5)
+TE lxl       (72 bins, bin centres spanning ell = 424.6 - 3974.5)
+EE lxl       (72 bins, bin centres spanning ell = 424.5 - 3974.5)
+--------------------------------------------------------------------------------
+A data model consisting of 4 transformations has been initialised.
+The following transformations will be applied to the theory spectra in this order:
+
+(1) Name: Aberration
+    Type: <class 'candl.transformations.common.AberrationCorrection'>
+(2) Name: TT Calibration (External)
+    Type: <class 'candl.transformations.common.CalibrationAuto'>
+(3) Name: TE Calibration (External)
+    Type: <class 'candl.transformations.common.CalibrationAuto'>
+(4) Name: EE Calibration (External)
+    Type: <class 'candl.transformations.common.CalibrationAuto'>
+--------------------------------------------------------------------------------
+By default, a total of 2 Gaussian priors will be added to the likelihood in candl internally.
+If you are loading the likelihood in sampler wrapper these default priors below will overwritten or replaced according to your selection after initialisation.
+--------------------------------------------------------------------------------
+
+Setting up module spt3glens
+----------------------------
+Successfully initialised candl likelihood 'SPT-3G 2018 PP (Pan et al. 2023)' (type: <class 'candl.likelihood.LensLike'>).
+Data loaded from '/global/u2/r/ryancamo/.local/lib/python3.11/site-packages/candl_data/SPT3G_2018_Lens_v0/'.
+Functional likelihood form: gaussian
+--------------------------------------------------------------------------------
+It will analyse the following spectra:
+
+pp           (12 bins, bin centres spanning ell = 58.5 - 1735.5)
+--------------------------------------------------------------------------------
+A data model consisting of 2 transformations has been initialised.
+The following transformations will be applied to the theory spectra in this order:
+
+(1) Name: 
+    Type: <class 'candl.transformations.common_lensing.BinnedTemplateForeground'>
+(2) Name: ResponseFunctionM
+    Type: <class 'candl.transformations.common_lensing.ResponseFunctionM'>
+--------------------------------------------------------------------------------
+No priors will be added to the likelihood in candl internally.
+
+--------------------------------------------------------------------------------
+
+Setting up module planck-foract
+--------------------------------
+
+Setting up module pact-dr6-lensingonly
+---------------------------------------
+Loading ACT DR6 lensing likelihood v1.2...
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+
+Setting up module snunite
+--------------------------
+Loading Unite SN data from /global/cfs/cdirs/dessn/ryancamo/SN-Unite/data/unite/Unite_COSMO_HD.txt
+Using the nominal Unite Hubble diagram and applying z > 0.0 cut
+Found 2884 Unite supernovae
+Loading Unite SN covariance from /global/cfs/cdirs/dessn/ryancamo/SN-Unite/data/unite/Unite_COSMO_covtot_inv_000.npz
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+Setup all pipeline modules
+
+
+Parameter Priors
+----------------
+cosmological_parameters--omega_m                ~ U(0.1, 0.5)
+cosmological_parameters--h0                     ~ U(0.55, 0.91)
+cosmological_parameters--w                      ~ delta(-1.0)
+cosmological_parameters--wa                     ~ delta(0.0)
+cosmological_parameters--omega_b                ~ U(0.03, 0.07)
+cosmological_parameters--omega_k                ~ delta(0.0)
+cosmological_parameters--mnu                    ~ delta(0.06)
+cosmological_parameters--nnu                    ~ delta(3.046)
+cosmological_parameters--num_massive_neutrinos  ~ delta(3)
+cosmological_parameters--yhe                    ~ delta(0.245341)
+cosmological_parameters--tau                    ~ N(0.067, 0.023 ** 2)   [0.01 < x < 0.2]
+cosmological_parameters--n_s                    ~ U(0.87, 1.07)
+cosmological_parameters--a_s                    ~ U(5e-10, 5e-09)
+cosmological_parameters--n_run                  ~ delta(0)
+cosmological_parameters--k_s                    ~ delta(0.05)
+supernova_params--m                             ~ delta(0)
+planck--a_planck                                ~ N(1.0, 0.0025 ** 2)   [0.99 < x < 1.01]
+act_params--a_act                               ~ delta(1.0)
+act_params--p_act                               ~ N(1.0, 0.1 ** 2)   [0.9 < x < 1.1]
+candl_nuisance_parameters--ecal                 ~ U(0.9, 1.1)
+candl_nuisance_parameters--tcal                 ~ N(1.0, 0.0036 ** 2)   [0.9 < x < 1.1]
+candl_nuisance_parameters--a_fg                 ~ U(0.0, 2.0)
+
+****************************************************
+* Running sampler 1/1: maxlike
+* Using MPI with 64 processes.
+* Saving output -> ./output/unite_final/flcdm_sn_cmb_maxlike.txt
+****************************************************
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+------------------------------------------------
+NOTE: Running optimizer in **max-posterior** mode:
+NOTE: Will maximize the combined likelihood and prior
+------------------------------------------------
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+Starting at best posterior point from chain file /global/cfs/cdirs/dessn/ryancamo/SN-Unite/output/unite_final/flcdm_sn_cmb_naut.txt
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+[Rank 0] Starting from point: [3.14643632e-01 6.74093896e-01 4.93259744e-02 5.67326910e-02
+ 9.69253511e-01 2.11272950e-09 1.00085135e+00 1.00167607e+00
+ 1.00508338e+00 9.98910469e-01 1.11692389e+00]
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+/global/homes/r/ryancamo/.local/lib/python3.11/site-packages/act_dr6_lenslike/act_dr6_lenslike.py:422: UserWarning: Hartlap correction to cinv: 0.949874686716792
+  warnings.warn(f"Hartlap correction to cinv: {hartlap_correction}")
+Optimization terminated successfully.
+         Current function value: 1644.274636
+         Iterations: 372
+         Function evaluations: 569
+Optimization terminated successfully.
+         Current function value: 1644.274615
+         Iterations: 108
+         Function evaluations: 243
+Optimization terminated successfully.
+         Current function value: 1644.273216
+         Iterations: 234
+         Function evaluations: 387
+
+
+[Rank 0] Optimization run 1 of 1
+[Rank 0] Best fit (by posterior): 0.31330590430509253   0.6751300571658123   0.049241820579661866   0.056267274499523436   0.969689157560078   2.1119611653306083e-09   1.001553624719758   1.001972040085986   1.0069535738030932   0.9992174334565664   1.0990780124300492
+%s
+[Rank 0] Posterior: -1644.273216199418
+[Rank 0] Likelihood: -1685.2549327705124
+
+Total posterior evaluations = 1201 across all processes
+Successful posterior evaluations = 1201 across all processes
+srun: error: nid006489: tasks 48-63: Segmentation fault
+srun: Terminating StepId=57051109.0
+srun: error: nid006336: tasks 32-47: Segmentation fault
+srun: error: nid006234: tasks 16-31: Segmentation fault

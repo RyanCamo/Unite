@@ -1,0 +1,111 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_DES-SN3YR.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=3->3)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/ZPOFF.DAT => no ZP offsets. 
+    ( 1) DES-g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_g.dat 
+    ( 2) DES-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_r.dat 
+    ( 3) DES-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_i.dat 
+    ( 4) DES-z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_z.dat 
+	 NPRIMARY:          3 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12000 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_DES-SN3YR.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_g.dat 
+	 Filter-01      DES-g : 200 values from  3740 to  5730 A, <lam>= 4828 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_r.dat 
+	 Filter-02      DES-r : 211 values from  5350 to  7450 A, <lam>= 6435 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_i.dat 
+	 Filter-03      DES-i : 211 values from  6700 to  8800 A, <lam>= 7828 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/DES-SN3YR_DECamY3A2/DECam_z.dat 
+	 Filter-04      DES-z : 198 values from  8230 to 10200 A, <lam>= 9181 
+
+ Global wave range of all filters: 3740 to 10200 A 
+ Final wavelength storage range: 3740 to 10200 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 991 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12000 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=3) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3340 lambda bins from 1000 to 10215 A  
+   Re-bin AB to uniform (10 A) lambda bins from 3740 to 10200 A
+	 Flam(AB,LAM=3740.0) = 7.782220e-09 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+               DES-g (    AB)   6.522e+05   0.0000  -0.0016  -0.0016  
+               DES-r (    AB)   7.457e+05   0.0000  -0.0102  -0.0102  
+               DES-i (    AB)   7.069e+05   0.0000  -0.0036  -0.0036  
+               DES-z (    AB)   5.544e+05   0.0000  -0.0058  -0.0058  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   DES-g                (    AB)  -0.0208    0.7419
+SNMAG:   DES-r                (    AB)   0.1981    0.6654
+SNMAG:   DES-i                (    AB)   0.7482    0.7152
+SNMAG:   DES-z                (    AB)   0.6814    0.3465
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_DES-SN3YR.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,579 @@
+# Subset of systematics in biasCor sim:
+#
+#  ALL SURVEYS:
+#  - 3x random draws from DUST2DUST fit (P23SYS1, P23SYS2, P23SYS3)
+#       https://ui.adsabs.harvard.edu/abs/2023ApJ...945...84P (P23)
+#  - 1x variant on HOST-SN correlations based on age model from 
+#      https://ui.adsabs.harvard.edu/abs/2022MNRAS.515.4587W  (W22)
+#   
+#
+# % include: Unite_anchors_nominal.yml %
+# % include: Unite_anchors_sys.yml %
+
+#### Change the following PATH options depending on the machine/cluster you are using #####
+#### By default, everything is saved in $PIPPIN_OUTPUT
+# GLOBAL:
+#  OUTPUT:
+#    output_dir: $Unite/PIPPIN_OUTPUT/
+
+SIM:
+# lowz
+
+  # LOWZBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *lowz_nominal
+  #     <<: *lowz_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_lowz
+  #     <<: *batchinfo_40
+
+  # LOWZBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *lowz_nominal
+  #     <<: *lowz_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_lowz
+  #     <<: *batchinfo_40
+
+  # LOWZBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *lowz_nominal
+  #     <<: *lowz_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_lowz
+  #     <<: *batchinfo_40
+
+  # LOWZBCOR_W22:
+  #   IA_P23:
+  #     <<: *lowz_nominal
+  #     <<: *lowz_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_lowz
+  #     <<: *batchinfo_40
+
+# - - - -
+# foundation 
+
+  # FOUNDBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # FOUNDBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # FOUNDBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # FOUNDBCOR_W22:
+  #   IA_P23:
+  #     <<: *found_nominal
+  #     <<: *found_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+# - - - -
+# DES
+
+  # DESBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # DESBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # DESBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # DESBCOR_W22:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+# - - - - 
+# DES3YR
+
+  # DES3YRBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *des3yr_nominal
+  #     <<: *des_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des3yr
+
+  # DES3YRBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *des3yr_nominal
+  #     <<: *des_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des3yr
+
+  # DES3YRBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *des3yr_nominal
+  #     <<: *des_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des3yr
+
+  # DES3YRBCOR_W22:
+  #   IA_P23:
+  #     <<: *des3yr_nominal
+  #     <<: *des_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des3yr
+
+# - - - -
+# PPlowz
+
+  PPLOWZ_BCOR_NOMINALV2: # CFA1, CFA2, CFA3, CFA4 & CSP
+    IA:
+      <<: *pplowz_nominal
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size2
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+  PPLOWZ_BCOR_DUST1V2:
+    IA_P23:
+      <<: *pplowz_nominal
+      <<: *pplowz_sys_genpdf_dust1
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size2
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+  PPLOWZ_BCOR_DUST2V2:
+    IA_P23:
+      <<: *pplowz_nominal
+      <<: *pplowz_sys_genpdf_dust2
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size2
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+  PPLOWZ_BCOR_DUST3V2:
+    IA_P23:
+      <<: *pplowz_nominal
+      <<: *pplowz_sys_genpdf_dust3
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size2
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+  PPLOWZ_BCOR_W22V2:
+    IA_P23:
+      <<: *pplowz_nominal
+      <<: *pplowz_sys_host_w22
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size3
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+  PPLOWZ_BCOR_BS21V2:
+    IA_BS21:
+      <<: *pplowz_nominal
+      <<: *pplowz_sys_genpdf_bs21
+      <<: *s3_unite_sim
+      GENSIGMA_VPEC:  0
+      VPEC_ERR:     0
+      GENRANGE_REDSHIFT:  0.0081    0.0999
+    GLOBAL:
+      <<: *bcorsim_size2
+      <<: *cosmology
+      <<: *sim_bcor_override_pplowz
+
+# - - - -
+# PS1
+
+  # PS1BCOR_DUST1:
+  #   IA_P23:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # PS1BCOR_DUST2:
+  #   IA_P23:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # PS1BCOR_DUST3:
+  #   IA_P23:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # PS1BCOR_W22:
+  #   IA_P23:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+# - - - -
+# snls
+
+  # SNLSBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_W22:
+  #   IA_P23:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+# - - - -
+# SDSS
+
+  # SDSSBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+  # SDSSBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+  # SDSSBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+  # SDSSBCOR_W22:
+  #   IA_P23:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+# - - - -
+# HST
+
+  # HSTBCOR_DUST1:
+  #   IA_P23:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_dust1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+  # HSTBCOR_DUST2:
+  #   IA_P23:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_dust2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+  # HSTBCOR_DUST3:
+  #   IA_P23:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_dust3
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+  # HSTBCOR_W22:
+  #   IA_P23:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_host_w22
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+# ====================================
+
+LCFIT:
+
+#~~~~~~~~~~~ DES ~~~~~~~~~~~# 
+
+  # D3:
+  #   <<: *desia_lcfit
+  #   MASK: DES
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_100
+  #     BATCH_MEM: 8GB
+
+  # L3:
+  #   <<: *lowz_lcfit
+  #   MASK: LOWZBCOR
+  #   SNLCINP:
+  #     <<: *snlcinp_override_lowz
+  #   FITINP:
+  #     <<: *fitinp_override_lowz
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_20
+
+  # F3:
+  #   <<: *found_lcfit
+  #   MASK: FOUND
+  #   SNLCINP:
+  #     <<: *snlcinp_override_found
+  #   FITINP:
+  #     <<: *fitinp_override_found
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_20
+
+# # #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  # D33:
+  #   <<: *des3yr_lcfit
+  #   MASK: DES3YR
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des3yr
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # P3:
+  #   <<: *ps1_lcfit
+  #   MASK: PS1
+  #   SNLCINP:
+  #     <<: *snlcinp_override_ps1sim
+  #   FITINP:
+  #     <<: *fitinp_override_ps1
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # SN3:
+  #   <<: *snls_lcfit
+  #   MASK: SNLS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_snlssim
+  #   FITINP:
+  #     <<: *fitinp_override_snls
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # SD3:
+  #   <<: *sdss_lcfit
+  #   MASK: SDSS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_sdsssim
+  #   FITINP:
+  #     <<: *fitinp_override_sdss
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # H3:
+  #   <<: *hst_lcfit
+  #   MASK: HST
+  #   SNLCINP:
+  #     <<: *snlcinp_override_hst
+  #   FITINP:
+  #     <<: *fitinp_override_hst
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_20
+
+  PPL3:
+    <<: *pplowz_lcfit 
+    MASK: PPLOWZ
+    SNLCINP:
+      <<: *snlcinp_override_pplowz
+    FITINP:
+      <<: *fitinp_override_pplowz
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_50
+
+# === END:

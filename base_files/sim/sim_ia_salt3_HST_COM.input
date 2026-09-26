@@ -1,0 +1,60 @@
+########################################################
+# HST_COMBINED SN simulation input file for $SNANA_DIR/bin/snlc_sim.exe
+#########################################################
+
+GENVERSION:  HST_COMBINED_DES-SN5YR_PP
+GENTYPE:   1
+NGENTOT_LC: 500
+
+GENMODEL: $SNDATA_ROOT/models/SALT3/SALT3.DES5YR
+GENMODEL_EXTRAP_LATETIME: $PLASTICC_MODELS/SNIa_Extrap_LateTime_2expon.TEXT
+GENMAG_SMEAR_ADDPHASECOR: 0.03 2
+GENPDF_FILE: $Unite/base_files/sim/population_pdf/DES-SN5YR_DES_S3_P21.DAT
+GENPDF_OPTMASK: 1
+
+DNDZ: POWERLAW2 2.5E-5  1.5 0.0 1.0    # from Didlay 2008
+DNDZ: POWERLAW2 9.7E-5 -0.5 1.0 3.0    # high-z extenstion from Lou
+
+SIMLIB_FILE:  $SNDATA_ROOT/simlib/PS1/Pantheon/PS1_HST_COMBINED.SIMLIB
+USE_SIMLIB_PEAKMJD: 1
+#SIMLIB_NREPEAT:  1  # ==> faster
+
+GENSIGMA_VPEC:  300
+VPEC_ERR:     270
+GENRANGE_REDSHIFT: 0.8 2.5
+GENSIGMA_REDSHIFT:  0.0005
+
+HOSTLIB_FILE:  $Unite/base_files/sim/HOSTLIB/HST-SPEC-BS20-GGN.HOSTLIB
+HOSTLIB_SCALE_PROPERTY_ERR: 0.0(LOGMASS),0.0(LOGSFR),0.0(LOGsSFR),0.0(COLOR)
+HOSTLIB_MSKOPT: 66
+HOSTLIB_STOREPAR: LOGMASS_TRUE
+#HOSTLIB_DZTOL:    0.03  0.0  0.
+HOSTLIB_WGTMAP_FILE: $Unite/base_files/sim/weight_maps/HST.WGT
+
+
+SOLID_ANGLE: 0.00001
+
+GENSOURCE:   RANDOM
+RANSEED: 12945       # random number seed
+
+GENFILTERS: abcdefghijklmnopqrstuvwxyzABCDEFGHIJKL # FGHIKLvwxyzABegqfoplctuCDE - used by P+ 
+KCOR_FILE:   /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Pantheon+/kcor/kcor_PS1_HST_COMBINED.fits
+
+GENRANGE_PEAKMJD:  52500.000  57950.000
+#OPT_SETPKMJD: 16  # fmax clump
+
+GENRANGE_TREST:   -20.0  80.0     # rest epoch relative to peak (days)
+
+OPT_MWEBV: 3    # 3=Schlaffly 2011
+OPT_MWCOLORLAW: 89
+RV_MWCOLORLAW: 3.1
+
+SMEARFLAG_FLUX:    1  # photo-stat smearing of signal, sky, etc ...
+SMEARFLAG_ZEROPT:  1  # smear zp. deliberately different to DES
+FUDGE_ZPTERR:  0.02    # ad-hoc to match FITPROB distribution
+
+
+APPLY_SEARCHEFF_OPT:  3  # use efficiency file
+SEARCHEFF_PIPELINE_FILE: NONE
+#SEARCHEFF_SPEC_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_SPEC_PS1_Pantheon.DAT
+SEARCHEFF_PIPELINE_LOGIC_FILE: $SNDATA_ROOT/models/searcheff/SEARCHEFF_PIPELINE_LOGIC.DAT

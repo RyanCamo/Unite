@@ -1,0 +1,37 @@
+SURVEY:   CFA4p2
+SNID:     2009hp
+IAUC:     2009hp
+SNTYPE:   1
+RA:       44.599830  # deg
+DEC:      6.593080  # deg
+FILTERS:  BVri
+FAKE:     0  # data 
+MWEBV:    0.1979 +- 0.0099  # MW E(B-V) 
+PEAKMJD:  55080.398     # estimate for LC fit codes
+
+REDSHIFT_HELIO:   0.021007 +- 0.000101  # Helio 
+REDSHIFT_FINAL:   0.020307 +- 0.000101  # CMB (no VPEC corr) 
+VPEC:               119.67 +- 250.00      # v_pec correction
+
+HOSTGAL_NMATCH:      1  
+HOSTGAL_NMATCH2:     1  
+HOSTGAL_OBJID:       0     
+HOSTGAL_FLAG:        0  
+HOSTGAL_CONFUSION:  -99.000  
+HOSTGAL_LOGMASS:     11.017 +- 0.541   # log10(Mgal/Msolar)
+HOSTGAL_LOGsSFR:     -4.245e+01 +- 0.000e+00  # specific SFR
+
+
+
+# ============================================ 
+# TEXT LIGHT CURVE OUTPUT: 
+#
+NOBS: 4 
+NVAR: 7 
+VARLIST: MJD BAND FIELD FLUXCAL FLUXCALERR MAG MAGERR 
+OBS:  55080.4000  CFA41-V  md  3.42295e+03  1.4274e+02  18.664  18.664
+OBS:  55080.4000  CFA41-r  md  3.16082e+03  9.6405e+01  18.750  18.750
+OBS:  55160.3000  CFA41-r  md  3.29913e+02  1.0788e+01  21.204  21.204
+OBS:  55080.4000  CFA41-i  md  3.03808e+03  8.2028e+01  18.794  18.794
+END_PHOTOMETRY: 
+

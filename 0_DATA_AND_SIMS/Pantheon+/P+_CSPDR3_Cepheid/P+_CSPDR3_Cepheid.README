@@ -1,0 +1,6 @@
+DOCUMENTATION:
+  PURPOSE: CSPDR3 lightcurve data for events with Cepheid in same galaxy
+  NOTES: 
+  - 2012ht and 2015F are from arxiv:1809.06381
+  - 2012fr is from arxiv:1803.10095, but there are more epochs here than published
+DOCUMENTATION_END:

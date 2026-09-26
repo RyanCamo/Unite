@@ -1,0 +1,117 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_CNIa.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/ZPOFF.DAT => no ZP offsets. 
+    ( 1) CNIa_astrodon_B-a  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_B.dat 
+    ( 2) CNIa_astrodon_V-b  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_V.dat 
+    ( 3) CNIa_astrodon_r-d  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_r.dat 
+    ( 4) CNIa_astrodon_i-c  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_i.dat 
+    ( 5) CNIa_Bessel-bx-g  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/bssl-bx-004.txt 
+    ( 6) CNIa_Bessel-vx-j  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/bssl-vx-022.txt 
+    ( 7) CNIa_SDSS_r-i  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/SDSS.rp.txt 
+    ( 8) CNIa_SDSS_i-h  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/SDSS.ip.txt 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12500 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_CNIa.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_B.dat 
+	 Filter-01 CNIa_astrodon_B-a : 811 values from  2900 to 11000 A, <lam>= 4283 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_V.dat 
+	 Filter-02 CNIa_astrodon_V-b : 771 values from  2900 to 10600 A, <lam>= 5443 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_r.dat 
+	 Filter-03 CNIa_astrodon_r-d : 820 values from  3000 to 11190 A, <lam>= 6281 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/astrodon_i.dat 
+	 Filter-04 CNIa_astrodon_i-c : 215 values from  6520 to  8660 A, <lam>= 7677 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/bssl-bx-004.txt 
+	 Filter-05 CNIa_Bessel-bx-g : 1876 values from  3250 to  7000 A, <lam>= 4373 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/bssl-vx-022.txt 
+	 Filter-06 CNIa_Bessel-vx-j : 1751 values from  3500 to  7000 A, <lam>= 5369 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/SDSS.rp.txt 
+	 Filter-07 CNIa_SDSS_r-i : 4307 values from  3446 to 11196 A, <lam>= 6235 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/ASASSN/SDSS.ip.txt 
+	 Filter-08 CNIa_SDSS_i-h : 4218 values from  3507 to 11097 A, <lam>= 7531 
+
+ Global wave range of all filters: 2900 to 11196 A 
+ Final wavelength storage range: 2900 to 11196 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1041 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12500 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/c26202_stiswfcnic_002.dat 
+   Read 1904 lambda bins from 2901 to 11200 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 2900 to 11200 A
+	 Flam(BD17,LAM=2900.0) = -7.246805e-15 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+   CNIa_astrodon_B-a (  BD17)   1.888e-01  16.9673  17.0365   0.0692  
+   CNIa_astrodon_V-b (  BD17)   2.340e-01  16.4868  16.5060   0.0192  
+   CNIa_astrodon_r-d (  BD17)   3.284e-01  16.3465  16.3663   0.0198  
+   CNIa_astrodon_i-c (  BD17)   3.378e-01  16.2530  16.2692   0.0162  
+    CNIa_Bessel-bx-g (  BD17)   1.504e-01  16.9028  17.0119   0.1091  
+    CNIa_Bessel-vx-j (  BD17)   1.891e-01  16.5013  16.5132   0.0119  
+       CNIa_SDSS_r-i (  BD17)   3.525e-01  16.3528  16.3757   0.0229  
+       CNIa_SDSS_i-h (  BD17)   2.991e-01  16.2580  16.2698   0.0118  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   CNIa_astrodon_B-a    (  BD17)  -0.0530    1.0799
+SNMAG:   CNIa_astrodon_V-b    (  BD17)   0.0698    0.5624
+SNMAG:   CNIa_astrodon_r-d    (  BD17)   0.1627    0.6648
+SNMAG:   CNIa_astrodon_i-c    (  BD17)   0.7670    0.7446
+SNMAG:   CNIa_Bessel-bx-g     (  BD17)  -0.0124    1.0370
+SNMAG:   CNIa_Bessel-vx-j     (  BD17)   0.0574    0.5595
+SNMAG:   CNIa_SDSS_r-i        (  BD17)   0.1486    0.6715
+SNMAG:   CNIa_SDSS_i-h        (  BD17)   0.7371    0.7239
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_CNIa.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,89 @@
+SN_SED:       Hsiao07.dat
+BD17_SED:     bd_17d4708_stisnic_007.dat
+
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+
+FILTPATH: $Unite/SALT3/filters/CFA3_native
+
+SURVEY: CFA3S, CFA3
+FILTER: CFA3S-U/a 4sh_U_modtran.dat    9.6930   
+FILTER: CFA3S-B/b 4sh_B_modtran.dat+70 9.87400-0.0343   
+FILTER: CFA3S-V/c 4sh_V_modtran.dat    9.47900-0.0123  
+FILTER: CFA3S-R/d 4sh_R_modtran.dat    9.15500-0.0115   
+FILTER: CFA3S-I/e 4sh_I_modtran.dat    8.85100+0.0034   
+
+######################
+
+SURVEY: CFA3K, CFA3
+FILTER: CFA3K-U/f   KC_U_modtran.dat       9.724
+FILTER: CFA3K-B/g   KC_B_modtran.dat+70    9.88000-0.0197
+FILTER: CFA3K-V/h   KC_V_modtran.dat       9.472-0.0075
+FILTER: CFA3K-r/i   KC_r_modtran.dat       9.352+0.0070 
+FILTER: CFA3K-i/j   KC_i_modtran.dat       9.254+0.0032
+
+#####################
+
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+FILTPATH:   $Unite/SALT3/filters/CSP_TAMU/
+
+SURVEY: CSP
+FILTER: CSP-u/t  u_tel_ccd_atm_ext_1.2.dat            10.518
+FILTER: CSP-g/y  g_tel_ccd_atm_ext_1.2.dat             9.644+0.0025
+FILTER: CSP-r/z  r_tel_ccd_atm_ext_1.2.dat             9.352-0.0026
+FILTER: CSP-i/A  i_tel_ccd_atm_ext_1.2.dat             9.250-0.0171
+FILTER: CSP-B/u  B_tel_ccd_atm_ext_1.2.dat+50          9.896-0.0056
+FILTER: CSP-V/L  V_LC9844_tel_ccd_atm_ext_1.2.dat+-50  9.494-0.0127  # V for snoopy model
+FILTER: CSP-o/v  V_LC9844_tel_ccd_atm_ext_1.2.dat      9.488-0.0101  # V1
+FILTER: CSP-m/w  V_LC9844_tel_ccd_atm_ext_1.2.dat      9.492-0.0028  # V0
+FILTER: CSP-n/x  V_LC9844_tel_ccd_atm_ext_1.2.dat      9.494-0.0042  # V
+
+
+FILTPATH:  $Unite/SALT3/filters/PS1_CFA4
+
+SURVEY: CFA4p1
+FILTER: CFA41-U/k             cfa4_U_p1.dat  9.724
+FILTER: CFA4P1-B/l cfa4_B_p1_modtran.dat_weighted   9.88605-0.0228
+FILTER: CFA4P1-V/m cfa4_V_p1_modtran.dat_weighted   9.47432-0.0015
+FILTER: CFA4P1-r/n cfa4_r_p1_modtran.dat_weighted   9.35252+0.0034
+FILTER: CFA4P1-i/o cfa4_i_p1_modtran.dat_weighted   9.25465-0.0019
+
+FILTPATH:   $Unite/SALT3/filters/PS1_CFA4
+
+SURVEY: CFA4p2
+FILTER: CFA4P2-B/p cfa4_B_p2_modtran.dat_weighted+-20  9.86124+0.0144
+FILTER: CFA4P2-V/q cfa4_V_p2_modtran.dat_weighted+20   9.47432+0.0138
+FILTER: CFA4P2-r/r cfa4_r_p2_modtran.dat_weighted+20   9.35730+0.0166
+FILTER: CFA4P2-i/s cfa4_i_p2_modtran.dat_weighted+20   9.25521+0.0108
+
+###############
+
+MAGSYSTEM:   BD17
+FILTSYSTEM:  COUNT
+FILTPATH:    $SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt
+SURVEY: CFA1
+FILTER:  Bessell-U/B         sux-shifted.dat_5A  9.72400 
+FILTER:  Bessell-B/C          sb-shifted.dat_5A  9.90700+0.0 
+FILTER:  Bessell-V/D          sv-shifted.dat_5A  9.46400+0.0
+FILTER:  Bessell-R/E          sr-shifted.dat_5A  9.16600+0.0 
+FILTER:  Bessell-I/F          si-shifted.dat_5A  8.84600+0.0
+
+#########
+
+MAGSYSTEM:   BD17
+FILTSYSTEM:  COUNT
+FILTPATH:    $SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt
+SURVEY: CFA2
+FILTER:  Bessell-U/G          sux-shifted.dat_5A  9.72400
+FILTER:  Bessell-B/H          sb-shifted.dat_5A  9.90700+0.0 
+FILTER:  Bessell-V/I          sv-shifted.dat_5A  9.46400+0.0 
+FILTER:  Bessell-R/J          sr-shifted.dat_5A  9.16600+0.0 
+FILTER:  Bessell-I/K          si-shifted.dat_5A  8.84600+0.0 
+#############
+
+LAMBDA_RANGE: 2100 20000
+
+OUTFILE: calib_Unite_PP_LOWZ.fits
+
+

@@ -1,0 +1,157 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_LOSS2.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/ZPOFF.DAT => no ZP offsets. 
+    ( 1) KAIT3_B-A  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_kait3.txt 
+    ( 2) KAIT3_V-B  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_kait3.txt 
+    ( 3) KAIT3_R-C  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_kait3_cut.txt 
+    ( 4) KAIT3_I-D  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_kait3.txt 
+    ( 5) nickel1_B-I  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_nickel1.txt 
+    ( 6) nickel1_V-J  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_nickel1.txt 
+    ( 7) nickel1_R-K  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_nickel1.txt 
+    ( 8) nickel1_I-L  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_nickel1.txt 
+    ( 9) KAIT4_B-E  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_kait4.txt 
+    (10) KAIT4_V-F  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_kait4.txt 
+    (11) KAIT4_R-G  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_kait4.txt 
+    (12) KAIT4_I-H  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_kait4.txt 
+    (13) nickel2_B-M  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_nickel2.txt 
+    (14) nickel2_V-N  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_nickel2.txt 
+    (15) nickel2_R-O  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_nickel2.txt 
+    (16) nickel2_I-P  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_nickel2.txt 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  13450 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_LOSS2.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_kait3.txt 
+	 Filter-01  KAIT3_B-A : 2701 values from  3285 to  5985 A, <lam>= 4411 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_kait3.txt 
+	 Filter-02  KAIT3_V-B : 2101 values from  4703 to  6803 A, <lam>= 5444 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_kait3_cut.txt 
+	 Filter-03  KAIT3_R-C : 3614 values from  5387 to  9000 A, <lam>= 6456 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_kait3.txt 
+	 Filter-04  KAIT3_I-D : 2962 values from  7018 to  9979 A, <lam>= 8032 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_nickel1.txt 
+	 Filter-05 nickel1_B-I : 590 values from  3564 to  5270 A, <lam>= 4444 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_nickel1.txt 
+	 Filter-06 nickel1_V-J : 555 values from  4744 to  6349 A, <lam>= 5413 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_nickel1.txt 
+	 Filter-07 nickel1_R-K : 900 values from  5435 to  8040 A, <lam>= 6410 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_nickel1.txt 
+	 Filter-08 nickel1_I-L : 1111 values from  6779 to  9997 A, <lam>= 8301 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_kait4.txt 
+	 Filter-09  KAIT4_B-E : 2701 values from  3308 to  6008 A, <lam>= 4472 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_kait4.txt 
+	 Filter-10  KAIT4_V-F : 2101 values from  4681 to  6781 A, <lam>= 5414 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_kait4.txt 
+	 Filter-11  KAIT4_R-G : 4601 values from  5359 to  9959 A, <lam>= 6398 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_kait4.txt 
+	 Filter-12  KAIT4_I-H : 2970 values from  6972 to  9941 A, <lam>= 7972 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/B_nickel2.txt 
+	 Filter-13 nickel2_B-M : 2048 values from  3419 to  5503 A, <lam>= 4268 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/V_nickel2.txt 
+	 Filter-14 nickel2_V-N : 1532 values from  4744 to  6715 A, <lam>= 5366 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/R_nickel2.txt 
+	 Filter-15 nickel2_R-O : 2725 values from  4880 to  8384 A, <lam>= 6403 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/KAIT_2018/I_nickel2.txt 
+	 Filter-16 nickel2_I-P : 450 values from  6500 to 10990 A, <lam>= 8777 
+
+ Global wave range of all filters: 3285 to 10990 A 
+ Final wavelength storage range: 3285 to 10990 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1136 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  13450 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat 
+   Read 2851 lambda bins from 1710 to 10985 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 3290 to 10990 A
+	 Flam(BD17,LAM=3290.0) = 5.168293e-13 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+           KAIT3_B-A (  BD17)   1.543e+02   9.7597   9.8886   0.1289  
+           KAIT3_V-B (  BD17)   1.524e+02   9.4540   9.5067   0.0527  
+           KAIT3_R-C (  BD17)   2.147e+02   9.3328   9.2191  -0.1137  
+           KAIT3_I-D (  BD17)   1.757e+02   9.2543   8.8666  -0.3877  
+         nickel1_B-I (  BD17)   1.407e+02   9.7316   9.8676   0.1360  
+         nickel1_V-J (  BD17)   1.387e+02   9.4590   9.5139   0.0549  
+         nickel1_R-K (  BD17)   1.982e+02   9.3348   9.2156  -0.1192  
+         nickel1_I-L (  BD17)   2.223e+02   9.2525   8.8284  -0.4241  
+           KAIT4_B-E (  BD17)   1.464e+02   9.7294   9.8519   0.1225  
+           KAIT4_V-F (  BD17)   1.513e+02   9.4597   9.5112   0.0515  
+           KAIT4_R-G (  BD17)   2.052e+02   9.3374   9.2156  -0.1218  
+           KAIT4_I-H (  BD17)   1.712e+02   9.2551   8.8617  -0.3934  
+         nickel2_B-M (  BD17)   1.407e+02   9.8294   9.8761   0.0467  
+         nickel2_V-N (  BD17)   1.431e+02   9.4701   9.5249   0.0548  
+         nickel2_R-O (  BD17)   2.185e+02   9.3390   9.2072  -0.1318  
+         nickel2_I-P (  BD17)   3.609e+02   9.2522   8.8479  -0.4043  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   KAIT3_B-A            (  BD17)   0.0336    1.0074
+SNMAG:   KAIT3_V-B            (  BD17)   0.0923    0.5635
+SNMAG:   KAIT3_R-C            (  BD17)   0.0935    0.6542
+SNMAG:   KAIT3_I-D            (  BD17)   0.3421    0.6058
+SNMAG:   nickel1_B-I          (  BD17)   0.0315    0.9921
+SNMAG:   nickel1_V-J          (  BD17)   0.0922    0.5595
+SNMAG:   nickel1_R-K          (  BD17)   0.0752    0.6433
+SNMAG:   nickel1_I-L          (  BD17)   0.3045    0.5547
+SNMAG:   KAIT4_B-E            (  BD17)   0.0359    0.9718
+SNMAG:   KAIT4_V-F            (  BD17)   0.0955    0.5634
+SNMAG:   KAIT4_R-G            (  BD17)   0.0640    0.6594
+SNMAG:   KAIT4_I-H            (  BD17)   0.3449    0.6265
+SNMAG:   nickel2_B-M          (  BD17)  -0.0703    1.0846
+SNMAG:   nickel2_V-N          (  BD17)   0.1059    0.5618
+SNMAG:   nickel2_R-O          (  BD17)   0.0615    0.6577
+SNMAG:   nickel2_I-P          (  BD17)   0.3740    0.5366
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_LOSS2.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

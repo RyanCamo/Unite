@@ -1,0 +1,236 @@
+# Before using this input file:
+#  - check keys below with CHANGE in comment field
+#  - check optional OUTPUT redirect
+#
+# % include: Unite_anchors_nominal.yml %
+
+#### Change the following PATH options depending on the machine/cluster you are using #####
+#### By default, everything is saved in $PIPPIN_OUTPUT
+# GLOBAL:
+#  OUTPUT:
+#    output_dir: $Unite/PIPPIN_OUTPUT/
+
+ALIAS:
+
+SIM:
+
+#~~~~~~~~~~~ DES ~~~~~~~~~~~#
+
+  # DESBCOR_NOMINAL:
+  #   IA:
+  #     <<: *desia_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *cosmology
+  #     <<: *bcorsim_size3
+  #     <<: *sim_bcor_override_des
+      
+  # LOWZBCOR_NOMINAL: 
+  #   IA:
+  #     <<: *lowz_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_lowz
+
+  # FOUNDBCOR_NOMINAL:
+  #   IA:
+  #     <<: *found_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+# note that 'CC' here denotes non-Ia (CC + pecIa)
+  # DESCCPRIOR_NOMINAL: 
+  #   PECIAX:
+  #     BASE: $Unite/base_files/sim/sim_iax_dust.input
+  #     SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+  #   PECIA91BG:
+  #     BASE: $Unite/base_files/sim/sim_ia91bg.input
+  #     SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+  #   II_TEMPLATES:
+  #     BASE: $Unite/base_files/sim/sim_ii_v19_li11revised_nodust.input
+  #     SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+  #   Ibc_TEMPLATES:      
+  #     BASE: $Unite/base_files/sim/sim_ibc_v19_li11revised_nodust.input
+  #     SIMSED_PATH_BINARY: $Unite/base_files/sim/SIMSED_BINARIES/config_DES_Unite
+  #   GLOBAL:
+  #     <<: *cosmology
+  #     <<: *bcorsim_size4
+  #     <<: *sim_bcor_override_des
+  #     SIMSED_USE_BINARY:  257
+
+# #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  # DES3YRBCOR_NOMINAL:
+  #   IA:
+  #     <<: *des3yr_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *cosmology
+  #     <<: *bcorsim_size2
+  #     <<: *sim_bcor_override_des3yr
+
+  # PS1BCOR_NOMINAL:
+  #   IA:
+  #     <<: *ps1_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_NOMINAL:
+  #   IA:
+  #     <<: *snls_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+
+  # SDSSBCOR_NOMINAL:
+  #   IA:
+  #     <<: *sdss_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+
+  # HSTBCOR_NOMINAL:
+  #   IA:
+  #     <<: *hst_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+
+  # PPLOWZ_BCOR_NOMINAL: # CFA1, CFA2, CFA3, CFA4 & CSP
+  #   IA:
+  #     <<: *pplowz_nominal
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_pplowz
+
+# ====================================
+
+LCFIT:
+
+#~~~~~~~~~~~ DES ~~~~~~~~~~~# 
+
+  # D3:
+  #   <<: *desia_lcfit
+  #   MASK: DES
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_50
+  #     BATCH_MEM: 8GB
+
+  # L3:
+  #   <<: *lowz_lcfit
+  #   MASK: LOWZBCOR
+  #   SNLCINP:
+  #     <<: *snlcinp_override_lowz
+  #   FITINP:
+  #     <<: *fitinp_override_lowz
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+
+  # F3:
+  #   <<: *found_lcfit
+  #   MASK: FOUND
+  #   SNLCINP:
+  #     <<: *snlcinp_override_found
+  #   FITINP:
+  #     <<: *fitinp_override_found
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+
+# #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  # D33:
+  #   <<: *des3yr_lcfit
+  #   MASK: DES3YR
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des3yr
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # P3:
+  #   <<: *ps1_lcfit
+  #   MASK: PS1
+  #   SNLCINP:
+  #     <<: *snlcinp_override_ps1sim
+  #   FITINP:
+  #     <<: *fitinp_override_ps1
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # SN3:
+  #   <<: *snls_lcfit
+  #   MASK: SNLS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_snlssim
+  #   FITINP:
+  #     <<: *fitinp_override_snls
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # SD3:
+  #   <<: *sdss_lcfit
+  #   MASK: SDSS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_sdsssim
+  #   FITINP:
+  #     <<: *fitinp_override_sdss
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # H3:
+  #   <<: *hst_lcfit
+  #   MASK: HST
+  #   SNLCINP:
+  #     <<: *snlcinp_override_hst
+  #   FITINP:
+  #     <<: *fitinp_override_hst
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+
+  PPL3:
+    <<: *pplowz_lcfit 
+    MASK: PPLOWZ
+    SNLCINP:
+      <<: *snlcinp_override_pplowz
+    FITINP:
+      <<: *fitinp_override_pplowz
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_50
+
+# === END:

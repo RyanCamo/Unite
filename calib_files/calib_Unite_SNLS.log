@@ -1,0 +1,104 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_SNLS.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=2->2)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/ZPOFF.DAT => no ZP offsets. 
+    ( 1) SNLS-g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-g.dat+30 
+    ( 2) SNLS-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-r.dat+30 
+    ( 3) SNLS-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-i.dat+30 
+    ( 4) SNLS-z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-z.dat+30 
+	 NPRIMARY:          2 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12600 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_SNLS.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-g.dat+30 
+	 Filter-01     SNLS-g : 363 values from  4015 to  5825 A, <lam>= 4900 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-r.dat+30 
+	 Filter-02     SNLS-r : 353 values from  5378 to  7138 A, <lam>= 6300 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-i.dat+30 
+	 Filter-03     SNLS-i : 442 values from  6648 to  8853 A, <lam>= 7687 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SNLS3-JLA/effMEGACAM-z.dat+30 
+	 Filter-04     SNLS-z : 451 values from  7940 to 10190 A, <lam>= 8843 
+
+ Global wave range of all filters: 4015 to 10190 A 
+ Final wavelength storage range: 4015 to 10190 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1051 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12600 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=2) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3339 lambda bins from 1000 to 10187 A  
+   Re-bin AB to uniform (10 A) lambda bins from 4020 to 10190 A
+	 Flam(AB,LAM=4020.0) = 6.735880e-09 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+              SNLS-g (    AB)   7.614e+05   0.0000   0.0011   0.0011  
+              SNLS-r (    AB)   4.935e+05   0.0000   0.0141   0.0141  
+              SNLS-i (    AB)   4.231e+05   0.0000   0.0130   0.0130  
+              SNLS-z (    AB)   1.565e+05   0.0007   0.0075   0.0075  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   SNLS-g               (    AB)   0.0026    0.7172
+SNMAG:   SNLS-r               (    AB)   0.1623    0.6452
+SNMAG:   SNLS-i               (    AB)   0.7630    0.7208
+SNMAG:   SNLS-z               (    AB)   0.6544    0.4103
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_SNLS.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

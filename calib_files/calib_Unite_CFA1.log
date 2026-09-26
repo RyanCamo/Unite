@@ -1,0 +1,102 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_CFA1.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/ZPOFF.DAT => no ZP offsets. 
+    ( 1) Bessell-U  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+    ( 2) Bessell-B  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+    ( 3) Bessell-V  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+    ( 4) Bessell-R  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+    ( 5) Bessell-I  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12500 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_CFA1.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+	 Filter-01  Bessell-U : 224 values from  3055 to  4170 A, <lam>= 3562 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+	 Filter-02  Bessell-B : 402 values from  3605 to  5610 A, <lam>= 4393 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+	 Filter-03  Bessell-V : 462 values from  4700 to  7005 A, <lam>= 5492 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+	 Filter-04  Bessell-R : 702 values from  5520 to  9025 A, <lam>= 6545 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+	 Filter-05  Bessell-I : 442 values from  7010 to  9215 A, <lam>= 8045 
+
+ Global wave range of all filters: 3055 to 9215 A 
+ Final wavelength storage range: 3055 to 9215 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1041 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12500 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat 
+   Read 2631 lambda bins from 1710 to 9231 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 3060 to 9220 A
+	 Flam(BD17,LAM=3060.0) = 4.513238e-13 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+           Bessell-U (  BD17)   6.356e+01  10.4990   9.7240  -0.7750  
+           Bessell-B (  BD17)   1.428e+02   9.7611   9.9070   0.1459  
+           Bessell-V (  BD17)   1.428e+02   9.4474   9.4640   0.0166  
+           Bessell-R (  BD17)   2.273e+02   9.3276   9.1660  -0.1616  
+           Bessell-I (  BD17)   1.976e+02   9.2542   8.8460  -0.4082  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   Bessell-U            (  BD17)  -0.3913    1.5251
+SNMAG:   Bessell-B            (  BD17)   0.0116    1.0428
+SNMAG:   Bessell-V            (  BD17)   0.0598    0.5491
+SNMAG:   Bessell-R            (  BD17)   0.0753    0.6563
+SNMAG:   Bessell-I            (  BD17)   0.3219    0.6012
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_CFA1.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

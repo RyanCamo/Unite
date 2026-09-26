@@ -1,0 +1,36 @@
+SURVEY:   PS1MD
+SNID:     130943
+IAUC:     UNKNOWN
+SNTYPE:   1
+RA:       242.705325  # deg
+DEC:      55.251478  # deg
+FILTERS:  griz
+FAKE:     0  # data 
+MWEBV:    0.0059 +- 0.0003  # MW E(B-V) 
+PEAKMJD:  55602.000     # estimate for LC fit codes
+
+REDSHIFT_HELIO:   0.291597 +- 0.001000  # Helio 
+REDSHIFT_FINAL:   0.291676 +- 0.001000  # CMB (no VPEC corr) 
+VPEC:               -31.42 +- 250.00      # v_pec correction
+
+HOSTGAL_NMATCH:      1  
+HOSTGAL_NMATCH2:     1  
+HOSTGAL_OBJID:       0     
+HOSTGAL_FLAG:        0  
+HOSTGAL_CONFUSION:  -99.000  
+HOSTGAL_LOGMASS:     10.456 +- 0.024   # log10(Mgal/Msolar)
+
+
+
+# ============================================ 
+# TEXT LIGHT CURVE OUTPUT: 
+#
+NOBS: 4 
+NVAR: 5 
+VARLIST: MJD BAND FIELD FLUXCAL FLUXCALERR 
+OBS: 55602.6000 g VOID  2.55346e+02  8.0740e+00 
+OBS: 55602.6000 r VOID  2.78624e+02  9.7420e+00 
+OBS: 55615.6000 i VOID  1.87900e+02  3.8645e+01 
+OBS: 55595.7000 z VOID  5.34290e+01  1.6259e+01 
+END_PHOTOMETRY: 
+

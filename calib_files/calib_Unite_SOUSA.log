@@ -1,0 +1,92 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_SOUSA.input 
+
+	 Found MAGSYSTEM 'VEGA' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/ZPOFF.DAT => no ZP offsets. 
+    ( 1) UVOT-U  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/U_UVOT_rev.txt 
+    ( 2) UVOT-B  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/B_UVOT_rev.txt 
+    ( 3) UVOT-V  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/V_UVOT_rev.txt 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  11300 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_SOUSA.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/U_UVOT_rev.txt 
+	 Filter-01     UVOT-U : 518 values from  2830 to  8000 A, <lam>= 3475 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/B_UVOT_rev.txt 
+	 Filter-02     UVOT-B : 520 values from  2810 to  8000 A, <lam>= 4359 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SWIFTNEW/V_UVOT_rev.txt 
+	 Filter-03     UVOT-V : 520 values from  2810 to  8000 A, <lam>= 5430 
+
+ Global wave range of all filters: 2810 to 8000 A 
+ Final wavelength storage range: 2810 to 8000 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 921 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  11300 A . 
+
+
+  ***** READ PRIMARY VEGA SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/alpha_lyr_stis_010.dat 
+   Read 3074 lambda bins from 900 to 8018 A  
+   Re-bin VEGA to uniform (10 A) lambda bins from 2810 to 8000 A
+	 Flam(VEGA,LAM=2810.0) = 3.839668e-09 
+
+ ***** Compute VEGA flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        VEGA       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+              UVOT-U (  VEGA)   2.217e+05   0.9914   0.0000  -0.9914  
+              UVOT-B (  VEGA)   4.435e+05  -0.1288  -0.0218   0.1070  
+              UVOT-V (  VEGA)   1.434e+05  -0.0078   0.0301   0.0379  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   UVOT-U               (  VEGA)  -0.4462    1.6304
+SNMAG:   UVOT-B               (  VEGA)  -0.0324    1.0446
+SNMAG:   UVOT-V               (  VEGA)   0.0528    0.5366
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_SOUSA.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,1 @@
+These are the same shifts as in the parent directory. However, they also include shifts to surveys not included in the SALT trainining: SWIFT, ASASSN, KAIT etc.

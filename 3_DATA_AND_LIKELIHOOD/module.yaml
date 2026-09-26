@@ -1,0 +1,95 @@
+name: unite
+version: '1.0'
+
+purpose: >
+    Likelihood for the Unite Type Ia supernova sample.
+
+url: https://arxiv.org/abs/2609.05053
+interface: SN-Unite_likelihood.py
+
+cite:
+    - See the included unite.bibtex file for a list of citations
+
+assumptions:
+    - The supplied covariance matrix contains the statistical and systematic uncertainties.
+    - The unanchored likelihood marginalises over the supernova absolute magnitude M.
+    - The anchored likelihood uses Cepheid calibrators to determine the absolute magnitude M.
+
+explanation: >
+    This module implements the likelihood for the Unite Type Ia supernova
+    sample. It can use either the nominal unanchored Hubble diagram or the
+    Cepheid-anchored Hubble diagram.
+
+    For the unanchored Hubble diagram, the supernova absolute magnitude M
+    is analytically marginalised, so the supernovae constrain the shape of
+    the distance-redshift relation without setting an absolute distance
+    scale.
+
+    For the anchored Hubble diagram, Cepheid calibrators provide an
+    absolute distance scale and calibrate M.
+
+    The module takes redshift and angular diameter distance from the
+    distances section of the CosmoSIS datablock.
+
+params:
+
+    data_path:
+        meaning: >
+            Directory containing the Unite Hubble diagram and covariance files.
+        type: str
+        default: unite_data/
+
+    anchor_hd:
+        meaning: >
+            Use the Cepheid-anchored Unite Hubble diagram instead of the
+            nominal unanchored Hubble diagram.
+        type: bool
+        default: false
+
+    apply_zcut:
+        meaning: >
+            Minimum redshift applied to the Hubble-flow supernovae.
+            For the anchored Hubble diagram, Cepheid calibrators are retained
+            and a minimum cut of z > 0.0233 is enforced for non-calibrators.
+        type: real
+        default: 0.0
+
+inputs:
+
+    distances:
+        z:
+            meaning: Redshifts at which the theory distance is provided.
+            type: real 1d
+
+        D_A:
+            meaning: Angular diameter distance at the supplied redshifts.
+            type: real 1d
+
+    supernova_params:
+        M:
+            meaning: Supernova absolute magnitude.
+            type: real
+
+outputs:
+
+    likelihoods:
+        unitesn_like:
+            meaning: Unite supernova log-likelihood.
+            type: real
+
+    data_vector:
+        unitesn_CHI2:
+            meaning: Chi-squared of the Unite supernova data.
+            type: real
+
+        unitesn_N:
+            meaning: Number of supernovae included in the likelihood.
+            type: int
+
+        unitesn_LOG_DET:
+            meaning: Log determinant of the covariance matrix. Diagnostic quantity stored in the CosmoSIS DataBlock.
+            type: real
+
+        unitesn_NORM:
+            meaning: Covariance normalisation term. Diagnostic quantity stored in the CosmoSIS DataBlock.
+            type: real

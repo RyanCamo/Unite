@@ -1,0 +1,1604 @@
+# Before using this input file, see check list in DOCUMENTATION.README
+#
+# % include: Unite_anchors_nominal.yml %
+
+#### Change the following PATH options depending on the machine/cluster you are using #####
+#### By default, everything is saved in $PIPPIN_OUTPUT
+# GLOBAL:
+#  OUTPUT:
+#    output_dir: $Unite/PIPPIN_OUTPUT
+
+ALIAS:
+  APPLY_CHI2MAX: &apply_chi2max
+    chi2max: 16
+
+  NO_CHI2MAX: &no_chi2max
+    chi2max: 10000000
+
+  BBC4D_SIGINT_COLOR: &bbc4d_sigint_color
+    opt_biascor: 4336
+    u2: 3
+    nbin_logmass: 2
+    sig1: 0.01
+
+  BBC4D_FLATSIGINT: &bbc4d_flatsigint
+    opt_biascor: 240
+    u2: 3
+    nbin_logmass: 2
+    sig1: 0.1
+
+  PERFECT_CLASS: &perfect_class
+    CLASSIFIER: PerfectClassifier
+    MODE: predict
+    OPTS:
+      PROB_IA: 1.0
+      PROB_CC: 0.0
+
+  HOSTMASS_REALISATIONS: &hostmass_realisations
+    HOSTMASS1:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_0.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS2:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_1.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS3:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_2.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS4:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_3.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS5:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_4.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS6:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_5.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS7:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_6.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS8:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_7.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS9:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_8.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+    HOSTMASS10:
+      OPTS:
+        datafile_override: $Unite/base_files/bbc/hostmass_realisations/UNITE_HOSTGAL_LOGMASS_realisation_9.txt
+        <<: *no_chi2max
+        <<: *bbc4d_sigint_color
+
+# =============================================================================
+# =============================================================================
+
+DATAPREP:
+#### DES-SN5YR ####
+  DATADES5YRSMP:  # 5 yr photometry sample
+    OPTS:
+      RAW_DIR: $SNDATA_ROOT/lcmerge/DES-SN5YR/DES-SN5YR_DES
+      TYPES:
+        IA: [1, 101]
+        NONIA: [0, 4,   5,  23,  29,  32,  33,  39,  41,  66,  80,  81, 82, 122, 129, 139, 141, 180]
+      BLIND: False # Defaults to true anyway! Set to false to unblind
+
+  # DATALOWZ:  # lowz combined sample (CfA3+CfA4+CSP - 185+94+134 LC's) # This is not used in the final analysis. We use unmerged light-curves DES-lowz becomes CSP, CFA3K, CFA3S, CFA4P1, CFA4P2 below
+  #   OPTS:
+  #     RAW_DIR: $SNDATA_ROOT/lcmerge/DES-SN5YR/DES-SN5YR_LOWZ
+  #     TYPES:
+  #       IA: [1, 101]
+  #       NONIA: [120, 130, 20, 30]
+  #     BLIND: False # Defaults to true anyway! Set to false to unblind
+
+  DATAFOUND:  # Foundation sample (224 LC's)
+    OPTS:
+      RAW_DIR: $SNDATA_ROOT/lcmerge/DES-SN5YR/DES-SN5YR_Foundation
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+#### Pantheon+ ####
+  DATA3YRDES:  # 3yr spec sample - NOT USED IN NOMINAL ANALYSIS 
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/Pantheon+_DES3YR
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+  DATACSPDR3:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CSPDR3
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False   
+
+  DATACFA3K:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA3K
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False   
+
+  DATACFA3S:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA3S
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False   
+
+  DATACFA4P1:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA4p1
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False   
+
+  DATACFA4P2:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA4p2
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False    
+
+  DATAcephCSPDR3:  
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CSPDR3_Cepheid
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False       
+
+  DATAPS1: 
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_PS1
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+  DATASDSS:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_SDSS
+      TYPES:
+        IA: [120, 118]
+        NONIA: [0, 5, 101, 102, 103, 104, 105, 106, 110, 114, 111, 115, 112, 113, 117, 119]
+      BLIND: False
+
+  DATASNLS:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_SNLS
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+  DATAHST_CANDELS:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_HST_CANDELS
+      BLIND: False
+
+  DATAHST_TREASURY:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_HST_TREASURY
+      BLIND: False
+
+  DATAHST_SNAP:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_HST_SNAP
+      BLIND: False
+
+  DATALOSS1:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_LOSS1
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+  DATALOSS2:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_LOSS2
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+  DATASOUSA:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_SOUSA
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]      
+      BLIND: False
+
+  DATACNIA:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CNIa
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30] 
+      BLIND: False
+
+  DATACFA1:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA1
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30] 
+      BLIND: False
+
+  DATACFA2:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_CFA2
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30] 
+      BLIND: False
+
+  DATAJRK07:
+    OPTS:
+      RAW_DIR: $Unite/0_DATA_AND_SIMS/Pantheon+/P+_JRK07_NOCFA
+      TYPES:
+        IA: [1, 101]
+        NONIA: [120, 130, 20, 30]
+      BLIND: False
+
+# # ======================================================================
+
+SIM:
+# data-sim
+  SIMPPLOWZ:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAPPLOWZSIM
+  SIMHST:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAHSTSIM
+  SIMPS1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAPS1SIM
+  SIMSDSS:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATASDSSSIM
+  SIMSNLS:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATASNLSSIM
+  SIMFOUND:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAFOUNDSIM
+  SIMDES_IA:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATADESSIM_IA
+  SIMDES_CC:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATADESSIM_CC
+
+# data-sim-bs21
+  SIMPPLOWZ_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAPPLOWZSIM_BS21
+  SIMHST_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAHSTSIM_BS21
+  SIMPS1_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAPS1SIM_BS21
+  SIMSDSS_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATASDSSSIM_BS21
+  SIMSNLS_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATASNLSSIM_BS21
+  SIMFOUND_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATAFOUNDSIM_BS21
+  SIMDES_IA_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_SIM_NOMINAL/1_SIM/DATADESSIM_IA_BS21
+
+# bbc-sim-nom
+  DESCCPRIOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/DESCCPRIOR_NOMINAL
+  DESBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/DESBCOR_NOMINAL
+  FOUNDBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/FOUNDBCOR_NOMINAL
+  SDSSBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/SDSSBCOR_NOMINAL
+  SNLSBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/SNLSBCOR_NOMINAL
+  HSTBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/HSTBCOR_NOMINAL
+  PS1BCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/PS1BCOR_NOMINAL
+  PPLOWZ_BCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/PPLOWZ_BCOR_NOMINAL
+  PPLOWZ_BCOR_NOMINALV2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_NOMINALV2
+
+# # bbc-sim-sys1
+# Foundation
+  FOUNDBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/FOUNDBCOR_DUST1
+  FOUNDBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/FOUNDBCOR_DUST2
+  FOUNDBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/FOUNDBCOR_DUST3
+  FOUNDBCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/FOUNDBCOR_W22
+# DES
+  DESBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DESBCOR_DUST1
+  DESBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DESBCOR_DUST2
+  DESBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DESBCOR_DUST3
+  DESBCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DESBCOR_W22
+# SDSS
+  SDSSBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SDSSBCOR_DUST1
+  SDSSBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SDSSBCOR_DUST2
+  SDSSBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SDSSBCOR_DUST3
+  SDSSBCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SDSSBCOR_W22
+# SNLS
+  SNLSBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SNLSBCOR_DUST1
+  SNLSBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SNLSBCOR_DUST2
+  SNLSBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SNLSBCOR_DUST3
+  SNLSBCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/SNLSBCOR_W22
+# PS1
+  PS1BCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PS1BCOR_DUST1
+  PS1BCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PS1BCOR_DUST2
+  PS1BCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PS1BCOR_DUST3
+  PS1BCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PS1BCOR_W22
+# HST
+  HSTBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/HSTBCOR_DUST1
+  HSTBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/HSTBCOR_DUST2
+  HSTBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/HSTBCOR_DUST3
+  #HSTBCOR_W22:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/HSTBCOR_W22
+# PPLOWZ
+  PPLOWZ_BCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST1
+  PPLOWZ_BCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST2
+  PPLOWZ_BCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST3
+  PPLOWZ_BCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_W22
+# PPLOWZ-RERUN
+  PPLOWZ_BCOR_DUST1V2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST1V2
+  PPLOWZ_BCOR_DUST2V2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST2V2
+  PPLOWZ_BCOR_DUST3V2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_DUST3V2
+  PPLOWZ_BCOR_W22V2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_W22V2
+
+
+# bbc-sim-sys2
+# Found
+  FOUNDBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/FOUNDBCOR_BS21
+  #FOUNDBCOR_COLORFUDGE:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/FOUNDBCOR_COLORFUDGE
+# DES
+  DESBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DESBCOR_BS21
+  # DESBCOR_COLORFUDGE:
+  #   EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DESBCOR_COLORFUDGE
+  DESBCOR_SVA:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DESBCOR_SVA 
+  DESBCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DESBCOR_EFF_ZSPEC1
+  DESBCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DESBCOR_EFF_ZSPEC2
+
+# SDSS
+  SDSSBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SDSSBCOR_BS21
+  #SDSSBCOR_COLORFUDGE:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SDSSBCOR_COLORFUDGE
+  SDSSBCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SDSSBCOR_EFF_ZSPEC1
+  SDSSBCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SDSSBCOR_EFF_ZSPEC2
+# SNLS
+  SNLSBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SNLSBCOR_BS21
+  #SNLSBCOR_COLORFUDGE:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SNLSBCOR_COLORFUDGE
+  SNLSBCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SNLSBCOR_EFF_ZSPEC1
+  SNLSBCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/SNLSBCOR_EFF_ZSPEC2
+# PS1
+  PS1BCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PS1BCOR_BS21
+  #PS1BCOR_COLORFUDGE:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PS1BCOR_COLORFUDGE
+  PS1BCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PS1BCOR_EFF_ZSPEC1
+  PS1BCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PS1BCOR_EFF_ZSPEC2
+# HST
+  HSTBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/HSTBCOR_BS21
+  #HSTBCOR_COLORFUDGE:
+  #  EXTERNAL: $CSPD/UNITE_BCOR_SYS2/1_SIM/HSTBCOR_COLORFUDGE
+  HSTBCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/HSTBCOR_EFF_ZSPEC1
+  HSTBCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/HSTBCOR_EFF_ZSPEC2
+# PPLOWZ
+  PPLOWZ_BCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PPLOWZ_BCOR_BS21
+  #PPLOWZ_BCOR_COLORFUDGE:
+  #  EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/PPLOWZ_BCOR_COLORFUDGE
+  PPLOWZ_BCOR_BS21V2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/PPLOWZ_BCOR_BS21V2
+
+
+# DES3YR
+  DES3YRBCOR_NOMINAL:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/1_SIM/DES3YRBCOR_NOMINAL
+  DES3YRBCOR_BS21:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DES3YRBCOR_BS21
+  DES3YRBCOR_DUST1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DES3YRBCOR_DUST1
+  DES3YRBCOR_DUST2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DES3YRBCOR_DUST2
+  DES3YRBCOR_DUST3:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DES3YRBCOR_DUST3
+  DES3YRBCOR_W22:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/1_SIM/DES3YRBCOR_W22
+  DES3YRBCOR_EFF_ZSPEC1:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DES3YRBCOR_EFF_ZSPEC1
+  DES3YRBCOR_EFF_ZSPEC2:
+    EXTERNAL: $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/1_SIM/DES3YRBCOR_EFF_ZSPEC2
+
+# ======================================================================
+
+LCFIT:
+### DES-SN5YR ####
+  # Lsys:
+  #   <<: *lowz_lcfit_nozcut
+  #   MASK: DATALOWZ
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_lowz
+  #   FITINP:
+  #     <<: *fitinp_override_lowz
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  Dsys:
+    <<: *desia_lcfit
+    MASK: DATADES
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_des
+    FITINP:
+      <<: *fitinp_override_des
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  Fsys:
+    <<: *found_lcfit_nozcut
+    MASK: DATAFOUND
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_found
+    FITINP:
+      <<: *fitinp_override_found
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  # DSsys:
+  #   <<: *desia_lcfit
+  #   MASK: SIMDES
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  # FSsys:
+  #   <<: *found_lcfit
+  #   MASK: SIMFOUND
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_found
+  #   FITINP:
+  #     <<: *fitinp_override_found
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+# #### Pantheon+ ####
+  Psys:
+    <<: *ps1_lcfit
+    MASK: DATAPS1
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_ps1
+    FITINP:
+      <<: *fitinp_override_ps1
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  SNFsys: #SNFsys references the SNLS light-curve fits with the per-SN filter calirbation updates.
+    <<: *snls_lcfit
+    MASK: DATASNLS
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_snls
+      FILTER_UPDATE_PATH: $SNDATA_ROOT/filters/JLA/JLA-Megacam #different filter cal for each SN by design from JLA
+    FITINP:
+      <<: *fitinp_override_snls
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  SDsys:
+    <<: *sdss_lcfit
+    MASK: DATASDSS
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_sdss
+    FITINP:
+      <<: *fitinp_override_sdss
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  HTsys:
+    <<: *hst_lcfit
+    MASK: DATAHST_TREASURY
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_hstt
+    FITINP:
+      <<: *fitinp_override_hstt
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  HCsys:
+    <<: *hst_lcfit
+    MASK: DATAHST_CANDELS
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_hstc
+    FITINP:
+      <<: *fitinp_override_hstc
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  HSsys:
+    <<: *hst_lcfit
+    MASK: DATAHST_SNAP
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_hsts
+    FITINP:
+      <<: *fitinp_override_hsts
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  CF1sys: # (CFA3, CFA4 & CSP are in DES-LOWZ)
+    <<: *cfa_lcfit 
+    MASK: DATACFA1
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa1
+    FITINP:
+      <<: *fitinp_override_cfa1
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+  
+  CF2sys: # (CFA3, CFA4 & CSP are in DES-LOWZ)
+    <<: *cfa_lcfit 
+    MASK: DATACFA2
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa2
+    FITINP:
+      <<: *fitinp_override_cfa2
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  CSPsys: # CSP_Cepheids
+    <<: *csp_ceph_lcfit
+    MASK: DATAcephCSPDR3
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_csp_ceph
+    FITINP:
+      <<: *fitinp_override_csp_ceph
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L41sys:
+    <<: *cfa4p1_lcfit
+    MASK: DATACFA4P1
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa4p1
+    FITINP:
+      <<: *fitinp_override_lowz
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L42sys:
+    <<: *cfa4p2_lcfit
+    MASK: DATACFA4P2
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa4p2
+    FITINP:
+      <<: *fitinp_override_lowz
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L3Ssys:
+    <<: *cfa3s_lcfit
+    MASK: DATACFA3S
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa3s
+    FITINP:
+      <<: *fitinp_override_lowz
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L3Ksys:
+    <<: *cfa3k_lcfit
+    MASK: DATACFA3K
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cfa3k
+    FITINP:
+      <<: *fitinp_override_lowz
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  LCSPsys:
+    <<: *csp_lcfit
+    MASK: DATACSPDR3
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_csp
+    FITINP:
+      <<: *fitinp_override_lowz
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L1sys: 
+    <<: *loss1_lcfit 
+    MASK: DATALOSS1
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_loss1
+    FITINP:
+      <<: *fitinp_override_loss1
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  L2sys: 
+    <<: *loss2_lcfit 
+    MASK: DATALOSS2
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_loss2
+    FITINP:
+      <<: *fitinp_override_loss2
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  SOsys: 
+    <<: *sousa_lcfit 
+    MASK: DATASOUSA
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_sousa
+    FITINP:
+      <<: *fitinp_override_sousa
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      PRIOR_MJDSIG: 5
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  CNsys: 
+    <<: *cnia_lcfit 
+    MASK: DATACNIA
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_cnia
+    FITINP:
+      <<: *fitinp_override_cnia
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  Jsys: 
+    <<: *jrk07_lcfit 
+    MASK: DATAJRK07
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_jrk07
+    FITINP:
+      <<: *fitinp_override_jrk07
+      <<: *s3_unite_fit
+      FUDGEALL_ITER1_MAXFRAC: 0.1
+      DELCHI2_REJECT: 1.0E9
+      FITWIN_PROB: 0.000,  1.1
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+  D3YRsys: 
+    <<: *des3yr_lcfit 
+    MASK: DATA3YRDES
+    <<: *fitopts_syst
+    SNLCINP:
+      <<: *snlcinp_override_des3yr
+    FITINP:
+      <<: *fitinp_override_des3yr
+      <<: *s3_unite_fit
+    OPTS:
+      OPT_SNCID_LIST: 1
+      <<: *batchinfo_26
+
+# For Pantheon+ sim-data 
+  # Hsys: 
+  #   <<: *hst_lcfit
+  #   MASK: SIMHST
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_hst
+  #   FITINP:
+  #     <<: *fitinp_override_hst
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  # PPLsys: 
+  #   <<: *pplowz_lcfit 
+  #   MASK: SIMPPLOWZ
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_pplowz
+  #   FITINP:
+  #     <<: *fitinp_override_pplowz
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  # PSsys:
+  #   <<: *ps1_lcfit
+  #   MASK: SIMPS1
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_ps1sim
+  #   FITINP:
+  #     <<: *fitinp_override_ps1
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  # SNSsys:
+  #   <<: *snls_lcfit
+  #   MASK: SIMSNLS
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_snlssim
+  #   FITINP:
+  #     <<: *fitinp_override_snls
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+  # SDSsys:
+  #   <<: *sdss_lcfit
+  #   MASK: SIMSDSS
+  #   <<: *fitopts_syst
+  #   SNLCINP:
+  #     <<: *snlcinp_override_sdsssim
+  #   FITINP:
+  #     <<: *fitinp_override_sdss
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     OPT_SNCID_LIST: 1
+  #     <<: *batchinfo_26
+
+# - - - - - - -- - 
+# pull in already prepared LCFIT on BCOR & BCOR systematics
+
+#### DES-SN5YR #### 
+  D3:
+    <<: *desia_lcfit
+    MASK: [DESBCOR, DESCCPRIOR]
+    SNLCINP:
+      <<: *snlcinp_override_des
+    FITINP:
+      <<: *fitinp_override_des
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_50
+      BATCH_MEM: 8GB
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/D3_DESCCPRIOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/D3_DESBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D3_DESBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D3_DESBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D3_DESBCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D3_DESBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D3_DESBCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D3_DESBCOR_COLORFUDGE
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D3_DESBCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D3_DESBCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D3_DESBCOR_SVA
+
+  F3:
+    <<: *found_lcfit
+    MASK: FOUNDBCOR
+    SNLCINP:
+      <<: *snlcinp_override_found
+    FITINP:
+      <<: *fitinp_override_found
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_20
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/F3_FOUNDBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/F3_FOUNDBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/F3_FOUNDBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/F3_FOUNDBCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/F3_FOUNDBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/F3_FOUNDBCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/F3_FOUNDBCOR_COLORFUDGE
+
+### Pantheon+ ####
+  P3:
+    <<: *ps1_lcfit
+    MASK: PS1BCOR
+    SNLCINP:
+      <<: *snlcinp_override_ps1sim
+    FITINP:
+      <<: *fitinp_override_ps1
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_30
+      BATCH_MEM: 8GB
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/P3_PS1BCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/P3_PS1BCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/P3_PS1BCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/P3_PS1BCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/P3_PS1BCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/P3_PS1BCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/P3_PS1BCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/P3_PS1BCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/P3_PS1BCOR_COLORFUDGE
+
+  SN3:
+    <<: *snls_lcfit
+    MASK: SNLSBCOR
+    SNLCINP:
+      <<: *snlcinp_override_snlssim
+    FITINP:
+      <<: *fitinp_override_snls
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_30
+      BATCH_MEM: 8GB
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SN3_SNLSBCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SN3_SNLSBCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/SN3_SNLSBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SN3_SNLSBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SN3_SNLSBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SN3_SNLSBCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SN3_SNLSBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SN3_SNLSBCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SN3_SNLSBCOR_COLORFUDGE
+
+  SD3:
+    <<: *sdss_lcfit
+    MASK: SDSSBCOR
+    SNLCINP:
+      <<: *snlcinp_override_sdsssim
+    FITINP:
+      <<: *fitinp_override_sdss
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_30
+      BATCH_MEM: 8GB
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SD3_SDSSBCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SD3_SDSSBCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/SD3_SDSSBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SD3_SDSSBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SD3_SDSSBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SD3_SDSSBCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/SD3_SDSSBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SD3_SDSSBCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/SD3_SDSSBCOR_COLORFUDGE
+
+  H3:
+    <<: *hst_lcfit
+    MASK: HSTBCOR
+    SNLCINP:
+      <<: *snlcinp_override_hst
+    FITINP:
+      <<: *fitinp_override_hst
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_20
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/H3_HSTBCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/H3_HSTBCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/H3_HSTBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/H3_HSTBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/H3_HSTBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/H3_HSTBCOR_DUST3
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/H3_HSTBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/H3_HSTBCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/H3_HSTBCOR_COLORFUDGE
+
+  PPL3:
+    <<: *pplowz_lcfit 
+    MASK: PPLOWZ_BCOR
+    SNLCINP:
+      <<: *snlcinp_override_pplowz
+    FITINP:
+      <<: *fitinp_override_pplowz
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_20
+    EXTERNAL_DIRS: # For the re-run PPLOWZ jobs, everything was done in SYS1 file.
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_NOMINALV2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST1V2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST2V2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST3V2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_W22V2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_BS21V2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/PPL3_PPLOWZ_BCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/PPL3_PPLOWZ_BCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/PPL3_PPLOWZ_BCOR_BS21
+      #- $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/PPL3_PPLOWZ_BCOR_COLORFUDGE
+
+  D33:
+    <<: *des3yr_lcfit
+    MASK: DES3YR
+    SNLCINP:
+      <<: *snlcinp_override_des3yr
+    FITINP:
+      <<: *fitinp_override_des
+      <<: *s3_unite_fit
+    OPTS:
+      <<: *batchinfo_40
+      BATCH_MEM: 8GB
+    EXTERNAL_DIRS:
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D33_DES3YRBCOR_EFF_ZSPEC1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D33_DES3YRBCOR_EFF_ZSPEC2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_NOMINAL/2_LCFIT/D33_DES3YRBCOR_NOMINAL
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D33_DES3YRBCOR_DUST1
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D33_DES3YRBCOR_DUST2
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D33_DES3YRBCOR_DUST3
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS1/2_LCFIT/D33_DES3YRBCOR_W22
+      - $PIPPIN_OUTPUT/UNITE_BCOR_SYS2/2_LCFIT/D33_DES3YRBCOR_BS21
+
+# # ======================================================================
+
+CLASSIFICATION:
+  SNNTESTV19_z_data:
+    CLASSIFIER: SuperNNovaClassifier
+    MODE: predict
+    GPU: False
+    MASK: DATADES
+    OPTS:
+      MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINV19_z_TRAINDES_V19/model.pt
+      VARIANT: vanilla # or "variational" or "bayesian". Defaults to "vanilla"
+      REDSHIFT: True   # Use redshift info when classifying. Defaults to True.
+      NORM: cosmo      # LC norm options are "perfilter" or "cosmo".
+      BATCH_REPLACE:
+        REPLACE_MEM: 4GB
+        REPLACE_WALLTIME: "02:00:00"
+
+  # SNNTESTV19_z_sim: #SNNTESTV19_z_sim: #PROB_SNNV19
+  #   CLASSIFIER: SuperNNovaClassifier
+  #   MODE: predict
+  #   GPU: False
+  #   MASK: SIMDES
+  #   OPTS:
+  #     MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINV19_z_TRAINDES_V19/model.pt
+  #     VARIANT: vanilla # or "variational" or "bayesian". Defaults to "vanilla"
+  #     REDSHIFT: True   # Use redshift info when classifying. Defaults to True.
+  #     NORM: cosmo      # LC norm options are "perfilter" or "cosmo".
+  #     BATCH_REPLACE:
+  #       REPLACE_MEM: 4GB
+  #       REPLACE_WALLTIME: "02:00:00"
+
+  SNNTESTJ17_z_data:
+    CLASSIFIER: SuperNNovaClassifier
+    MODE: predict
+    GPU: False
+    MASK: DATADES
+    OPTS:
+      MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINJ17_z_TRAINDES_J17/model.pt
+      VARIANT: vanilla # or "variational" or "bayesian". Defaults to "vanilla"
+      REDSHIFT: True   # Use redshift info when classifying. Defaults to True.
+      NORM: cosmo      # LC norm options are "perfilter" or "cosmo".
+      BATCH_REPLACE:
+        REPLACE_MEM: 4GB
+        REPLACE_WALLTIME: "02:00:00"
+
+  # PROB_SNNJ17: #SNNTESTJ17_z_sim:
+  #   CLASSIFIER: SuperNNovaClassifier
+  #   MODE: predict
+  #   GPU: False
+  #   MASK: SIMDES
+  #   OPTS:
+  #     MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINJ17_z_TRAINDES_J17/model.pt
+  #     VARIANT: vanilla # or "variational" or "bayesian". Defaults to "vanilla"
+  #     REDSHIFT: True   # Use redshift info when classifying. Defaults to True.
+  #     NORM: cosmo      # LC norm options are "perfilter" or "cosmo".
+  #     BATCH_REPLACE:
+  #       REPLACE_MEM: 4GB
+  #       REPLACE_WALLTIME: "02:00:00"
+
+  SNNTESTDESCC_z_data:
+    CLASSIFIER: SuperNNovaClassifier
+    MODE: predict
+    GPU: False
+    MASK: DATADES
+    OPTS:
+      MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINDESCC_z_TRAINDES_DESCC/model.pt
+      VARIANT: vanilla   # or "variational" or "bayesian". Defaults to "vanilla"
+      REDSHIFT: True     # Use redshift info when classifying. Defaults to True.
+      NORM: cosmo        # LC norm options are "perfilter" or "cosmo".
+      BATCH_REPLACE:
+        REPLACE_MEM: 4GB
+        REPLACE_WALLTIME: "02:00:00"
+ 
+  # PROB_SNNDESCC: #SNNTESTDESCC_z_sim:
+  #   CLASSIFIER: SuperNNovaClassifier
+  #   MODE: predict
+  #   GPU: False
+  #   MASK: SIMDES
+  #   OPTS:
+  #     MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNNTRAINDESCC_z_TRAINDES_DESCC/model.pt
+  #     VARIANT: vanilla   # or "variational" or "bayesian". Defaults to "vanilla"
+  #     REDSHIFT: True     # Use redshift info when classifying. Defaults to True.
+  #     NORM: cosmo        # LC norm options are "perfilter" or "cosmo".
+  #     BATCH_REPLACE:
+  #       REPLACE_MEM: 4GB
+  #       REPLACE_WALLTIME: "02:00:00"
+
+  # The scone BASE input file triggers pippin to use scone that was refactored after
+  # DES-SN5YR. The refactor is organizational and does not impact training or predict mode.
+  # Removing BASE input file results in using the origina/legacy scone code, but the 
+  # legacy code may not be supported in distant future.
+  #
+  SCONETESTV19_z_data:
+    CLASSIFIER: SconeClassifier
+    BASE: $SNDATA_ROOT/sample_input_files/DES-SN5YR/base_files/scone/scone_des5yr.input
+    MODE: predict
+    MASK: DATADES
+    GPU: False # --> set this to True if your testing sample is LARGE 
+    OPTS:
+      TRAINED_MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SCONEV19
+      BATCH_REPLACE:
+        REPLACE_MEM: 20GB
+        REPLACE_WALLTIME: "02:00:00"
+
+  # PROB_SCONE: #SCONETESTV19_z_sim:
+  #   CLASSIFIER: SconeClassifier
+  #   BASE: $SNDATA_ROOT/sample_input_files/DES-SN5YR/base_files/scone/scone_des5yr.input
+  #   MODE: predict
+  #   MASK: SIMDES
+  #   GPU: False # --> set this to True if your testing sample is LARGE 
+  #   OPTS:
+  #     TRAINED_MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SCONEV19
+  #     BATCH_REPLACE:
+  #       REPLACE_MEM: 20GB
+  #       REPLACE_WALLTIME: "02:00:00"
+
+  SNIRFTESTV19_data:
+    CLASSIFIER: SnirfClassifier
+    MODE: predict
+    MASK: DATADES
+    OPTS:
+      MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNIRFTRAIN_V19_T_TRAINDES_V19/model.pkl
+
+  # PROB_SNIRFV19: #SNIRFTESTV19_sim:
+  #   CLASSIFIER: SnirfClassifier
+  #   MODE: predict
+  #   MASK: SIMDES
+  #   OPTS:
+  #     MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SNIRFTRAIN_V19_T_TRAINDES_V19/model.pkl
+
+  SCONETESTV19_z_bcor:
+    CLASSIFIER: SconeClassifier
+    BASE: $SNDATA_ROOT/sample_input_files/DES-SN5YR/base_files/scone/scone_des5yr.input
+    MODE: predict
+    MASK: DESBCOR
+    GPU: False # --> set this to True if your testing sample is LARGE 
+    OPTS:
+      TRAINED_MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SCONEV19
+      BATCH_REPLACE:
+        REPLACE_MEM: 60GB
+        REPLACE_WALLTIME: "04:00:00"
+
+  SCONETESTV19_z_ccbcor:
+    CLASSIFIER: SconeClassifier
+    BASE: $SNDATA_ROOT/sample_input_files/DES-SN5YR/base_files/scone/scone_des5yr.input
+    MODE: predict
+    MASK: DESCCPRIOR
+    GPU: False # --> set this to True if your testing sample is LARGE 
+    OPTS:
+      TRAINED_MODEL: $SNDATA_ROOT/models/classifiers/DES-SN5YR/SCONEV19
+      BATCH_REPLACE:
+        REPLACE_MEM: 60GB
+        REPLACE_WALLTIME: "04:00:00"
+
+  SNIRFTESTV19_bcor:
+    MASK: DESBCOR
+    <<: *perfect_class
+
+  SNNTESTV19_z_bcor:
+    MASK: DESBCOR
+    <<: *perfect_class
+
+  SNNTESTJ17_z_bcor:
+    MASK: DESBCOR
+    <<: *perfect_class
+
+  SNNTESTDESCC_z_bcor:
+    MASK: DESBCOR
+    <<: *perfect_class
+
+  SNIRFTESTV19_ccbcor:
+    MASK: DESCCPRIOR
+    <<: *perfect_class
+
+  SNNTESTV19_z_ccbcor:
+    MASK: DESCCPRIOR
+    <<: *perfect_class
+
+  SNNTESTJ17_z_ccbcor:
+    MASK: DESCCPRIOR
+    <<: *perfect_class
+
+  SNNTESTDESCC_z_ccbcor:
+    MASK: DESCCPRIOR
+    <<: *perfect_class
+
+AGGREGATION:
+  AGG:
+    MERGE_CLASSIFIERS:
+    # rename everything; BiasCor classification  is actually fake (perfect classifier is used
+      PROB_SNNV19:   [SNNTESTV19_z_data,    SNNTESTV19_z_sim,    SNNTESTV19_z_bcor,   SNNTESTV19_z_ccbcor]  
+      PROB_SNNJ17:   [SNNTESTJ17_z_data,    SNNTESTJ17_z_sim,    SNNTESTJ17_z_bcor,   SNNTESTJ17_z_ccbcor]
+      PROB_SNNDESCC: [SNNTESTDESCC_z_data,  SNNTESTDESCC_z_sim,  SNNTESTDESCC_z_bcor, SNNTESTDESCC_z_ccbcor]
+      PROB_SNIRFV19: [SNIRFTESTV19_data,    SNIRFTESTV19_sim,    SNIRFTESTV19_bcor,   SNIRFTESTV19_ccbcor]
+      PROB_SCONE:    [SCONETESTV19_z_data,  SCONETESTV19_z_sim,  SCONETESTV19_z_bcor, SCONETESTV19_z_ccbcor]
+
+MERGE:
+  MERGE:
+
+# ======================================================================
+
+#SNFsys references the SNLS light-curve fits with the per-SN filter calirbation updates.
+
+BIASCOR: 
+  0D_DATA:
+    BASE: $Unite/base_files/bbc/BBC_Unite-0D.input
+    DATA: [L3Ksys_DATACFA3K, L3Ssys_DATACFA3S, L42sys_DATACFA4P2, L41sys_DATACFA4P1, LCSPsys_DATACSPDR3, Dsys_DATADES5YRSMP, Fsys_DATAFOUND, Psys_DATAPS1, SNFsys_DATASNLS, SDsys_DATASDSS, HCsys_DATAHST_CANDELS, HTsys_DATAHST_TREASURY, HSsys_DATAHST_SNAP, CF1sys_DATACFA1, CF2sys_DATACFA2, CSPsys_DATAcephCSPDR3, CNsys_DATACNIA, SOsys_DATASOUSA, L1sys_DATALOSS1, L2sys_DATALOSS2, Jsys_DATAJRK07]
+
+  0D_SIM:
+    BASE: $Unite/base_files/bbc/BBC_Unite-0D.input
+    DATA: [PPLsys_SIMPPLOWZ, Hsys_SIMHST, SDSsys_SIMSDSS, SNSsys_SIMSNLS, PSsys_SIMPS1, FSsys_SIMFOUND, DSsys_SIMDES_IA, DSsys_SIMDES_CC] 
+
+  # NOMINAL_SIM:
+  #   BASE: $Unite/base_files/bbc/BBC_Unite.input
+  #   DATA: [PPLsys_SIMPPLOWZ, Hsys_SIMHST, SDSsys_SIMSDSS, SNSsys_SIMSNLS, PSsys_SIMPS1, FSsys_SIMFOUND, DSsys_SIMDES_IA, DSsys_SIMDES_CC] 
+  #   SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_NOMINAL]
+  #   CONSISTENT_SAMPLE: True
+  #   MUOPTS:
+  #     FIXAB:
+  #       OPTS:
+  #         p1: 0.16
+  #         p2: 3.10
+  #         <<: *no_chi2max
+  #     MASSSTEPLOC:  # change location of the mass step
+  #       OPTS:
+  #         p7: 10.2
+  #         <<: *no_chi2max
+  #     ALPHAEVOL:  # allow redshift dependent evolution of alpha
+  #       OPTS:
+  #         u3: 1
+  #         <<: *no_chi2max
+  #     BETAEVOL:  # allow redshift dependent evolution of beta
+  #       OPTS:
+  #         u4: 1
+  #         <<: *no_chi2max
+  #     GAMMAEVOL:  # allow redshift dependent evolution of gamma
+  #       OPTS:
+  #         u6: 1
+  #         <<: *no_chi2max
+  #     SIGINT_MODEL:
+  #       OPTS:
+  #         <<: *bbc4d_flatsigint
+  #         <<: *no_chi2max
+  #     BS21:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_BS21, H3_HSTBCOR_BS21, SD3_SDSSBCOR_BS21, SN3_SNLSBCOR_BS21, P3_PS1BCOR_BS21, F3_FOUNDBCOR_BS21, D3_DESBCOR_BS21]
+  #       OPTS:
+  #         <<: *no_chi2max
+  #     DUST1:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST1, H3_HSTBCOR_DUST1, SD3_SDSSBCOR_DUST1, SN3_SNLSBCOR_DUST1, P3_PS1BCOR_DUST1, F3_FOUNDBCOR_DUST1, D3_DESBCOR_DUST1]
+  #       OPTS:
+  #         <<: *no_chi2max
+  #     DUST2:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST2, H3_HSTBCOR_DUST2, SD3_SDSSBCOR_DUST2, SN3_SNLSBCOR_DUST2, P3_PS1BCOR_DUST2, F3_FOUNDBCOR_DUST2, D3_DESBCOR_DUST2]
+  #       OPTS:
+  #         <<: *no_chi2max
+  #     DUST3:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST3, H3_HSTBCOR_DUST3, SD3_SDSSBCOR_DUST3, SN3_SNLSBCOR_DUST3, P3_PS1BCOR_DUST3, F3_FOUNDBCOR_DUST3, D3_DESBCOR_DUST3]
+  #       OPTS:
+  #         <<: *no_chi2max
+  #     W22:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_W22, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_W22, SN3_SNLSBCOR_W22, P3_PS1BCOR_W22, F3_FOUNDBCOR_W22, D3_DESBCOR_W22] #### H3_HSTBCOR_W22
+  #       OPTS:
+  #         <<: *no_chi2max
+  #     SVAHOST: 
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_SVA]
+  #       OPTS:
+  #         <<: *bbc4d_sigint_color
+  #         <<: *no_chi2max
+  #     EFF_ZSPEC1:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_EFF_ZSPEC1] 
+  #       OPTS:
+  #         <<: *bbc4d_sigint_color
+  #         <<: *no_chi2max
+  #     EFF_ZSPEC2:
+  #       SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_EFF_ZSPEC2] 
+  #       OPTS:
+  #         <<: *bbc4d_sigint_color
+  #         <<: *no_chi2max
+  #     <<: *hostmass_realisations
+  #   OPTS:
+  #     <<: *batchinfo_100
+  #     restore_des5yr:  0 # This removes a CC bug. This flag will not not be required after DOVEKIE analysis
+  #     BATCH_MEM: 32000
+  #     chi2max: 16
+
+
+  NOMINAL_DATA:
+    BASE: $Unite/base_files/bbc/BBC_Unite_BEAMS.input
+    DATA: [Lsys_DATALOWZ, Dsys_DATADES5YRSMP, Fsys_DATAFOUND, Psys_DATAPS1, SNFsys_DATASNLS, SDsys_DATASDSS, HCsys_DATAHST_CANDELS, HTsys_DATAHST_TREASURY, HSsys_DATAHST_SNAP, CF1sys_DATACFA1, CF2sys_DATACFA2, CSPsys_DATAcephCSPDR3, CNsys_DATACNIA, SOsys_DATASOUSA, L1sys_DATALOSS1, L2sys_DATALOSS2, Jsys_DATAJRK07]
+    SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_NOMINAL]
+    CONSISTENT_SAMPLE: True
+    MUOPTS:
+      FIXAB:
+        OPTS:
+          p1: 0.16
+          p2: 3.10
+          <<: *no_chi2max
+      MASSSTEPLOC:  # change location of the mass step
+        OPTS:
+          p7: 10.2
+          <<: *no_chi2max
+      ALPHAEVOL:  # allow redshift dependent evolution of alpha
+        OPTS:
+          u3: 1
+          <<: *no_chi2max
+      BETAEVOL:  # allow redshift dependent evolution of beta
+        OPTS:
+          u4: 1
+          <<: *no_chi2max
+      GAMMAEVOL:  # allow redshift dependent evolution of gamma
+        OPTS:
+          u6: 1
+          <<: *no_chi2max
+      SIGINT_MODEL:
+        OPTS:
+          <<: *bbc4d_flatsigint
+          <<: *no_chi2max
+      BS21:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_BS21, H3_HSTBCOR_BS21, SD3_SDSSBCOR_BS21, SN3_SNLSBCOR_BS21, P3_PS1BCOR_BS21, F3_FOUNDBCOR_BS21, D3_DESBCOR_BS21]
+        OPTS:
+          <<: *no_chi2max
+      DUST1:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST1, H3_HSTBCOR_DUST1, SD3_SDSSBCOR_DUST1, SN3_SNLSBCOR_DUST1, P3_PS1BCOR_DUST1, F3_FOUNDBCOR_DUST1, D3_DESBCOR_DUST1]
+        OPTS:
+          <<: *no_chi2max
+      DUST2:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST2, H3_HSTBCOR_DUST2, SD3_SDSSBCOR_DUST2, SN3_SNLSBCOR_DUST2, P3_PS1BCOR_DUST2, F3_FOUNDBCOR_DUST2, D3_DESBCOR_DUST2]
+        OPTS:
+          <<: *no_chi2max
+      DUST3:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_DUST3, H3_HSTBCOR_DUST3, SD3_SDSSBCOR_DUST3, SN3_SNLSBCOR_DUST3, P3_PS1BCOR_DUST3, F3_FOUNDBCOR_DUST3, D3_DESBCOR_DUST3]
+        OPTS:
+          <<: *no_chi2max
+      W22:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_W22, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_W22, SN3_SNLSBCOR_W22, P3_PS1BCOR_W22, F3_FOUNDBCOR_W22, D3_DESBCOR_W22] #### H3_HSTBCOR_W22
+        OPTS:
+          <<: *no_chi2max
+      SVAHOST: 
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_SVA]
+        OPTS:
+          <<: *bbc4d_sigint_color
+          <<: *no_chi2max
+      EFF_ZSPEC1:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_EFF_ZSPEC1] 
+        OPTS:
+          <<: *bbc4d_sigint_color
+          <<: *no_chi2max
+      EFF_ZSPEC2:
+        SIMFILE_BIASCOR: [PPL3_PPLOWZ_BCOR_NOMINAL, H3_HSTBCOR_NOMINAL, SD3_SDSSBCOR_NOMINAL, SN3_SNLSBCOR_NOMINAL, P3_PS1BCOR_NOMINAL, F3_FOUNDBCOR_NOMINAL, D3_DESBCOR_EFF_ZSPEC2] 
+        OPTS:
+          <<: *bbc4d_sigint_color
+          <<: *no_chi2max  
+      <<: *hostmass_realisations
+    OPTS:
+      <<: *batchinfo_50
+      restore_des5yr:  0 # This removes a CC bug. This flag will not not be required after DOVEKIE analysis
+      BATCH_MEM: 32000
+      chi2max: 16
+
+# # # ===========================================================================
+
+CREATE_COV:
+  COV_DATA_UNBIN:
+    MASK: NOMINAL_DATA
+    OPTS:
+      <<: *batchinfo_10
+      SUBTRACT_VPEC: False
+      BINNED:  False
+      MUOPT_SCALES:
+        DUST1: 0.500   # 1/sqrt(4)
+        DUST2: 0.500
+        DUST3: 0.500
+        BS21: 0.500
+        HOSTMASS1: 0.316  # 1/sqrt(10)
+        HOSTMASS2: 0.316
+        HOSTMASS3: 0.316
+        HOSTMASS4: 0.316
+        HOSTMASS5: 0.316
+        HOSTMASS6: 0.316
+        HOSTMASS7: 0.316
+        HOSTMASS8: 0.316
+        HOSTMASS9: 0.316
+        HOSTMASS10: 0.316
+      EXTRA_COVS:
+        - "DUP_SIGINT         1.0 $Unite/base_files/duplicate_cid_cov/Unite_duplicate_cid.cov"
+        - "VPEC_2MRS_DIAG     .7  $Unite/base_files/VPEC/mucovsys_vpec_unite_2MRS_STAT.cov" 
+        - "VPEC_DARCY_DIAG    .7  $Unite/base_files/VPEC/mucovsys_vpec_unite_2M++ILOS_STAT.cov"
+        - "VPEC_DARCY_OFFDIAG .7  $Unite/base_files/VPEC/mucovsys_vpec_unite_2M++ILOS_OFFDIAG.cov"
+      COVOPTS:
+        - "[NOSYS]        [=DEFAULT,+DUP_SIGINT]"
+        - "[STATONLY]     [=DEFAULT,=DEFAULT]"
+        - "[MASSLOC]      [=DEFAULT,+MASSSTEP]"
+        - "[ALPHAEVOL]    [=DEFAULT,=ALPHAEVOL]"
+        - "[BETAEVOL]     [=DEFAULT,=BETAEVOL]"
+        - "[GAMMAEVOL]    [=DEFAULT,=GAMMAEVOL]"
+        - "[FIXAB]        [=DEFAULT,=FIXAB]"
+        - "[SIGINT_MODEL] [=DEFAULT,=SIGINT_MODEL]"
+        - "[VPEC]         [=DEFAULT,+VPEC]"
+        - "[MWEBV]        [=MWEBV,=DEFAULT]"
+        - "[CAL_SALT2]    [+cal,=DEFAULT]"
+        - "[CALSPEC]      [=CALSPEC,=DEFAULT]"
+        - "[ZSHIFT]       [=zshift,=DEFAULT]"
+        - "[COLORLAW]     [=COLORLAW,=DEFAULT]"
+        - "[BS21]         [=DEFAULT,=BS21,0.500]"
+        - "[DUST1]        [=DEFAULT,=DUST1,0.500]" 
+        - "[DUST2]        [=DEFAULT,=DUST2,0.500]"
+        - "[DUST3]        [=DEFAULT,=DUST3,0.500]"
+        - "[W22]          [=DEFAULT,=W22]"
+        - "[SVAHOST]      [=DEFAULT,=SVAHOST]"
+        - "[EFF_ZSPEC]    [=DEFAULT,+EFF_ZSPEC]"
+        - "[MASS_UNC]     [=DEFAULT,+HOSTMASS]"
+
+  # COV_SIM_UNBIN:
+  #   MASK: NOMINAL_SIM
+  #   OPTS:
+  #     <<: *batchinfo_5
+  #     SUBTRACT_VPEC: False
+  #     BINNED: False
+  #     MUOPT_SCALES:
+  #       DUST1: 0.577   # 1/sqrt(3)
+  #       DUST2: 0.577
+  #       DUST3: 0.577 
+  #       HOSTMASS1: 0.316  # 1/sqrt(10)
+  #       HOSTMASS2: 0.316
+  #       HOSTMASS3: 0.316
+  #       HOSTMASS4: 0.316
+  #       HOSTMASS5: 0.316
+  #       HOSTMASS6: 0.316
+  #       HOSTMASS7: 0.316
+  #       HOSTMASS8: 0.316
+  #       HOSTMASS9: 0.316
+  #       HOSTMASS10: 0.316
+  #     COVOPTS:
+  #       - "[NOSYS]          [=DEFAULT,=DEFAULT]"
+  #       - "[BS21]         [=DEFAULT,=BS21,0.500]"
+  #       - "[DUST1]        [=DEFAULT,=DUST1,0.500]" 
+  #       - "[DUST2]        [=DEFAULT,=DUST2,0.500]"
+  #       - "[DUST3]        [=DEFAULT,=DUST3,0.500]"
+  #       - "[W22]            [=DEFAULT,=W22]"
+  #       - "[MWEBV]          [=MWEBV,=DEFAULT]"
+  #       - "[CAL_SALT2]      [+cal,=DEFAULT]"
+  #       - "[CALSPEC]        [=CALSPEC,=DEFAULT]"
+  #       - "[ZSHIFT]         [=zshift,=DEFAULT]"
+  #       - "[MASSLOC]        [=DEFAULT,+MASSSTEP]"
+  #       - "[ALPHAEVOL]      [=DEFAULT,=ALPHAEVOL]"
+  #       - "[BETAEVOL]       [=DEFAULT,=BETAEVOL]"
+  #       - "[GAMMAEVOL]      [=DEFAULT,=GAMMAEVOL]"
+  #       - "[COLORLAW]       [=COLORLAW,=DEFAULT]"
+  #       - "[FIXAB]          [=DEFAULT,=FIXAB]"
+  #       - "[SIGINT_MODEL]   [=DEFAULT,=SIGINT_MODEL]"
+  #       - "[SVAHOST]        [=DEFAULT,=SVAHOST]"
+  #       - "[EFF_ZSPEC]      [=DEFAULT,+EFF_ZSPEC]"
+  #       - "[MASS_UNC]       [=DEFAULT,+HOSTMASS]"
+
+ # ========================================================
+COSMOFIT:
+  WFIT:
+    FLCDM_FLATprior:
+      MASK: COV_DATA_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_20      
+        WFITOPTS:
+          - /FLCDM_FLATpri/ -lcdm -ommin 0.0 -ommax 1.0 -omsteps 401  -ompri 0.315 -dompri 10 
+
+    wCDM_FLATprior:
+      MASK: COV_DATA_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_50
+        WFITOPTS:
+          - /wCDM_FLATpri/ -wsteps 401 -ommin 0.0 -ommax 1.0 -omsteps 201  -ompri 0.315 -dompri 10 
+
+    wCDM_CMBprior:  # CMB prior sensitivity of Planck 2020 using R and sigma_Rcmb=0.0057
+      MASK: COV_DATA_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_30
+        WFITOPTS:
+          - /wCDM_CMBpri/ -wsteps 401 -ommin 0.2 -ommax 0.4 -omsteps  101   -cmb_sim -sigma_Rcmb 0.0057 
+
+    FLCDM_FLATpriorSIM:
+      MASK: COV_SIM_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_20      
+        WFITOPTS:
+          - /FLCDM_FLATpri/ -lcdm -ommin 0.0 -ommax 1.0 -omsteps 401  -ompri 0.315 -dompri 10 
+
+    wCDM_FLATpriorSIM:
+      MASK: COV_SIM_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_50
+        WFITOPTS:
+          - /wCDM_FLATpri/ -wsteps 401 -ommin 0.0 -ommax 1.0 -omsteps 201  -ompri 0.315 -dompri 10 
+
+    wCDM_CMBpriorSIM:  # CMB prior sensitivity of Planck 2020 using R and sigma_Rcmb=0.0057
+      MASK: COV_SIM_UNBIN
+      OPTS:
+        <<: *blind_wfit
+        <<: *batchinfo_30
+        WFITOPTS:
+          - /wCDM_CMBpri/ -wsteps 401 -ommin 0.2 -ommax 0.4 -omsteps  101   -cmb_sim -sigma_Rcmb 0.0057 
+
+# # # === END: 

@@ -1,0 +1,22 @@
+# ------------------------------------------
+# specify spectral template for SNIa
+SN_SED:    Hsiao07.dat 
+BD17_SED:  bd_17d4708_stisnic_007.dat
+VEGA_SED:  alpha_lyr_stis_003.dat   
+
+# specify filters :  
+MAGSYSTEM: AB
+FILTSYSTEM: COUNT
+FILTPATH:  $Unite/SALT3/filters/DES-SN3YR_DECam
+SURVEY: DES
+FILTER:  DES-g   DECam_g.dat   0.0+0.0023
+FILTER:  DES-r   DECam_r.dat   0.0+0.0011
+FILTER:  DES-i   DECam_i.dat   0.0+0.0037
+FILTER:  DES-z   DECam_z.dat   0.0-0.0066
+
+# wavelength range for filters and primary ref
+LAMBDA_RANGE: 2100 12000
+
+# define output file to store calibration info
+OUTFILE: calib_Unite_DES-SN5YR.fits
+

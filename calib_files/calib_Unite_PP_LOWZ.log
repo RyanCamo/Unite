@@ -1,0 +1,278 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_PP_LOWZ.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/ZPOFF.DAT => no ZP offsets. 
+    ( 1) CFA3S-U/a  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_U_modtran.dat 
+    ( 2) CFA3S-B/b  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_B_modtran.dat+70 
+    ( 3) CFA3S-V/c  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_V_modtran.dat 
+    ( 4) CFA3S-R/d  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_R_modtran.dat 
+    ( 5) CFA3S-I/e  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_I_modtran.dat 
+    ( 6) CFA3K-U/f  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_U_modtran.dat 
+    ( 7) CFA3K-B/g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_B_modtran.dat+70 
+    ( 8) CFA3K-V/h  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_V_modtran.dat 
+    ( 9) CFA3K-r/i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_r_modtran.dat 
+    (10) CFA3K-i/j  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_i_modtran.dat 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//ZPOFF.DAT => no ZP offsets. 
+    (11) CSP-u/t  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//u_tel_ccd_atm_ext_1.2.dat 
+    (12) CSP-g/y  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//g_tel_ccd_atm_ext_1.2.dat 
+    (13) CSP-r/z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//r_tel_ccd_atm_ext_1.2.dat 
+    (14) CSP-i/A  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//i_tel_ccd_atm_ext_1.2.dat 
+    (15) CSP-B/u  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//B_tel_ccd_atm_ext_1.2.dat+50 
+    (16) CSP-V/L  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat+-50 
+    (17) CSP-o/v  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+    (18) CSP-m/w  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+    (19) CSP-n/x  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/ZPOFF.DAT => no ZP offsets. 
+    (20) CFA41-U/k  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_U_p1.dat 
+    (21) CFA4P1-B/l  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p1_modtran.dat_weighted 
+    (22) CFA4P1-V/m  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p1_modtran.dat_weighted 
+    (23) CFA4P1-r/n  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p1_modtran.dat_weighted 
+    (24) CFA4P1-i/o  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p1_modtran.dat_weighted 
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/ZPOFF.DAT => no ZP offsets. 
+    (25) CFA4P2-B/p  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p2_modtran.dat_weighted+-20 
+    (26) CFA4P2-V/q  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p2_modtran.dat_weighted+20 
+    (27) CFA4P2-r/r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p2_modtran.dat_weighted+20 
+    (28) CFA4P2-i/s  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p2_modtran.dat_weighted+20 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/ZPOFF.DAT => no ZP offsets. 
+    (29) Bessell-U/B  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+    (30) Bessell-B/C  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+    (31) Bessell-V/D  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+    (32) Bessell-R/E  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+    (33) Bessell-I/F  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/ZPOFF.DAT => no ZP offsets. 
+    (34) Bessell-U/G  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+    (35) Bessell-B/H  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+    (36) Bessell-V/I  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+    (37) Bessell-R/J  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+    (38) Bessell-I/K  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  20000 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_PP_LOWZ.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_U_modtran.dat 
+	 Filter-01  CFA3S-U/a :  28 values from  2950 to  4300 A, <lam>= 3608 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_B_modtran.dat+70 
+	 Filter-02  CFA3S-B/b :  51 values from  3520 to  6020 A, <lam>= 4423 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_V_modtran.dat 
+	 Filter-03  CFA3S-V/c :  45 values from  4700 to  6900 A, <lam>= 5417 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_R_modtran.dat 
+	 Filter-04  CFA3S-R/d :  49 values from  5400 to 10200 A, <lam>= 6581 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/4sh_I_modtran.dat 
+	 Filter-05  CFA3S-I/e :  43 values from  6900 to 11100 A, <lam>= 8000 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_U_modtran.dat 
+	 Filter-06  CFA3K-U/f :  50 values from  3450 to  5900 A, <lam>= 4351 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_B_modtran.dat+70 
+	 Filter-07  CFA3K-B/g :  50 values from  3520 to  5970 A, <lam>= 4421 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_V_modtran.dat 
+	 Filter-08  CFA3K-V/h :  44 values from  4700 to  6850 A, <lam>= 5409 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_r_modtran.dat 
+	 Filter-09  CFA3K-r/i :  45 values from  5250 to  7450 A, <lam>= 6244 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CFA3_native/KC_i_modtran.dat 
+	 Filter-10  CFA3K-i/j :  57 values from  6300 to  9100 A, <lam>= 7668 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//u_tel_ccd_atm_ext_1.2.dat 
+	 Filter-11    CSP-u/t :  51 values from  3040 to  4040 A, <lam>= 3629 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//g_tel_ccd_atm_ext_1.2.dat 
+	 Filter-12    CSP-g/y : 101 values from  3740 to  5740 A, <lam>= 4794 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//r_tel_ccd_atm_ext_1.2.dat 
+	 Filter-13    CSP-r/z : 186 values from  5340 to  7190 A, <lam>= 6240 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//i_tel_ccd_atm_ext_1.2.dat 
+	 Filter-14    CSP-i/A :  96 values from  6720 to  8620 A, <lam>= 7631 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//B_tel_ccd_atm_ext_1.2.dat+50 
+	 Filter-15    CSP-B/u : 112 values from  3530 to  6010 A, <lam>= 4456 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat+-50 
+	 Filter-16    CSP-V/L :  91 values from  4710 to  6510 A, <lam>= 5339 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+	 Filter-17    CSP-o/v :  91 values from  4760 to  6560 A, <lam>= 5389 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+	 Filter-18    CSP-m/w :  91 values from  4760 to  6560 A, <lam>= 5389 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+	 Filter-19    CSP-n/x :  91 values from  4760 to  6560 A, <lam>= 5389 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_U_p1.dat 
+	 Filter-20  CFA41-U/k :  28 values from  2950 to  4300 A, <lam>= 3608 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p1_modtran.dat_weighted 
+	 Filter-21 CFA4P1-B/l : 224 values from  3500 to  5730 A, <lam>= 4413 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p1_modtran.dat_weighted 
+	 Filter-22 CFA4P1-V/m : 202 values from  4680 to  6690 A, <lam>= 5463 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p1_modtran.dat_weighted 
+	 Filter-23 CFA4P1-r/n : 234 values from  5200 to  7530 A, <lam>= 6294 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p1_modtran.dat_weighted 
+	 Filter-24 CFA4P1-i/o : 238 values from  6300 to  8670 A, <lam>= 7654 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p2_modtran.dat_weighted+-20 
+	 Filter-25 CFA4P2-B/p : 222 values from  3560 to  5770 A, <lam>= 4503 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p2_modtran.dat_weighted+20 
+	 Filter-26 CFA4P2-V/q : 182 values from  4800 to  6610 A, <lam>= 5487 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p2_modtran.dat_weighted+20 
+	 Filter-27 CFA4P2-r/r : 234 values from  5220 to  7550 A, <lam>= 6314 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p2_modtran.dat_weighted+20 
+	 Filter-28 CFA4P2-i/s : 238 values from  6320 to  8690 A, <lam>= 7674 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+	 Filter-29 Bessell-U/B : 224 values from  3055 to  4170 A, <lam>= 3562 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+	 Filter-30 Bessell-B/C : 402 values from  3605 to  5610 A, <lam>= 4393 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+	 Filter-31 Bessell-V/D : 462 values from  4700 to  7005 A, <lam>= 5492 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+	 Filter-32 Bessell-R/E : 702 values from  5520 to  9025 A, <lam>= 6545 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+	 Filter-33 Bessell-I/F : 442 values from  7010 to  9215 A, <lam>= 8045 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sux-shifted.dat_5A 
+	 Filter-34 Bessell-U/G : 224 values from  3055 to  4170 A, <lam>= 3562 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sb-shifted.dat_5A 
+	 Filter-35 Bessell-B/H : 402 values from  3605 to  5610 A, <lam>= 4393 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sv-shifted.dat_5A 
+	 Filter-36 Bessell-V/I : 462 values from  4700 to  7005 A, <lam>= 5492 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/sr-shifted.dat_5A 
+	 Filter-37 Bessell-R/J : 702 values from  5520 to  9025 A, <lam>= 6545 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt/si-shifted.dat_5A 
+	 Filter-38 Bessell-I/K : 442 values from  7010 to  9215 A, <lam>= 8045 
+
+ Global wave range of all filters: 2950 to 11100 A 
+ Final wavelength storage range: 2950 to 11100 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1791 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  20000 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat 
+   Read 2855 lambda bins from 1710 to 11097 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 2950 to 11100 A
+	 Flam(BD17,LAM=2950.0) = 4.307861e-13 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+           CFA3S-U/a (  BD17)   6.416e+01  10.4413   9.6930  -0.7483  
+           CFA3S-B/b (  BD17)   1.224e+02   9.7528   9.8397   0.0869  
+           CFA3S-V/c (  BD17)   1.361e+02   9.4612   9.4667   0.0055  
+           CFA3S-R/d (  BD17)   2.072e+02   9.3262   9.1435  -0.1827  
+           CFA3S-I/e (  BD17)   1.738e+02   9.2551   8.8544  -0.4007  
+           CFA3K-U/f (  BD17)   1.209e+02   9.7922   9.7240  -0.0682  
+           CFA3K-B/g (  BD17)   1.232e+02   9.7543   9.8603   0.1060  
+           CFA3K-V/h (  BD17)   1.339e+02   9.4629   9.4645   0.0016  
+           CFA3K-r/i (  BD17)   1.990e+02   9.3491   9.3590   0.0099  
+           CFA3K-i/j (  BD17)   1.854e+02   9.2614   9.2572  -0.0042  
+             CSP-u/t (  BD17)   9.887e+00  10.4387  10.5180   0.0793  
+             CSP-g/y (  BD17)   1.546e+02   9.6194   9.6465   0.0271  
+             CSP-r/z (  BD17)   1.659e+02   9.3481   9.3494   0.0013  
+             CSP-i/A (  BD17)   1.303e+02   9.2611   9.2329  -0.0282  
+             CSP-B/u (  BD17)   6.071e+01   9.7325   9.8904   0.1579  
+             CSP-V/L (  BD17)   9.588e+01   9.4748   9.4813   0.0065  
+             CSP-o/v (  BD17)   9.595e+01   9.4638   9.4779   0.0141  
+             CSP-m/w (  BD17)   9.595e+01   9.4638   9.4892   0.0254  
+             CSP-n/x (  BD17)   9.595e+01   9.4638   9.4898   0.0260  
+           CFA41-U/k (  BD17)   6.416e+01  10.4413   9.7240  -0.7173  
+          CFA4P1-B/l (  BD17)   9.979e+01   9.7600   9.8632   0.1032  
+          CFA4P1-V/m (  BD17)   1.766e+02   9.4529   9.4728   0.0199  
+          CFA4P1-r/n (  BD17)   2.012e+02   9.3444   9.3559   0.0115  
+          CFA4P1-i/o (  BD17)   1.662e+02   9.2611   9.2528  -0.0083  
+          CFA4P2-B/p (  BD17)   9.101e+01   9.7042   9.8756   0.1715  
+          CFA4P2-V/q (  BD17)   1.755e+02   9.4481   9.4881   0.0400  
+          CFA4P2-r/r (  BD17)   2.009e+02   9.3424   9.3739   0.0315  
+          CFA4P2-i/s (  BD17)   1.658e+02   9.2605   9.2660   0.0055  
+         Bessell-U/B (  BD17)   6.356e+01  10.4990   9.7240  -0.7750  
+         Bessell-B/C (  BD17)   1.428e+02   9.7611   9.9070   0.1459  
+         Bessell-V/D (  BD17)   1.428e+02   9.4474   9.4640   0.0166  
+         Bessell-R/E (  BD17)   2.273e+02   9.3276   9.1660  -0.1616  
+         Bessell-I/F (  BD17)   1.976e+02   9.2542   8.8460  -0.4082  
+         Bessell-U/G (  BD17)   6.356e+01  10.4990   9.7240  -0.7750  
+         Bessell-B/H (  BD17)   1.428e+02   9.7611   9.9070   0.1459  
+         Bessell-V/I (  BD17)   1.428e+02   9.4474   9.4640   0.0166  
+         Bessell-R/J (  BD17)   2.273e+02   9.3276   9.1660  -0.1616  
+         Bessell-I/K (  BD17)   1.976e+02   9.2542   8.8460  -0.4082  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   CFA3S-U/a            (  BD17)  -0.4292    1.4527
+SNMAG:   CFA3S-B/b            (  BD17)  -0.0084    1.0034
+SNMAG:   CFA3S-V/c            (  BD17)   0.0566    0.5651
+SNMAG:   CFA3S-R/d            (  BD17)   0.0610    0.6568
+SNMAG:   CFA3S-I/e            (  BD17)   0.3277    0.5959
+SNMAG:   CFA3K-U/f            (  BD17)  -0.1627    1.0366
+SNMAG:   CFA3K-B/g            (  BD17)   0.0112    1.0041
+SNMAG:   CFA3K-V/h            (  BD17)   0.0536    0.5667
+SNMAG:   CFA3K-r/i            (  BD17)   0.1496    0.6551
+SNMAG:   CFA3K-i/j            (  BD17)   0.7227    0.7177
+SNMAG:   CSP-u/t              (  BD17)   0.4160    1.4448
+SNMAG:   CSP-g/y              (  BD17)  -0.0049    0.7739
+SNMAG:   CSP-r/z              (  BD17)   0.1299    0.6577
+SNMAG:   CSP-i/A              (  BD17)   0.7290    0.7319
+SNMAG:   CSP-B/u              (  BD17)   0.0594    0.9891
+SNMAG:   CSP-V/L              (  BD17)   0.0622    0.5595
+SNMAG:   CSP-o/v              (  BD17)   0.0580    0.5588
+SNMAG:   CSP-m/w              (  BD17)   0.0693    0.5588
+SNMAG:   CSP-n/x              (  BD17)   0.0699    0.5588
+SNMAG:   CFA41-U/k            (  BD17)  -0.3982    1.4527
+SNMAG:   CFA4P1-B/l           (  BD17)   0.0114    1.0055
+SNMAG:   CFA4P1-V/m           (  BD17)   0.0690    0.5663
+SNMAG:   CFA4P1-r/n           (  BD17)   0.1667    0.6556
+SNMAG:   CFA4P1-i/o           (  BD17)   0.7370    0.7387
+SNMAG:   CFA4P2-B/p           (  BD17)   0.0670    0.9668
+SNMAG:   CFA4P2-V/q           (  BD17)   0.0862    0.5644
+SNMAG:   CFA4P2-r/r           (  BD17)   0.1923    0.6604
+SNMAG:   CFA4P2-i/s           (  BD17)   0.7529    0.7359
+SNMAG:   Bessell-U/B          (  BD17)  -0.3913    1.5251
+SNMAG:   Bessell-B/C          (  BD17)   0.0116    1.0428
+SNMAG:   Bessell-V/D          (  BD17)   0.0598    0.5491
+SNMAG:   Bessell-R/E          (  BD17)   0.0753    0.6563
+SNMAG:   Bessell-I/F          (  BD17)   0.3219    0.6012
+SNMAG:   Bessell-U/G          (  BD17)  -0.3913    1.5251
+SNMAG:   Bessell-B/H          (  BD17)   0.0116    1.0428
+SNMAG:   Bessell-V/I          (  BD17)   0.0598    0.5491
+SNMAG:   Bessell-R/J          (  BD17)   0.0753    0.6563
+SNMAG:   Bessell-I/K          (  BD17)   0.3219    0.6012
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_PP_LOWZ.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,31 @@
+#Notes:
+#      - that old name ASASSN is renamed in public directory to CNIa
+#      - beware that the BD17 mag system is really C26202
+
+SN_SED: Hsiao07.dat
+BD17_SED: $SNDATA_ROOT/standards/c26202_stiswfcnic_002.dat
+
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+FILTPATH: $SNDATA_ROOT/filters/ASASSN
+
+#COMMENT: These are the color terms from CNIa0.02 paper arxiv 2011.02461
+#16.6763 +0.212+0.556*(16.6763- 16.3680  )+0.034*(16.6763- 16.3680  )^2=17.063
+#16.3680+0.005+0.462*(16.6763- 16.3680  )+0.013*(16.6763- 16.3680  )^2=16.52
+#16.3680-0.001+0.004*(16.6763- 16.3680  )+0.007*(16.6763- 16.3680  )^2=16.37
+#16.2632 -0.005+0.011*(16.6763- 16.3680  )+0.010*(16.6763- 16.3680  )^2=16.26
+
+SURVEY: CNIa
+FILTER: CNIa_astrodon_B-a astrodon_B.dat 17.06-0.0235
+FILTER: CNIa_astrodon_V-b astrodon_V.dat 16.52-0.0140
+FILTER: CNIa_astrodon_r-d astrodon_r.dat 16.37-0.0037
+FILTER: CNIa_astrodon_i-c astrodon_i.dat 16.26+0.0092
+
+FILTER: CNIa_Bessel-bx-g bssl-bx-004.txt 17.06-0.0481
+FILTER: CNIa_Bessel-vx-j bssl-vx-022.txt 16.52-0.0068
+FILTER: CNIa_SDSS_r-i SDSS.rp.txt 16.37+0.0057
+FILTER: CNIa_SDSS_i-h SDSS.ip.txt 16.26+0.0098
+
+LAMBDA_RANGE: 2100 12500  # for SN templates
+
+OUTFILE: calib_Unite_CNIa.fits

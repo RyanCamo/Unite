@@ -1,0 +1,79 @@
+Deprecated: The [pipeline] quiet option is deprecated.  Set [runtime] verbosity instead.
+Setting up pipeline from pre-constructed configuration
+------------------------------------------------------
+
+Setting up module exclude_w0wa
+-------------------------------
+
+Setting up module consistency
+------------------------------
+
+Setting up module camb_bg
+--------------------------
+
+Setting up module snunite
+--------------------------
+Loading Unite SN data from /global/cfs/cdirs/dessn/ryancamo/SN-Unite/data/unite/Unite_COSMO_HD.txt
+Using the nominal Unite Hubble diagram and applying z > 0.0 cut
+Found 2884 Unite supernovae
+Loading Unite SN covariance from /global/cfs/cdirs/dessn/ryancamo/SN-Unite/data/unite/Unite_COSMO_covtot_inv_000.npz
+Setup all pipeline modules
+
+
+Parameter Priors
+----------------
+cosmological_parameters--omega_m                ~ U(0.1, 0.5)
+cosmological_parameters--h0                     ~ U(0.55, 0.91)
+cosmological_parameters--w                      ~ delta(-1.0)
+cosmological_parameters--wa                     ~ delta(0.0)
+cosmological_parameters--omega_b                ~ U(0.03, 0.07)
+cosmological_parameters--omega_k                ~ delta(0.0)
+cosmological_parameters--mnu                    ~ delta(0.06)
+cosmological_parameters--nnu                    ~ delta(3.046)
+cosmological_parameters--num_massive_neutrinos  ~ delta(3)
+cosmological_parameters--yhe                    ~ delta(0.245341)
+cosmological_parameters--tau                    ~ delta(0.07)
+cosmological_parameters--n_s                    ~ delta(0.965)
+cosmological_parameters--a_s                    ~ delta(2e-09)
+cosmological_parameters--n_run                  ~ delta(0)
+cosmological_parameters--k_s                    ~ delta(0.05)
+supernova_params--m                             ~ delta(0)
+
+****************************************************
+* Running sampler 1/1: maxlike
+* Using MPI with 64 processes.
+* Saving output -> ./output/unite_final/flcdm_sn_maxlike.txt
+****************************************************
+------------------------------------------------
+NOTE: Running optimizer in **max-posterior** mode:
+NOTE: Will maximize the combined likelihood and prior
+------------------------------------------------
+Starting at best posterior point from chain file /global/cfs/cdirs/dessn/ryancamo/SN-Unite/output/unite_final/flcdm_sn_naut.txt
+[Rank 0] Starting from point: [0.3102429  0.9092864  0.06971009]
+Optimization terminated successfully.
+         Current function value: 1391.202672
+         Iterations: 40
+         Function evaluations: 85
+Optimization terminated successfully.
+         Current function value: 1391.202672
+         Iterations: 43
+         Function evaluations: 94
+Optimization terminated successfully.
+         Current function value: 1391.202672
+         Iterations: 51
+         Function evaluations: 110
+
+
+[Rank 0] Optimization run 1 of 1
+[Rank 0] Best fit (by posterior): 0.31024250377641016   0.9099999834165089   0.06986694725099205
+%s
+[Rank 0] Posterior: -1391.2026723533245
+[Rank 0] Likelihood: -1396.3594901575989
+
+Total posterior evaluations = 156 across all processes
+Successful posterior evaluations = 156 across all processes
+srun: error: nid004459: tasks 32-47: Segmentation fault
+srun: Terminating StepId=56984099.0
+[2026-08-15T01:54:01.606] error: *** STEP 56984099.0 ON nid004432 CANCELLED AT 2026-08-15T01:54:01 DUE TO TASK FAILURE ***
+srun: error: nid004554: tasks 48-63: Segmentation fault
+srun: error: nid004452: tasks 16-31: Segmentation fault

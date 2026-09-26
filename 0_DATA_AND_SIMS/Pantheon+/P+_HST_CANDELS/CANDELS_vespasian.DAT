@@ -1,0 +1,42 @@
+SURVEY:   CANDELS
+SNID:     vespasian
+IAUC:     UNKNOWN
+SNTYPE:   1
+RA:       322.427500  # deg
+DEC:      -7.696583  # deg
+FILTERS:  BGVRXIZSTUCWYMJNHLOPQ
+PIXSIZE:  0.2000  # arcsec 
+FAKE:     0  # data 
+MWEBV:    0.0764 +- 0.0038  # MW E(B-V) 
+PEAKMJD:  55710.301     # estimate for LC fit codes
+
+REDSHIFT_HELIO:   1.205996 +- 0.007000  # Helio 
+REDSHIFT_FINAL:   1.203627 +- 0.007000  # CMB (no VPEC corr) 
+VPEC:                -3.89 +- 250.00      # v_pec correction
+
+HOSTGAL_NMATCH:      1  
+HOSTGAL_NMATCH2:     1  
+HOSTGAL_OBJID:       0     
+HOSTGAL_FLAG:        0  
+HOSTGAL_CONFUSION:  -99.000  
+HOSTGAL_LOGMASS:     0.000 +- 99.000   # log10(Mgal/Msolar)
+HOSTGAL_LOGsSFR:     0.000e+00 +- 0.000e+00  # specific SFR
+
+
+
+# ============================================ 
+# TEXT LIGHT CURVE OUTPUT: 
+#
+NOBS: 8 
+NVAR: 7 
+VARLIST: MJD BAND FIELD FLUXCAL FLUXCALERR MAG MAGERR 
+OBS:  55715.8100  ACS_WFC_F775W-X     vespasian  9.16000e-01  1.0560e+00  27.596  1.252
+OBS:  55736.7800  ACS_WFC_F775W-X     vespasian  1.01570e+01  1.0500e+00  24.983  0.112
+OBS:  55747.6700  ACS_WFC_F775W-X     vespasian  8.07400e+00  9.7000e-01  25.232  0.130
+OBS:  55715.8000  ACS_WFC_F850LP-Z    vespasian  2.22800e+00  9.7600e-01  26.630  0.475
+OBS:  55736.7700  ACS_WFC_F850LP-Z    vespasian  1.49090e+01  9.6000e-01  24.566  0.070
+OBS:  55746.8200  ACS_WFC_F850LP-Z    vespasian  1.11190e+01  1.2520e+00  24.885  0.122
+OBS:  55762.2000  ACS_WFC_F850LP-Z    vespasian  7.17800e+00  9.7200e-01  25.360  0.147
+OBS:  55776.5800  ACS_WFC_F850LP-Z    vespasian  3.46000e+00  9.3700e-01  26.152  0.294
+END_PHOTOMETRY: 
+

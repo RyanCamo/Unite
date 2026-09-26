@@ -1,0 +1,470 @@
+
+ALIAS:
+# - - - - - 
+  S3UNITESIM: &s3_unite_sim
+    GENMODEL: '$Unite/SALT3/SALT3.UNITE/SALT3.MODEL000'
+
+  S3UNITEFIT: &s3_unite_fit
+    FITMODEL_NAME: '$Unite/SALT3/SALT3.UNITE/SALT3.MODEL000'
+    RESTLAMBDA_FITRANGE: 3500.0 8000.0
+
+  LENSING_MAP: &lens_map
+    LENSING_PROBMAP_FILE: '$Unite/base_files/lensing_pdfs/lensing_pdf_99bins.txt'
+    
+# - - - - - 
+# Calibration files here use the Unite cross-calibration using the Dovekie public code (https://github.com/bap37/Dovekie)
+  # DES
+  CALIB_FILE_DES:    &calib_file_des
+    KCOR_FILE:      $Unite/calib_files/calib_Unite_DES-SN5YR.fits.gz
+  CALIB_FILE_FOUND:  &calib_file_found
+    KCOR_FILE:      $Unite/calib_files/calib_Unite_Foundation.fits.gz
+  CALIB_FILE_LOWZ:   &calib_file_lowz
+    KCOR_FILE:      $Unite/calib_files/calib_Unite_DES5YR_LOWZ.fits.gz
+  # Pantheon+
+  CALIB_FILE_PS1:     &calib_file_ps1
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_PS1.fits.gz
+  CALIB_FILE_SDSS:    &calib_file_sdss
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_SDSS.fits.gz
+  CALIB_FILE_SNLS:    &calib_file_snls
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_SNLS.fits.gz
+  CALIB_FILE_HST:     &calib_file_hst
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_HST.fits.gz
+  CALIB_FILE_PPLOWZ:  &calib_file_pplowz
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_PP_LOWZ.fits.gz
+  CALIB_FILE_CFA1:  &calib_file_cfa1
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA1.fits.gz
+  CALIB_FILE_CFA2:  &calib_file_cfa2
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA2.fits.gz
+  CALIB_FILE_CFA3K:  &calib_file_cfa3k
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA3K.fits.gz
+  CALIB_FILE_CFA3S:  &calib_file_cfa3s
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA3S.fits.gz
+  CALIB_FILE_CFA4P1:  &calib_file_cfa4p1
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA4P1N.fits.gz
+  CALIB_FILE_CFA4P2:  &calib_file_cfa4p2
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CFA4P2N.fits.gz
+  CALIB_FILE_CNIA:  &calib_file_cnia
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CNIa.fits.gz
+  CALIB_FILE_CSP:  &calib_file_csp
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_CSPDR3.fits.gz
+  CALIB_FILE_HSTC:  &calib_file_hstc
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_HST_CANDELS.fits.gz
+  CALIB_FILE_HSTS:  &calib_file_hsts
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_HST_SNAP.fits.gz
+  CALIB_FILE_HSTT:  &calib_file_hstt
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_HST_TREASURY.fits.gz
+  CALIB_FILE_JRK07:  &calib_file_jrk07
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_JRK07.fits.gz
+  CALIB_FILE_LOSS1:  &calib_file_loss1
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_LOSS1M.fits.gz
+  CALIB_FILE_LOSS2:  &calib_file_loss2
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_LOSS2.fits.gz
+  CALIB_FILE_SOUSA:  &calib_file_sousa
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_SOUSA.fits.gz
+  CALIB_FILE_DES3YR:  &calib_file_des3yr
+    KCOR_FILE:       $Unite/calib_files/calib_Unite_DES-SN3YR.fits.gz
+
+  SIM_DATA_OVERRIDE_LOWZ:     &sim_data_override_lowz
+    <<: *calib_file_lowz
+  SIM_DATA_OVERRIDE_FOUND:     &sim_data_override_found
+    <<: *calib_file_found
+  SIM_DATA_OVERRIDE_DES:     &sim_data_override_des
+    <<: *calib_file_des
+  SIM_DATA_OVERRIDE_SDSS:     &sim_data_override_sdss
+    <<: *calib_file_sdss
+  SIM_DATA_OVERRIDE_SNLS:     &sim_data_override_snls
+    <<: *calib_file_snls
+  SIM_DATA_OVERRIDE_PS1:     &sim_data_override_ps1
+    <<: *calib_file_ps1
+  SIM_DATA_OVERRIDE_PPLOWZ:     &sim_data_override_pplowz
+    <<: *calib_file_pplowz
+  SIM_DATA_OVERRIDE_HST:     &sim_data_override_hst
+    <<: *calib_file_hst
+
+# - - - -
+  SIM_BCOR_OVERRIDE_GLOBAL:     &sim_bcor_override_global
+    RESTORE_DES5YR: 2 #--> disable host nbr to ensure correct host match (for biascor only) 
+
+  SIM_BCOR_OVERRIDE_LOWZ:     &sim_bcor_override_lowz
+    <<: *sim_bcor_override_global
+    <<: *calib_file_lowz
+  SIM_BCOR_OVERRIDE_FOUND:    &sim_bcor_override_found
+    <<: *sim_bcor_override_global
+    <<: *calib_file_found
+  SIM_BCOR_OVERRIDE_DES:      &sim_bcor_override_des
+    <<: *sim_bcor_override_global
+    <<: *calib_file_des
+  SIM_BCOR_OVERRIDE_SDSS:    &sim_bcor_override_sdss
+    <<: *sim_bcor_override_global
+    <<: *calib_file_sdss
+  SIM_BCOR_OVERRIDE_SNLS:    &sim_bcor_override_snls
+    <<: *sim_bcor_override_global
+    <<: *calib_file_snls
+  SIM_BCOR_OVERRIDE_PS1:     &sim_bcor_override_ps1 
+    <<: *sim_bcor_override_global
+    <<: *calib_file_ps1
+  SIM_BCOR_OVERRIDE_PPLOWZ:     &sim_bcor_override_pplowz
+    <<: *sim_bcor_override_global
+    <<: *calib_file_pplowz
+  SIM_BCOR_OVERRIDE_HST:    &sim_bcor_override_hst  
+    <<: *sim_bcor_override_global
+    <<: *calib_file_hst
+  SIM_BCOR_OVERRIDE_DES3YR:      &sim_bcor_override_des3yr
+    <<: *sim_bcor_override_global
+    <<: *calib_file_des3yr
+
+# - - - - 
+  SNLCINP_OVERRIDE_GLOBAL:    &snlcinp_override_global
+    USE_MINOS:     T        # final fits have this on at expense of x3 slower fit-time
+    #USE_MINOS:      F       #  MINOS off runs x3 faster ... for testing 
+    RESTORE_DES5YR: F       # T -> restore approx Fitz99
+
+  
+  HEADER_OVERRIDE_NEW: &header_override_new # Using Jasons Lee's re-determined host masses. 
+    HEADER_OVERRIDE_FILE: $Unite/base_files/overrides/UNITE_HOSTGAL_LOGMASS.txt, $Unite/base_files/overrides/HOSTGAL_sSFR.txt,$Unite/base_files/overrides/VPEC.txt,$Unite/base_files/overrides/VPEC_ERR.txt,$Unite/base_files/overrides/REDSHIFT_CMB.txt,$Unite/base_files/overrides/REDSHIFT_CMB_ERR.txt
+      
+  HEADER_OVERRIDE_NEWD5YR: &header_override_newd5yr # Using Jasons Lee's re-determined host masses only for the d5yr samples. All other overrides were included in the data at $SNDATA_ROOT.
+    HEADER_OVERRIDE_FILE: $Unite/base_files/overrides/UNITE_HOSTGAL_LOGMASS.txt
+
+  SNLCINP_OVERRIDE_LOWZ:    &snlcinp_override_lowz
+    <<: *snlcinp_override_global
+    <<: *calib_file_lowz
+    <<: *header_override_newd5yr
+  SNLCINP_OVERRIDE_FOUND:   &snlcinp_override_found
+    <<: *snlcinp_override_global
+    <<: *calib_file_found
+    <<: *header_override_newd5yr
+  SNLCINP_OVERRIDE_DES:     &snlcinp_override_des
+    <<: *snlcinp_override_global
+    <<: *calib_file_des
+    <<: *header_override_newd5yr
+
+  SNLCINP_OVERRIDE_DES3YR:     &snlcinp_override_des3yr
+    <<: *snlcinp_override_global
+    <<: *calib_file_des3yr
+    <<: *header_override_newd5yr
+
+  SNLCINP_OVERRIDE_SDSS:    &snlcinp_override_sdss
+    <<: *snlcinp_override_global
+    <<: *calib_file_sdss
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_SNLS:   &snlcinp_override_snls
+    <<: *snlcinp_override_global
+    <<: *calib_file_snls
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_PS1:     &snlcinp_override_ps1
+    <<: *snlcinp_override_global
+    <<: *calib_file_ps1
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_HSTC:   &snlcinp_override_hstc
+    <<: *snlcinp_override_global
+    <<: *calib_file_hstc
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_HSTS:   &snlcinp_override_hsts
+    <<: *snlcinp_override_global
+    <<: *calib_file_hsts
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_HSTT:   &snlcinp_override_hstt
+    <<: *snlcinp_override_global
+    <<: *calib_file_hstt
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CFA1:    &snlcinp_override_cfa1
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa1
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CFA2:    &snlcinp_override_cfa2
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa2
+    <<: *header_override_new    
+
+  SNLCINP_OVERRIDE_CFA3K:    &snlcinp_override_cfa3k
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa3k
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CFA3S:    &snlcinp_override_cfa3s
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa3s
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CFA4P1:    &snlcinp_override_cfa4p1
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa4p1
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CFA4P2:    &snlcinp_override_cfa4p2
+    <<: *snlcinp_override_global
+    <<: *calib_file_cfa4p2
+    <<: *header_override_new    
+
+  SNLCINP_OVERRIDE_CSP_CEPH:    &snlcinp_override_csp_ceph
+    <<: *snlcinp_override_global
+    <<: *calib_file_csp
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CSP:    &snlcinp_override_csp
+    <<: *snlcinp_override_global
+    <<: *calib_file_csp
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_LOSS1:    &snlcinp_override_loss1
+    <<: *snlcinp_override_global
+    <<: *calib_file_loss1
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_LOSS2:    &snlcinp_override_loss2
+    <<: *snlcinp_override_global
+    <<: *calib_file_loss2
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_SOUSA:    &snlcinp_override_sousa
+    <<: *snlcinp_override_global
+    <<: *calib_file_sousa
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_CNIA:    &snlcinp_override_cnia
+    <<: *snlcinp_override_global
+    <<: *calib_file_cnia
+    <<: *header_override_new    
+  SNLCINP_OVERRIDE_JRK07:    &snlcinp_override_jrk07
+    <<: *snlcinp_override_global
+    <<: *calib_file_jrk07
+    <<: *header_override_new    
+
+## SIMS
+  SNLCINP_OVERRIDE_PS1SIM:     &snlcinp_override_ps1sim
+    <<: *snlcinp_override_global
+    <<: *calib_file_ps1
+  SNLCINP_OVERRIDE_SDSSSIM:    &snlcinp_override_sdsssim
+    <<: *snlcinp_override_global
+    <<: *calib_file_sdss
+  SNLCINP_OVERRIDE_SNLSSIM:   &snlcinp_override_snlssim
+    <<: *snlcinp_override_global
+    <<: *calib_file_snls           
+  SNLCINP_OVERRIDE_PPLOWZ:    &snlcinp_override_pplowz
+    <<: *snlcinp_override_global
+    <<: *calib_file_pplowz  
+  SNLCINP_OVERRIDE_HST:   &snlcinp_override_hst
+    <<: *snlcinp_override_global
+    <<: *calib_file_hst
+  
+# - - - - 
+  FITINP_OVERRIDE_GLOBAL:     &fitinp_override_global
+    PRIOR_MJDSIG: 10   # exact duplicate to give example of something
+
+  FITINP_OVERRIDE_LOWZ:     &fitinp_override_lowz
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_FOUND:    &fitinp_override_found
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_DES:      &fitinp_override_des
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_PS1:     &fitinp_override_ps1
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_SNLS:    &fitinp_override_snls
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_SDSS:      &fitinp_override_sdss
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_PPLOWZ:     &fitinp_override_pplowz
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_HST:    &fitinp_override_hst
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_CFA1:     &fitinp_override_cfa1
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_CFA2:     &fitinp_override_cfa2
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_CSP_CEPH:     &fitinp_override_csp_ceph
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_LOSS1:    &fitinp_override_loss1
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_LOSS2:    &fitinp_override_loss2
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_SOUSA:    &fitinp_override_sousa
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_CNIA:    &fitinp_override_cnia
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_JRK07:    &fitinp_override_jrk07
+    <<: *fitinp_override_global
+  FITINP_OVERRIDE_DES3YR:    &fitinp_override_des3yr
+    <<: *fitinp_override_global
+
+  # The below override the filter list for fitting as im using the combined lcfit input nml file that has renamed filters
+  FITINP_OVERRIDE_HSTC:    &fitinp_override_hstc
+    <<: *fitinp_override_global
+    FILTLIST_FIT: 'BGVRXIZSTUCWYMJNHLOPQ' 
+  FITINP_OVERRIDE_HSTT:    &fitinp_override_hstt
+    <<: *fitinp_override_global
+    FILTLIST_FIT: '0123456' 
+  FITINP_OVERRIDE_HSTS:    &fitinp_override_hsts
+    <<: *fitinp_override_global
+    FILTLIST_FIT: '046' 
+
+# - - - - -
+# DES Used calibration weights of 0.3. Here we used the fixed weight values of 0.333
+  FITOPTS_SYST:  &fitopts_syst
+    FITOPTS:
+      - $Unite/base_files/lcfit/fitopts.yml      
+
+  BLIND_WFIT: &blind_wfit
+    BLIND_DATA: True
+
+  LCFIT_SYNC_EVT: &lcfit_sync_evt
+    OPT_SNCID_LIST: 1
+
+# - - - - - - - - - - - - - - 
+# define all batch/ncore aliases here
+
+  BATCHINFO_5: &batchinfo_5
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 5 # CHANGE
+
+  BATCHINFO_6: &batchinfo_6
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 6 # CHANGE
+
+  BATCHINFO_10: &batchinfo_10
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 10 # CHANGE
+
+  BATCHINFO_20: &batchinfo_20
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 20 # CHANGE
+
+  BATCHINFO_25: &batchinfo_25
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 25 # CHANGE
+
+  BATCHINFO_26: &batchinfo_26
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 26 # CHANGE
+
+  BATCHINFO_30: &batchinfo_30
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 30 # CHANGE
+
+  BATCHINFO_40: &batchinfo_40
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 40 # CHANGE
+
+  BATCHINFO_50: &batchinfo_50
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 50 # CHANGE
+
+  BATCHINFO_100: &batchinfo_100
+    BATCH_INFO: sbatch $SBATCH_TEMPLATES/SBATCH_Midway2b.TEMPLATE 100 # CHANGE
+
+  COSMOLOGY: &cosmology
+    OMEGA_MATTER: 0.315
+    OMEGA_LAMBDA: 0.685
+    w0_LAMBDA:     -1.0
+    wa_LAMBDA:        0
+    H0:            70.0
+
+  DES_SURVEY: &des_survey
+    INPUT_FILE_INCLUDE: $Unite/base_files/sim/sim_des5yr_survey.input
+
+# - - - - - - - - - - - - - - 
+# define all sim inputs here
+  DESIA_NOMINAL: &desia_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt_des5yr.input
+    <<: *lens_map
+  DES3YR_NOMINAL: &des3yr_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt_des3yr.input
+    <<: *lens_map
+  FOUND_NOMINAL: &found_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt_found.input
+    <<: *lens_map
+  LOWZ_NOMINAL: &lowz_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt_lowz.input
+    <<: *lens_map
+  SDSS_NOMINAL: &sdss_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt3_SDSS.input
+    <<: *lens_map
+  SNLS_NOMINAL: &snls_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt3_SNLS.input
+    <<: *lens_map
+  PS1_NOMINAL: &ps1_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt3_PS1.input
+    <<: *lens_map
+  HST_NOMINAL: &hst_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt3_HST_COM.input
+    <<: *lens_map
+  PPLOWZ_NOMINAL: &pplowz_nominal
+    BASE: $Unite/base_files/sim/sim_ia_salt3_PPLOWZ.input
+    <<: *lens_map
+
+# define all lc inputs here 
+  DESIA_LCFIT: &desia_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_desSMP_5yr.nml
+  FOUND_LCFIT: &found_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_found_des5yr.nml
+  FOUND_LCFIT_NOZCUT: &found_lcfit_nozcut # These were added and used to lcfit the data after noticing a redshift "loose" cut was applied that shouldn't have. This should be used.
+    BASE: $Unite/base_files/lcfit/lcfit_found_unite.nml
+  LOWZ_LCFIT: &lowz_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_lowz_des5yr.nml
+  LOWZ_LCFIT_NOZCUT: &lowz_lcfit_nozcut # These were added and used to lcfit the data after noticing a redshift "loose" cut was applied that shouldn't have. This should be used.
+    BASE: $Unite/base_files/lcfit/lcfit_lowz_unite.nml
+  SDSS_LCFIT: &sdss_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_SDSS.nml
+  SNLS_LCFIT: &snls_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_SNLS.nml
+  PS1_LCFIT: &ps1_lcfit
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_PS1.nml
+  HST_LCFIT: &hst_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_HST_COM.nml
+  PPLOWZ_LCFIT: &pplowz_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_PPLOWZ.nml
+  CFA_LCFIT: &cfa_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CFA.nml
+  CSP_CEPH_LCFIT: &csp_ceph_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CSP_ceph.nml
+  CSP_LCFIT: &csp_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CSP.nml
+  LOSS1_LCFIT: &loss1_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_LOSS1.nml
+  LOSS2_LCFIT: &loss2_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_LOSS2.nml
+  SOUSA_LCFIT: &sousa_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_SOUSA.nml
+  CNIA_LCFIT: &cnia_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CNIA.nml
+  JRK07_LCFIT: &jrk07_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_JRK07.nml
+  DES3YR_LCFIT: &des3yr_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_DES3YR.nml
+
+  CFA3K_LCFIT: &cfa3k_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CFA3K.nml
+  CFA3S_LCFIT: &cfa3s_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CFA3S.nml
+  CFA4P1_LCFIT: &cfa4p1_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CFA4P1.nml
+  CFA4P2_LCFIT: &cfa4p2_lcfit 
+    BASE: $Unite/base_files/lcfit/lcfit_salt3_CFA4P2.nml
+
+
+# - - - - - - - - - - - - - - 
+
+  DATASIM_SIZE: &datasim_size
+    NGEN_UNIT: 1
+    RANSEED_CHANGE: 25 23488   # FAST: 25 -> 5
+    <<:  *batchinfo_25         # FAST: batchinfo_25 -> batchinfo_5
+    BATCH_MEM: 8GB
+
+  BCORSIM_SIZE: &bcorsim_size
+    NGEN_UNIT:      120           # FAST: 120 -> 15
+    RANSEED_REPEAT: 40 6789      # FAST: 40 -> 10 
+    BATCH_MEM: 8GB
+    <<:  *batchinfo_10           # FAST: batchinfo_40 -> batchinfo_10
+
+  BCORSIM_SIZE2: &bcorsim_size2 # Run for PPLOWZ
+    NGEN_UNIT:      90           
+    RANSEED_REPEAT: 50 6789      
+    BATCH_MEM: 8GB
+    <<:  *batchinfo_50
+
+  BCORSIM_SIZE3: &bcorsim_size3 # Run for DES
+    NGEN_UNIT:      60           
+    RANSEED_REPEAT: 50 6789      
+    BATCH_MEM: 8GB
+    <<:  *batchinfo_50
+
+  BCORSIM_SIZE4: &bcorsim_size4 # Run for DES-CC
+    NGEN_UNIT:      35          
+    RANSEED_REPEAT: 30 6789      
+    BATCH_MEM: 8GB
+    <<:  *batchinfo_30              
+
+  MINOS_ON: &minos_on
+     USE_MINOS: T
+  MINOS_OFF: &minos_off
+     USE_MINOS: F
+
+  APPENDFITRES_DES: &appendfitres_des
+     APPEND_TABLE_VARLIST: RA DEC HOST_ANGSEP TGAPMAX TrestMIN TrestMAX FLUXCALMAX_g SNRMAX_g FLUXCALMAX_r SNRMAX_r FLUXCALMAX_i SNRMAX_i FLUXCALMAX_z SNRMAX_z
+
+  APPENDFITRES: &appendfitres
+     APPEND_TABLE_VARLIST: TGAPMAX TrestMIN TrestMAX
+

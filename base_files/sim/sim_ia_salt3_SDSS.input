@@ -1,0 +1,71 @@
+########################################################
+# SDSS SN simulation input file for $SNANA_DIR/bin/snlc_sim.exe
+#########################################################
+
+GENVERSION:  SDSS_DES-SN5YR_PP  
+GENTYPE:   1
+NGENTOT_LC: 500
+
+GENMODEL: $SNDATA_ROOT/models/SALT3/SALT3.DES5YR
+GENMODEL_EXTRAP_LATETIME: $PLASTICC_MODELS/SNIa_Extrap_LateTime_2expon.TEXT
+GENMAG_SMEAR_ADDPHASECOR: 0.03 2
+GENPDF_FILE: $Unite/base_files/sim/population_pdf/DES-SN5YR_DES_S3_P21.DAT
+GENPDF_OPTMASK: 1
+
+DNDZ: POWERLAW2 2.5E-5  1.5 0.0 1.0    # from Didlay 2008
+DNDZ: POWERLAW2 9.7E-5 -0.5 1.0 3.0    # high-z extenstion from Lou
+
+SIMLIB_FILE:  $SNDATA_ROOT/simlib/SDSS/SDSS_3year.SIMLIB
+SIMLIB_NREPEAT:  1  # ==> faster
+
+GENSIGMA_VPEC:  300
+VPEC_ERR:     270
+GENRANGE_REDSHIFT:  0.02   0.45
+GENSIGMA_REDSHIFT:  0.0005
+
+GENRANGE_RA:      -50.0     +59.0   deg
+GENRANGE_DECL:    -1.258    +1.258  deg
+GENSIGMA_SEARCH_PEAKMJD:  3.0 
+SNTYPES_Ia:  120  106
+
+HOSTLIB_FILE:  $Unite/base_files/sim/HOSTLIB/HIZ-SPEC-BS20.HOSTLIB  #$PS1_ROOT/simlib/generic.hostlib
+HOSTLIB_SCALE_PROPERTY_ERR: 0.0(LOGMASS),0.0(LOGSFR),0.0(LOGsSFR),0.0(COLOR)
+HOSTLIB_STOREPAR: LOGMASS_TRUE
+HOSTLIB_MSKOPT: 66
+#HOSTLIB_DZTOL: 0.50 0 0.
+HOSTLIB_WGTMAP_FILE: $Unite/base_files/sim/weight_maps/SDSS.WGT #$PANTHEONPLUS/siminputs/SDSS.v2.WGT                        
+HOSTLIB_DZTOL: 0.01 0 0 
+
+SOLID_ANGLE:  0.08     # 200ish sq deg
+
+GENSOURCE:   RANDOM
+RANSEED: 12945       # random number seed
+
+GENFILTERS:  ugriz
+KCOR_FILE:   $SNDATA_ROOT/kcor/Pantheon+/calib_Pantheon+_SDSS.fits.gz
+
+
+GENRANGE_PEAKMJD:  53600.0  54450.0
+OPT_SETPKMJD: 16  # fmax clump
+
+GENRANGE_TREST:   -20.0  70.0     # rest epoch relative to peak (days)
+
+OPT_MWEBV:      3    # 3=Schlaffly 2011
+OPT_MWCOLORLAW: 99   # 99=Fitzpatrick99
+RV_MWCOLORLAW: 3.1
+
+SMEARFLAG_FLUX:    1  # photo-stat smearing of signal, sky, etc ...
+SMEARFLAG_ZEROPT:  1  # smear zp. deliberately different to DES
+FUDGE_ZPTERR:  0.02    # ad-hoc to match FITPROB distribution
+
+
+APPLY_SEARCHEFF_OPT:  3  # use efficiency file
+SEARCHEFF_SPEC_FILE:  $Unite/base_files/sim/SPECEFF/SDSS_SPECEFF.DAT #$SNDATA_ROOT/models/searcheff/SEARCHEFF_SPEC_SDSS.DAT
+SEARCHEFF_PIPELINE_LOGIC_FILE: $SNDATA_ROOT/models/searcheff/SEARCHEFF_PIPELINE_LOGIC.DAT 
+
+NEWMJD_DIF: 0.002
+
+USE_SIMLIB_REDSHIFT:  0
+USE_SIMLIB_PEAKMJD:   1
+CUTWIN_NEPOCH:   5 -5.              # require 5 epochs (no S/N requirement)
+CUTWIN_SNRMAX:   4 gri  2 -20. 40.  # require 2 of gri with S/N > 4

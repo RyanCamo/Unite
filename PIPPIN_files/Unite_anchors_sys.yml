@@ -1,0 +1,226 @@
+
+###################################
+###################################
+# Start Low-z block
+
+  LOWZ_SYS_GENPDF_DUST1: &lowz_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys1.DAT.gz
+
+  LOWZ_SYS_GENPDF_DUST2: &lowz_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys2.DAT.gz
+
+  LOWZ_SYS_GENPDF_DUST3: &lowz_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys3.DAT.gz
+
+  LOWZ_SYS_HOST_W22: &lowz_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB 
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.005,0.04
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_W22.DAT.gz
+
+  LOWZ_SYS_GENPDF_BS21: &lowz_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_BS21.DAT.gz
+
+  LOWZ_SYS_GENPDF_COLORFUDGE: &lowz_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23ur.DAT.gz
+
+###################################
+###################################
+# Start Foundation block
+
+  FOUND_SYS_GENPDF_DUST1: &found_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_P23sys1.DAT.gz
+
+  FOUND_SYS_GENPDF_DUST2: &found_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_P23sys2.DAT.gz
+
+  FOUND_SYS_GENPDF_DUST3: &found_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_P23sys3.DAT.gz
+
+  FOUND_SYS_HOST_W22: &found_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB 
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.005,0.04
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_W22.DAT.gz
+
+  FOUND_SYS_GENPDF_BS21: &found_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_BS21.DAT.gz
+
+  FOUND_SYS_GENPDF_COLORFUDGE: &found_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_FOUND_S3_P23ur.DAT.gz
+
+###################################
+###################################
+#Start DES block
+
+  DES_SYS_HOST_W22:  &des_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.015,0,0
+    GENRANGE_REDSHIFT: .05 1.2  # zmax is slightly below nominal for W22 hostlib
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+
+  DES_SYS_GENPDF_DUST1: &des_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys1.DAT.gz
+
+  DES_SYS_GENPDF_DUST2: &des_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys2.DAT.gz
+
+  DES_SYS_GENPDF_DUST3: &des_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys3.DAT.gz
+
+  DES_SYS_GENPDF_BS21: &des_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_BS21.DAT.gz
+
+  DES_SYS_GENPDF_COLORFUDGE: &des_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23ur.DAT.gz
+
+  DES_SYS_SVA: &des_sys_sva
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/V21_DES_SVA2.HOSTLIB.gz
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+ 
+  DES_SYS_EFF_ZSPEC1:  &des_sys_eff_zspec1  # -0.2 mag shift in eff(zspec) vs. mag
+    SEARCHEFF_zHOST_FILE:   $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR-MINUS20.DAT
+
+  DES_SYS_EFF_ZSPEC2:  &des_sys_eff_zspec2  # +0.2 mag shift in eff(zspec) vs. mag
+    SEARCHEFF_zHOST_FILE:   $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR-PLUS20.DAT
+
+###################################
+###################################
+#Start HST block
+
+  HST_SYS_GENPDF_DUST1: &hst_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys1.DAT.gz
+
+  HST_SYS_GENPDF_DUST2: &hst_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys2.DAT.gz
+
+  HST_SYS_GENPDF_DUST3: &hst_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys3.DAT.gz
+
+  HST_SYS_GENPDF_BS21: &hst_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_BS21.DAT.gz
+
+  HST_SYS_GENPDF_COLORFUDGE: &hst_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23ur.DAT.gz
+
+  HST_SYS_HOST_W22:  &hst_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.015,0,0
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+
+###################################
+###################################
+#Start SDSS block
+
+  SDSS_SYS_GENPDF_DUST1: &sdss_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys1.DAT.gz
+
+  SDSS_SYS_GENPDF_DUST2: &sdss_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys2.DAT.gz
+
+  SDSS_SYS_GENPDF_DUST3: &sdss_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys3.DAT.gz
+
+  SDSS_SYS_GENPDF_BS21: &sdss_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_BS21.DAT.gz
+
+  SDSS_SYS_GENPDF_COLORFUDGE: &sdss_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23ur.DAT.gz
+
+  SDSS_SYS_HOST_W22:  &sdss_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.015,0,0
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+
+###################################
+###################################
+#Start SNLS block
+
+  SNLS_SYS_GENPDF_DUST1: &snls_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys1.DAT.gz
+
+  SNLS_SYS_GENPDF_DUST2: &snls_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys2.DAT.gz
+
+  SNLS_SYS_GENPDF_DUST3: &snls_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys3.DAT.gz
+
+  SNLS_SYS_GENPDF_BS21: &snls_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_BS21.DAT.gz
+
+  SNLS_SYS_GENPDF_COLORFUDGE: &snls_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23ur.DAT.gz
+
+  SNLS_SYS_HOST_W22:  &snls_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.015,0,0
+    GENRANGE_REDSHIFT: .05 1.2  # zmax is slightly below nominal for W22 hostlib
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+
+###################################
+###################################
+#Start PS1 block
+
+  PS1_SYS_GENPDF_DUST1: &ps1_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys1.DAT.gz
+
+  PS1_SYS_GENPDF_DUST2: &ps1_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys2.DAT.gz
+
+  PS1_SYS_GENPDF_DUST3: &ps1_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23sys3.DAT.gz
+
+  PS1_SYS_GENPDF_BS21: &ps1_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_BS21.DAT.gz
+
+  PS1_SYS_GENPDF_COLORFUDGE: &ps1_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_DES_S3_P23ur.DAT.gz
+
+  PS1_SYS_HOST_W22:  &ps1_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.015,0,0
+    SEARCHEFF_zHOST_FILE:  $SNDATA_ROOT/models/searcheff/SEARCHEFF_zHOST_DES-SN5YR_OBS.DAT.gz
+
+###################################
+###################################
+#Start PPLow-z block
+
+  PPLOWZ_SYS_GENPDF_DUST1: &pplowz_sys_genpdf_dust1
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys1.DAT.gz
+
+  PPLOWZ_SYS_GENPDF_DUST2: &pplowz_sys_genpdf_dust2
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys2.DAT.gz
+
+  PPLOWZ_SYS_GENPDF_DUST3: &pplowz_sys_genpdf_dust3
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23sys3.DAT.gz
+
+  PPLOWZ_SYS_HOST_W22: &pplowz_sys_host_w22
+    HOSTLIB_FILE: $SNDATA_ROOT/simlib/DES/DES-SN5YR_W22.HOSTLIB 
+    HOSTLIB_WGTMAP_FILE: None
+    HOSTLIB_STOREPAR: SN_age,mean_age
+    HOSTLIB_DZTOL: 0.005,0.04
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_W22.DAT.gz
+
+  PPLOWZ_SYS_GENPDF_BS21: &pplowz_sys_genpdf_bs21
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_BS21.DAT.gz
+
+  PPLOWZ_SYS_GENPDF_COLORFUDGE: &pplowz_sys_genpdf_colorfudge
+    GENPDF_FILE: $SNDATA_ROOT/models/population_pdf/DES-SN5YR_P23/DES-SN5YR_LOWZ_S3_P23ur.DAT.gz
+
+# end:
+
+
+
+

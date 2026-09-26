@@ -1,0 +1,104 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_PS1.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=2->2)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/ZPOFF.DAT => no ZP offsets. 
+    ( 1) PS1-g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/g_filt_revised.txt 
+    ( 2) PS1-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/r_filt_tonry.txt 
+    ( 3) PS1-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/i_filt_tonry.txt 
+    ( 4) PS1-z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/z_filt_tonry.txt 
+	 NPRIMARY:          2 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.460 
+	 REDSHIFT binsize : 0.020 (NZBIN=24) 
+	 AV range from -6.00 to 6.00 
+	 AV binsize : 0.50  (NAVBIN=25) 
+	 RV = A(V)/E(B-V) : 3.10  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=3.100 
+	 User SN LAMBDA range from   2100 to  11300 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_PS1.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/g_filt_revised.txt 
+	 Filter-01      PS1-g : 721 values from  3800 to 11000 A, <lam>= 4877 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/r_filt_tonry.txt 
+	 Filter-02      PS1-r : 201 values from  5200 to  7200 A, <lam>= 6215 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/i_filt_tonry.txt 
+	 Filter-03      PS1-i : 201 values from  6500 to  8500 A, <lam>= 7545 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1s_RS14_PS1_tonry/z_filt_tonry.txt 
+	 Filter-04      PS1-z : 201 values from  7700 to  9700 A, <lam>= 8679 
+
+ Global wave range of all filters: 3800 to 11000 A 
+ Final wavelength storage range: 3800 to 11000 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 921 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  11300 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=2) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3369 lambda bins from 1000 to 11015 A  
+   Re-bin AB to uniform (10 A) lambda bins from 3800 to 11000 A
+	 Flam(AB,LAM=3800.0) = 7.538399e-09 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+               PS1-g (    AB)   6.578e+05   0.0000  -0.0181  -0.0181  
+               PS1-r (    AB)   8.019e+05   0.0000  -0.0359  -0.0359  
+               PS1-i (    AB)   7.863e+05   0.0000  -0.0258  -0.0258  
+               PS1-z (    AB)   5.372e+05   0.0000  -0.0210  -0.0210  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   PS1-g                (    AB)  -0.0215    0.7086
+SNMAG:   PS1-r                (    AB)   0.0869    0.6555
+SNMAG:   PS1-i                (    AB)   0.7050    0.7232
+SNMAG:   PS1-z                (    AB)   0.6152    0.3931
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_PS1.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

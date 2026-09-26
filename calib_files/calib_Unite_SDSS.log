@@ -1,0 +1,143 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_SDSS.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=1->1)
+
+	 ***** DOCANA WARNING ******* 
+  Missing required 'DOCUMENTATION:'  key in 
+    /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//ZPOFF.DAT 
+  See DOCANA examples with linux command: 
+    grep -R DOCUMENTATION_END $SNDATA_ROOT 
+  File must begin with 'DOCUMENTATION:' key
+
+	 Found ZP offsets in /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//ZPOFF.DAT  
+	 BEWARE: ZP offsets are applied in analysis (not here)!
+    ( 1) SDSS-u  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//u.dat 
+    ( 2) SDSS-g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//g.dat+15 
+    ( 3) SDSS-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//r.dat 
+    ( 4) SDSS-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//i.dat 
+    ( 5) SDSS-z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//z.dat 
+    ( 6) SDSS-U  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//U.dat 
+    ( 7) SDSS-G  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//G.dat 
+    ( 8) SDSS-R  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//R.dat 
+    ( 9) SDSS-I  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//I.dat 
+    (10) SDSS-Z  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//Z.dat 
+	 NPRIMARY:          2 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12500 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_SDSS.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//u.dat 
+	 Filter-01     SDSS-u : 251 values from  2940 to  7940 A, <lam>= 3594 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//g.dat+15 
+	 Filter-02     SDSS-g : 101 values from  3635 to  5635 A, <lam>= 4733 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//r.dat 
+	 Filter-03     SDSS-r :  84 values from  5380 to  7040 A, <lam>= 6187 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//i.dat 
+	 Filter-04     SDSS-i :  90 values from  6600 to  8380 A, <lam>= 7506 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//z.dat 
+	 Filter-05     SDSS-z : 175 values from  7680 to 11160 A, <lam>= 8918 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//U.dat 
+	 Filter-06     SDSS-U : 251 values from  2940 to  7940 A, <lam>= 3594 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//G.dat 
+	 Filter-07     SDSS-G : 101 values from  3620 to  5620 A, <lam>= 4718 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//R.dat 
+	 Filter-08     SDSS-R :  84 values from  5380 to  7040 A, <lam>= 6187 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//I.dat 
+	 Filter-09     SDSS-I :  90 values from  6600 to  8380 A, <lam>= 7506 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/SDSS_Doi2010_CCDAVG//Z.dat 
+	 Filter-10     SDSS-Z : 175 values from  7680 to 11160 A, <lam>= 8918 
+
+ Global wave range of all filters: 2940 to 11160 A 
+ Final wavelength storage range: 2940 to 11160 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1041 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12500 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3374 lambda bins from 1000 to 11153 A  
+   Re-bin AB to uniform (10 A) lambda bins from 2940 to 11160 A
+	 Flam(AB,LAM=2940.0) = 1.259364e-08 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+              SDSS-u (    AB)   7.507e+04   0.0000   0.0000   0.0000  
+              SDSS-g (    AB)   5.448e+05   0.0000  -0.0236  -0.0236  
+              SDSS-r (    AB)   4.935e+05   0.0000   0.0108   0.0108  
+              SDSS-i (    AB)   3.597e+05   0.0000   0.0077   0.0077  
+              SDSS-z (    AB)   5.838e+04   0.0000   0.0026   0.0026  
+              SDSS-U (    AB)   7.507e+04   0.0000   0.0000   0.0000  
+              SDSS-G (    AB)   5.466e+05   0.0000  -0.0050  -0.0050  
+              SDSS-R (    AB)   4.935e+05   0.0000   0.0060   0.0060  
+              SDSS-I (    AB)   3.597e+05   0.0000   0.0070   0.0070  
+              SDSS-Z (    AB)   5.838e+04   0.0000   0.0070   0.0070  
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   SDSS-u               (    AB)   0.3787    1.4994
+SNMAG:   SDSS-g               (    AB)  -0.0669    0.8226
+SNMAG:   SDSS-r               (    AB)   0.1130    0.6429
+SNMAG:   SDSS-i               (    AB)   0.7306    0.7227
+SNMAG:   SDSS-z               (    AB)   0.6627    0.3924
+SNMAG:   SDSS-U               (    AB)   0.3787    1.4994
+SNMAG:   SDSS-G               (    AB)  -0.0529    0.8357
+SNMAG:   SDSS-R               (    AB)   0.1082    0.6429
+SNMAG:   SDSS-I               (    AB)   0.7299    0.7227
+SNMAG:   SDSS-Z               (    AB)   0.6671    0.3924
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_SDSS.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,51 @@
+DOCUMENTATION:           
+    PURPOSE: SDSS spec-confirmation efficiency vs. peak mag    
+    REF:                 
+    - AUTHOR:  Popovic 2021a 
+      ADS:        https://ui.adsabs.harvard.edu/abs/2021ApJ...913...49P/abstract
+    INTENT:  Nominal     
+    USAGE_KEY:  SEARCHEFF_SPEC_FILE   
+    USAGE_CODE: snlc_sim.exe                             
+    TEST_CODE:     used in Pantheon+ analysis             
+    TEST_SCIENCE:  used in Pantheon+ analysis             
+    NOTES:               
+    - Fit ??? to data/sim ratio vs. peak mag.            
+    VERSIONS:            
+        - DATE: 2020                                                                                              
+          AUTHORS: B. Popovic                            
+DOCUMENTATION_END:  
+
+VARNAMES: r SPECEFF 
+SPECEFF: 13.2 1      
+SPECEFF: 13.7 1                 
+SPECEFF: 14.2 1      
+SPECEFF: 14.7 1            
+SPECEFF: 15.2 1 
+SPECEFF: 15.7 1  
+SPECEFF: 16.2 1
+SPECEFF: 16.7 1
+SPECEFF: 17.2 1
+SPECEFF: 17.7 1.0
+SPECEFF: 18.2 0.598
+SPECEFF: 18.7 0.73
+SPECEFF: 19.2 0.614
+SPECEFF: 19.7 0.784
+SPECEFF: 20.2 0.57
+SPECEFF: 20.7 0.38
+SPECEFF: 21.2 0.176
+SPECEFF: 21.7 0.043
+SPECEFF: 22.2 0.00
+SPECEFF: 22.7 0.0
+SPECEFF: 23.2 0.0
+SPECEFF: 23.7 0
+SPECEFF: 24.2 0
+SPECEFF: 24.7 0
+SPECEFF: 25.2 0
+SPECEFF: 25.7 0
+SPECEFF: 26.2 0
+SPECEFF: 26.7 0
+SPECEFF: 27.2 0  
+SPECEFF: 27.7 0
+SPECEFF: 28.2 0                  
+SPECEFF: 28.7 0
+SPECEFF: 29.2 0

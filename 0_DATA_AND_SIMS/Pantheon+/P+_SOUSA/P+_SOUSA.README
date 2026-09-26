@@ -1,0 +1,5 @@
+DOCUMENTATION:
+  PURPOSE: lightcurve data files for SOUSA aka SWIFT
+  NOTES:
+  - filter codes  W=UVW1, X=UVW2, M=UVM1, N=UVM2
+DOCUMENTATION_END:

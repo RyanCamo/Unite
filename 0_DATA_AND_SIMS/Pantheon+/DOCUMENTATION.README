@@ -1,0 +1,59 @@
+DOCUMENTATION:
+    PURPOSE: Light curve compilation used in Pantheon+
+    REF:
+    - AUTHOR: D. Scolnic et al., 2022 (DR release paper)
+      ADS: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..113S/
+    - AUTHOR: D. Brout et al., 2022 (Distances and Cosmology)
+      ADS: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..110B/
+    REF_SAMPLE:
+    - CSPDR3: 
+      - AUTHOR: Krisciunas
+        ADS: https://ui.adsabs.harvard.edu/abs/2018yCat..51540211K/
+    - SOUSA:
+      - AUTHOR: Brown
+        ADS: https://ui.adsabs.harvard.edu/abs/2014Ap%26SS.354...89B/
+    - CfA1234:
+      - AUTHOR: Scolnic #taken from Pantheon18
+        ADS: https://ui.adsabs.harvard.edu/abs/2018ApJ...859..101S/
+    - FOUNDATION: 
+      - AUTHOR: Jones
+        ADS: https://ui.adsabs.harvard.edu/abs/2019ApJ...881...19J/
+    - PS1MD:
+      - AUTHOR: Scolnic
+      	ADS: https://ui.adsabs.harvard.edu/abs/2018ApJ...859..101S/
+    - DES3YR:
+      - AUTHOR: Brout
+        ADS: https://ui.adsabs.harvard.edu/abs/2019ApJ...874..150B
+    - SDSS:
+      - AUTHOR: Sako
+        ADS: https://ui.adsabs.harvard.edu/abs/2018PASP..130f4002S/
+    - SNLS:
+      - AUTHOR: Betoule
+        ADS: https://ui.adsabs.harvard.edu/abs/2010A%26A...523A...7G/
+    - LOSS1:
+      - AUTHOR: Ganeshalingham
+        ADS: https://ui.adsabs.harvard.edu/abs/2013MNRAS.433.2240G/
+    - LOSS2: 
+      - AUTHOR: Stahl
+        ADS: https://ui.adsabs.harvard.edu/abs/2019MNRAS.490.3882S
+    - NOCFA:
+      - AUTHOR: Scolnic #taken from Pantheon18
+      	ADS: https://ui.adsabs.harvard.edu/abs/2018ApJ...859..101S/
+    - HST:
+      - AUTHOR: Scolnic #taken from Pantheon18
+      	ADS: https://ui.adsabs.harvard.edu/abs/2018ApJ...859..101S/
+    USAGE_KEY:  VERSION_PHOTOMETRY
+    USAGE_CODE: snlc_fit.exe, psnid.exe
+    VALIDATE_SCIENCE: used in Brout 2022 Cosmolgy analysis and Riess 2022 SH0ES result.
+    METADATA:
+    - REDSHIFTS: Updated from A. Carr et al., 2022
+        ADS: https://ui.adsabs.harvard.edu/abs/2022PASA...39...46C/
+    - VPEC:  E. Peterson et al., 2022
+        ADS: https://ui.adsabs.harvard.edu/abs/2022ApJ...938..112P
+    - PEAKMJD:      MJD of brightest observation. (this is not from a fit)
+    - MWEBV:        SFD98 x 0.86 correction from SF2011. 
+    - LOGMASS:      provided by D. Jones in D. Scolnic et al., 2022 (DR release paper)
+    VERSIONS:
+    - DATE:  2022-12
+      AUTHORS: D. Brout, R. Kessler
+DOCUMENTATION_END:

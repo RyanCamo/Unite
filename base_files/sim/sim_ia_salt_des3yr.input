@@ -1,0 +1,18 @@
+GENVERSION: DES3YR_TEST
+GENMODEL:   SALT2.JLA-B14
+NGENTOT_LC: 500
+
+GENTYPE: 1
+
+GENMAG_SMEAR_MODELNAME: G10
+
+# Use rate assumption from Housell 2017 (WFIRST sims)
+DNDZ: POWERLAW2 2.5E-5  1.5 0.0 1.0    # from Didlay 2008
+DNDZ: POWERLAW2 9.7E-5 -0.5 1.0 3.0    # high-z extenstion from Lou
+
+# --------------------------------------------------
+GENPDF_FILE: $Unite/base_files/sim/population_pdf/DES-SN5YR_DES_S3_P21.DAT
+GENPDF_OPTMASK: 1
+
+
+INPUT_FILE_INCLUDE:  $Unite/base_files/sim/sim_des_3yr_spec_include.input

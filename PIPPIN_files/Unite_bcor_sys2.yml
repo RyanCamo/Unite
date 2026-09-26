@@ -1,0 +1,457 @@
+# Subset of systematics for biasCor sims
+#
+#  ALL SURVEYS:
+#   - 1x split on u-r color instead of logmass
+#   - 1x original dust parameters from 
+#     https://ui.adsabs.harvard.edu/abs/2021ApJ...909...26B   (BS21)
+#
+#  DES-ONLY:
+#   - 1x use shallow HOSTLIB based on Science Verification data (SV)
+#   - 1x shift EFF(HOST_zSpec)-vs-mag by -0.2 mag
+#   - 1x shift EFF(HOST_zSpec)-vs-mag by +0.2 mag
+#
+# % include: Unite_anchors_nominal.yml %
+# % include: Unite_anchors_sys.yml %
+
+#### Change the following PATH options depending on the machine/cluster you are using #####
+#### By default, everything is saved in $PIPPIN_OUTPUT
+# GLOBAL:
+#  OUTPUT:
+#    output_dir: $Unite/PIPPIN_OUTPUT/
+
+SIM:
+  # FOUNDBCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # DESBCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+  #     <<: *batchinfo_40
+
+  # PS1BCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # SDSSBCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+  # HSTBCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+  # PPLOWZ_BCOR_COLORFUDGE:
+  #   IA_P23:
+  #     <<: *pplowz_nominal
+  #     <<: *pplowz_sys_genpdf_colorfudge
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_pplowz
+  #     <<: *batchinfo_40
+
+# BS21
+  # FOUNDBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *found_nominal
+  #     <<: *found_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # DESBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # DES3YRBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *des3yr_nominal
+  #     <<: *des_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des3yr
+  
+  # PS1BCOR_BS21:
+  #   IA_BS21:
+  #     <<: *ps1_nominal
+  #     <<: *ps1_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+  
+  # SDSSBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *sdss_nominal
+  #     <<: *sdss_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+  #     <<: *batchinfo_40
+
+  # SNLSBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *snls_nominal
+  #     <<: *snls_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+  #     <<: *batchinfo_40
+
+  # HSTBCOR_BS21:
+  #   IA_BS21:
+  #     <<: *hst_nominal
+  #     <<: *hst_sys_genpdf_bs21
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+  #     <<: *batchinfo_40
+
+# - - - - - 
+# use shallow hostlib based on few nights from SV
+
+  # DESBCOR_SVA:
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_sva
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+
+  # DESBCOR_EFF_ZSPEC1:  # was called P23_pt10 ??
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_eff_zspec1
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # DESBCOR_EFF_ZSPEC2: 
+  #   IA_P23:
+  #     <<: *desia_nominal
+  #     <<: *des_sys_eff_zspec2
+  #     <<: *s3_unite_sim
+  #   GLOBAL:
+  #     <<: *bcorsim_size3
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_des
+
+  # SNLSBCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *snls_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+
+  # SNLSBCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *snls_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_snls
+
+  # FOUNDBCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *found_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # FOUNDBCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *found_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_found
+  #     <<: *batchinfo_40
+
+  # DES3YRBCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *des3yr_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *cosmology
+  #     <<: *bcorsim_size2
+  #     <<: *sim_bcor_override_des3yr
+
+  # DES3YRBCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *des3yr_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *cosmology
+  #     <<: *bcorsim_size2
+  #     <<: *sim_bcor_override_des3yr
+
+  # PS1BCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *ps1_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # PS1BCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *ps1_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_ps1
+  #     <<: *batchinfo_40
+
+  # SDSSBCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *sdss_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+
+  # SDSSBCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *sdss_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_sdss
+
+  # HSTBCOR_EFF_ZSPEC1:
+  #   IA:
+  #     <<: *hst_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+
+  # HSTBCOR_EFF_ZSPEC2:
+  #   IA:
+  #     <<: *hst_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_hst
+
+  # PPLOWZ_BCOR_EFF_ZSPEC1: # CFA1, CFA2, CFA3, CFA4 & CSP
+  #   IA:
+  #     <<: *pplowz_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: 0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_pplowz
+
+  # PPLOWZ_BCOR_EFF_ZSPEC2: # CFA1, CFA2, CFA3, CFA4 & CSP
+  #   IA:
+  #     <<: *pplowz_nominal
+  #     <<: *s3_unite_sim
+  #     SEARCHEFF_SPEC_MAGSHIFT: -0.2
+  #   GLOBAL:
+  #     <<: *bcorsim_size2
+  #     <<: *cosmology
+  #     <<: *sim_bcor_override_pplowz
+
+
+
+# ====================================
+
+LCFIT:
+
+#~~~~~~~~~~~ DES ~~~~~~~~~~~# 
+
+  # D3:
+  #   <<: *desia_lcfit
+  #   MASK: DES
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_100
+  #     BATCH_MEM: 8GB
+
+  # F3:
+  #   <<: *found_lcfit
+  #   MASK: FOUND
+  #   SNLCINP:
+  #     <<: *snlcinp_override_found
+  #   FITINP:
+  #     <<: *fitinp_override_found
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_20
+
+# # # #~~~~~~~~~~~ Pantheon+ ~~~~~~~~~~~#
+
+  # D33:
+  #   <<: *des3yr_lcfit
+  #   MASK: DES3YR
+  #   SNLCINP:
+  #     <<: *snlcinp_override_des3yr
+  #   FITINP:
+  #     <<: *fitinp_override_des
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_40
+  #     BATCH_MEM: 8GB
+
+  # P3:
+  #   <<: *ps1_lcfit
+  #   MASK: PS1
+  #   SNLCINP:
+  #     <<: *snlcinp_override_ps1sim
+  #   FITINP:
+  #     <<: *fitinp_override_ps1
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # SN3:
+  #   <<: *snls_lcfit
+  #   MASK: SNLS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_snlssim
+  #   FITINP:
+  #     <<: *fitinp_override_snls
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # SD3:
+  #   <<: *sdss_lcfit
+  #   MASK: SDSS
+  #   SNLCINP:
+  #     <<: *snlcinp_override_sdsssim
+  #   FITINP:
+  #     <<: *fitinp_override_sdss
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_30
+  #     BATCH_MEM: 8GB
+
+  # H3:
+  #   <<: *hst_lcfit
+  #   MASK: HST
+  #   SNLCINP:
+  #     <<: *snlcinp_override_hst
+  #   FITINP:
+  #     <<: *fitinp_override_hst
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_20
+
+  # PPL3:
+  #   <<: *pplowz_lcfit 
+  #   MASK: PPLOWZ
+  #   SNLCINP:
+  #     <<: *snlcinp_override_pplowz
+  #   FITINP:
+  #     <<: *fitinp_override_pplowz
+  #     <<: *s3_unite_fit
+  #   OPTS:
+  #     <<: *batchinfo_50
+
+# === END:

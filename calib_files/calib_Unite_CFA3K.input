@@ -1,0 +1,19 @@
+SN_SED:       Hsiao07.dat
+BD17_SED:     bd_17d4708_stisnic_007.dat
+
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+
+FILTPATH: $Unite/SALT3/filters/CFA3_native
+
+#                                          m_BD17 + Unite
+SURVEY: CFA3K, CFA3
+FILTER: CFA3K-U   KC_U_modtran.dat    9.724
+FILTER: CFA3K-B   KC_B_modtran.dat+70    9.88000-0.0197
+FILTER: CFA3K-V   KC_V_modtran.dat       9.47200-0.0075
+FILTER: CFA3K-r   KC_r_modtran.dat       9.35200+0.0070
+FILTER: CFA3K-i   KC_i_modtran.dat       9.25400+0.0032
+
+LAMBDA_RANGE: 2100 12500  # for SN templates
+
+OUTFILE: calib_Unite_CFA3K.fits

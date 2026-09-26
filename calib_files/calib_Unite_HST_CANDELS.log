@@ -1,0 +1,189 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_HST_CANDELS.input 
+
+	 Found MAGSYSTEM 'AB' with offset =  -48.600 (INDX=2->2)
+	 Could not find default /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ZPOFF.DAT => no ZP offsets. 
+    ( 1) ACS_WFC_F435W-B  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F435W.dat 
+    ( 2) ACS_WFC_F475W-G  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F475W.dat 
+    ( 3) ACS_WFC_F606W-V  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F606W.dat 
+    ( 4) ACS_WFC_F625W-R  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F625W.dat 
+    ( 5) ACS_WFC_F775W-X  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F775W.dat 
+    ( 6) ACS_WFC_F814W-I  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F814W.dat 
+    ( 7) ACS_WFC_F850LP-Z  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F850LP.dat 
+    ( 8) WFC3_UVIS_F225W-S  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F225W.dat 
+    ( 9) WFC3_UVIS_F275W-T  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F275W.dat 
+    (10) WFC3_UVIS_F336W-U  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F336W.dat 
+    (11) WFC3_UVIS_F390W-C  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F390W.dat 
+    (12) WFC3_UVIS_F350LP-W  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F350LP.dat 
+    (13) WFC3_IR_F105W-Y  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F105W.dat 
+    (14) WFC3_IR_F110W-M  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F110W.dat 
+    (15) WFC3_IR_F125W-J  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F125W.dat 
+    (16) WFC3_IR_F140W-N  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F140W.dat 
+    (17) WFC3_IR_F160W-H  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F160W.dat 
+    (18) WFC3_IR_F098M-L  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F098M.dat 
+    (19) WFC3_IR_F127M-O  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F127M.dat 
+    (20) WFC3_IR_F139M-P  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F139M.dat 
+    (21) WFC3_IR_F153M-Q  COUNT-flux => /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F153M.dat 
+	 NPRIMARY:          2 
+	 SN Ia templates:   Hsiao07.extrap.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from    300 to  40000 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_HST_CANDELS.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F435W.dat 
+	 Filter-01 ACS_WFC_F435W-B : 1520 values from  2949 to 10544 A, <lam>= 4329 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F475W.dat 
+	 Filter-02 ACS_WFC_F475W-G : 1418 values from  3460 to 10545 A, <lam>= 4766 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F606W.dat 
+	 Filter-03 ACS_WFC_F606W-V : 1520 values from  2950 to 10545 A, <lam>= 5960 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F625W.dat 
+	 Filter-04 ACS_WFC_F625W-R : 1510 values from  2950 to 10495 A, <lam>= 6325 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F775W.dat 
+	 Filter-05 ACS_WFC_F775W-X : 1314 values from  3950 to 10515 A, <lam>= 7705 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F814W.dat 
+	 Filter-06 ACS_WFC_F814W-I : 1340 values from  3950 to 10645 A, <lam>= 8084 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/ACS_WFC_F850LP.dat 
+	 Filter-07 ACS_WFC_F850LP-Z : 1405 values from  3950 to 10970 A, <lam>= 9049 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F225W.dat 
+	 Filter-08 WFC3_UVIS_F225W-S : 1823 values from  1939 to 11049 A, <lam>= 2364 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F275W.dat 
+	 Filter-09 WFC3_UVIS_F275W-T : 1821 values from  1949 to 11049 A, <lam>= 2709 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F336W.dat 
+	 Filter-10 WFC3_UVIS_F336W-U : 189 values from  2949 to  3889 A, <lam>= 3359 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F390W.dat 
+	 Filter-11 WFC3_UVIS_F390W-C : 1823 values from  1939 to 11049 A, <lam>= 3932 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_UVIS_F350LP.dat 
+	 Filter-12 WFC3_UVIS_F350LP-W : 1823 values from  1939 to 11049 A, <lam>= 6076 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F105W.dat 
+	 Filter-13 WFC3_IR_F105W-Y : 720 values from  8704 to 12299 A, <lam>=10584 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F110W.dat 
+	 Filter-14 WFC3_IR_F110W-M : 2021 values from  7949 to 18049 A, <lam>=11624 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F125W.dat 
+	 Filter-15 WFC3_IR_F125W-J : 740 values from 10604 to 14299 A, <lam>=12516 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F140W.dat 
+	 Filter-16 WFC3_IR_F140W-N : 940 values from 11704 to 16399 A, <lam>=13970 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F160W.dat 
+	 Filter-17 WFC3_IR_F160W-H : 696 values from 13674 to 17149 A, <lam>=15392 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F098M.dat 
+	 Filter-18 WFC3_IR_F098M-L : 2021 values from  7950 to 18050 A, <lam>= 9873 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F127M.dat 
+	 Filter-19 WFC3_IR_F127M-O : 2021 values from  7950 to 18050 A, <lam>=12742 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F139M.dat 
+	 Filter-20 WFC3_IR_F139M-P : 2021 values from  7950 to 18050 A, <lam>=13843 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/filters/PS1/Pantheon/HST/HST_Candles/WFC3_IR_F153M.dat 
+	 Filter-21 WFC3_IR_F153M-Q : 2021 values from  7950 to 18050 A, <lam>=15334 
+
+ Global wave range of all filters: 1939 to 18050 A 
+ Final wavelength storage range: 1939 to 18050 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.extrap.dat 
+  Finished reading Hsiao07.extrap.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 2471 lambda bins with binsize = 10.00 A . 
+  Spectra stored between    300 and  25000 A . 
+
+
+  ***** READ PRIMARY AB SED (INDX=2) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/flatnu.dat 
+   Read 3552 lambda bins from 1000 to 18047 A  
+   Re-bin AB to uniform (10 A) lambda bins from 1940 to 18050 A
+	 Flam(AB,LAM=1940.0) = 2.892295e-08 
+
+ ***** Compute NULL flux and ZP in each filter ***** 
+
+ ***** Compute AB flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        NULL       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+  ----------------------------------------------------------------- 
+                                            syn                    
+                                flux        AB       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+     ACS_WFC_F435W-B (    AB)   4.052e+05   0.0000   0.0000   0.0000  
+     ACS_WFC_F475W-G (    AB)   5.863e+05   0.0000   0.0000   0.0000  
+     ACS_WFC_F606W-V (    AB)   8.729e+05   0.0000   0.0000   0.0000  
+     ACS_WFC_F625W-R (    AB)   5.095e+05   0.0000   0.0000   0.0000  
+     ACS_WFC_F775W-X (    AB)   4.079e+05   0.0000   0.0000   0.0000  
+     ACS_WFC_F814W-I (    AB)   5.270e+05   0.0000   0.0000   0.0000  
+    ACS_WFC_F850LP-Z (    AB)   1.912e+05   0.0000   0.0000   0.0000  
+   WFC3_UVIS_F225W-S (    AB)   1.135e+05   0.0000   0.0000   0.0000  
+   WFC3_UVIS_F275W-T (    AB)   1.062e+05   0.0000   0.0000   0.0000  
+   WFC3_UVIS_F336W-U (    AB)   1.645e+05   0.0000   0.0000   0.0000  
+   WFC3_UVIS_F390W-C (    AB)   3.150e+05   0.0000   0.0000   0.0000  
+  WFC3_UVIS_F350LP-W (    AB)   1.328e+06   0.0000   0.0000   0.0000  
+     WFC3_IR_F105W-Y (    AB)   7.124e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F110W-M (    AB)   1.187e+06  -0.0000   0.0000   0.0000  
+     WFC3_IR_F125W-J (    AB)   6.973e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F140W-N (    AB)   8.516e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F160W-H (    AB)   5.330e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F098M-L (    AB)   4.154e+05   0.0000   0.0000   0.0000  
+     WFC3_IR_F127M-O (    AB)   1.604e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F139M-P (    AB)   1.383e+05  -0.0000   0.0000   0.0000  
+     WFC3_IR_F153M-Q (    AB)   1.343e+05  -0.0000   0.0000   0.0000  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   ACS_WFC_F435W-B      (    AB)  -0.1309    1.0461
+SNMAG:   ACS_WFC_F475W-G      (    AB)  -0.0356    0.7908
+SNMAG:   ACS_WFC_F606W-V      (    AB)   0.1380    0.6199
+SNMAG:   ACS_WFC_F625W-R      (    AB)   0.1617    0.6659
+SNMAG:   ACS_WFC_F775W-X      (    AB)   0.7474    0.7241
+SNMAG:   ACS_WFC_F814W-I      (    AB)   0.7225    0.5829
+SNMAG:   ACS_WFC_F850LP-Z     (    AB)   0.6834    0.3901
+SNMAG:   WFC3_UVIS_F225W-S    (    AB)   3.7556    2.0973
+SNMAG:   WFC3_UVIS_F275W-T    (    AB)   2.2917    2.0963
+SNMAG:   WFC3_UVIS_F336W-U    (    AB)   0.6184    1.9151
+SNMAG:   WFC3_UVIS_F390W-C    (    AB)   0.0031    1.2835
+SNMAG:   WFC3_UVIS_F350LP-W   (    AB)   0.1675    0.7998
+SNMAG:   WFC3_IR_F105W-Y      (    AB)   1.0125    0.7791
+SNMAG:   WFC3_IR_F110W-M      (    AB)   1.0894    0.9997
+SNMAG:   WFC3_IR_F125W-J      (    AB)   1.1777    1.5830
+SNMAG:   WFC3_IR_F140W-N      (    AB)   1.4249    1.3636
+SNMAG:   WFC3_IR_F160W-H      (    AB)   1.7099    0.7893
+SNMAG:   WFC3_IR_F098M-L      (    AB)   0.9537    0.5173
+SNMAG:   WFC3_IR_F127M-O      (    AB)   1.1442    1.6853
+SNMAG:   WFC3_IR_F139M-P      (    AB)   1.4637    1.6049
+SNMAG:   WFC3_IR_F153M-Q      (    AB)   1.7183    0.5631
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_HST_CANDELS.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

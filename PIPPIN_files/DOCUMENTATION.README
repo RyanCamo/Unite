@@ -1,0 +1,39 @@
+# Jan 2024: M Vincenzi
+# Jun 2025: R Camilleri - updated for Unite
+
+Before submitting or modifying pippin jobs, it is recommended to rename 
+the "Unite_rerun*" inputs to  "Unite_[rename]*" using provided script,
+    rename_pippin_inputs_unite.py --name_replace [rename]
+This script will rename the files in a separate subdir, and also rename 
+the relevant include files listed at the top of each yml file. To make 
+global changes such as CALIB_FILE (aka KCOR_FILE) or SALT model, update 
+the "*_OVERRIDE" alias keys in Unite_rerun_anchors_nominal.yml.
+
+!!! Note: In addition to the default SNANA environment variables, we have defined: '$Unite' that should point to this directory.
+!!! While we have taken care to remove other environment variables, there may be some lingering.
+
+Without any modifications to the pippin inputs, these are the pippin 
+commands to reproduce the Unite analysis:
+
+  - pippin.sh Unite_rerun_bcor_nominal.yml  >& out_bcor_nominal.log &  # nominal BCOR and nonIa for classifier training
+  - pippin.sh Unite_rerun_bcor_sys1.yml     >& out_bcor_sys1.log &     # simBCOR systematics (optional)
+  - pippin.sh Unite_rerun_bcor_sys2.yml     >& out_bcor_sys2.log &     # simBCOR systematics (optional)
+  - pippin.sh Unite_rerun_sim_nominal.yml   >& out_sim_nominal.log &   # generate 25 sim-data samples
+
+  - pippin.sh Unite_rerun_analysis.yml      >& out_analysis.log &      # full cosmology analysis on data and sim data sets
+
+The three 'bcor' (bias corr sim) jobs and the 'sim_nominal' can be run in parallel, 
+but for a single user it is more practical to run each pippin job serially. Four 
+users, however, can each submit a single pippin job simultaneously. The pippin-analysis
+job cannot be submitted until the previous four have completed.
+
+The two Unite_rerun_anchors*.yml files are not pippin-input files, but they define 
+aliases to avoid duplicate definitions in the pippin input files; these anchor 
+files are included at the top of the pippin-input files above. 
+
+CHECK-LIST:
+- run rename_pippin_inputs_Unite.py to produce renamed set of pippin inputs
+- sbatch templates in Unite_rerun_anchors_nominal.yml
+- $PIPPIN_OUTPUT is defined and exists
+   (or manually set output_dir key; default is $PIPPIN_OUTPUT)
+- SNANA, PIPPIN, and relevant classifiers are installed

@@ -1,0 +1,40 @@
+# specify spectral template for supernova
+SN_SED: Hsiao07.dat
+
+# specify primary spectrum
+BD17_SED: $SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat
+
+
+# specify filters :
+MAGSYSTEM: BD17
+FILTSYSTEM: COUNT   ("ENERGY" => Trans -> Trans/lambda)
+FILTPATH: $Unite/SALT3/filters/KAIT_2018
+SURVEY: KAIT
+
+FILTER: KAIT3_B-A   B_kait3.txt   9.882+0.0066 
+FILTER: KAIT3_V-B   V_kait3.txt   9.478+0.0287
+FILTER: KAIT3_R-C   R_kait3_cut.txt   9.185+0.0341
+FILTER: KAIT3_I-D   I_kait3.txt   8.845+0.0216
+
+FILTER: nickel1_B-I   B_nickel1.txt   9.866+0.0016
+FILTER: nickel1_V-J   V_nickel1.txt   9.487+0.0269 
+FILTER: nickel1_R-K   R_nickel1.txt   9.193+0.0226 
+FILTER: nickel1_I-L   I_nickel1.txt   8.819+0.0094
+
+FILTER: KAIT4_B-E   B_kait4.txt	   9.848+0.0039 
+FILTER: KAIT4_V-F   V_kait4.txt	   9.487+0.0242 
+FILTER: KAIT4_R-G   R_kait4.txt	   9.198+0.0176
+FILTER: KAIT4_I-H   I_kait4.txt	   8.855+0.0067 
+
+FILTER: nickel2_B-M   B_nickel2.txt   9.927-0.0509
+FILTER: nickel2_V-N   V_nickel2.txt   9.500+0.0249
+FILTER: nickel2_R-O   R_nickel2.txt   9.193+0.0142
+FILTER: nickel2_I-P   I_nickel2.txt   8.819+0.0289
+
+# define lambda range for SN templates; 
+# template lambda binning is used internally
+LAMBDA_RANGE: 2100 13450
+
+# define output file for kcor grid
+
+OUTFILE: calib_Unite_LOSS2.fits

@@ -1,0 +1,17 @@
+SN_SED:       Hsiao07.dat
+BD17_SED:     $SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat
+LAMBDA_RANGE: 2100 12500 
+
+MAGSYSTEM:   BD17
+FILTSYSTEM:  COUNT
+FILTPATH:    $SNDATA_ROOT/filters/PS1/Pantheon/SNLS3-Landolt
+SURVEY: CFA2
+FILTER:  Bessell-U          sux-shifted.dat_5A  9.72400
+FILTER:  Bessell-B          sb-shifted.dat_5A  9.90700+0.0 
+FILTER:  Bessell-V          sv-shifted.dat_5A  9.46400+0.0 
+FILTER:  Bessell-R          sr-shifted.dat_5A  9.16600+0.0 
+FILTER:  Bessell-I          si-shifted.dat_5A  8.84600+0.0 
+
+OUTFILE:      calib_Unite_CFA2.fits
+
+# end

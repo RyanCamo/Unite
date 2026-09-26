@@ -1,0 +1,40 @@
+SURVEY:   KAIT
+SNID:     2009hp
+IAUC:     2009hp
+SNTYPE:   1
+RA:       44.599830  # deg
+DEC:      6.593080  # deg
+FILTERS:  ABCDEFGHIJKLMNOP
+FAKE:     0  # data 
+MWEBV:    0.1979 +- 0.0099  # MW E(B-V) 
+PEAKMJD:  55047.199     # estimate for LC fit codes
+
+REDSHIFT_HELIO:   0.021007 +- 0.000101  # Helio 
+REDSHIFT_FINAL:   0.020307 +- 0.000101  # CMB (no VPEC corr) 
+VPEC:               119.67 +- 250.00      # v_pec correction
+
+HOSTGAL_NMATCH:      1  
+HOSTGAL_NMATCH2:     1  
+HOSTGAL_OBJID:       0     
+HOSTGAL_FLAG:        0  
+HOSTGAL_CONFUSION:  -99.000  
+HOSTGAL_LOGMASS:     11.017 +- 0.002   # log10(Mgal/Msolar)
+HOSTGAL_LOGsSFR:     -4.245e+01 +- 0.000e+00  # specific SFR
+
+
+
+# ============================================ 
+# TEXT LIGHT CURVE OUTPUT: 
+#
+NOBS: 7 
+NVAR: 7 
+VARLIST: MJD BAND FIELD FLUXCAL FLUXCALERR MAG MAGERR 
+OBS:  55047.2000  nickel2_B-M  VOID  7.86321e+03  2.7521e+02  17.761  0.038
+OBS:  55068.2000  nickel2_B-M  VOID  9.57635e+02  2.6372e+02  20.047  0.299
+OBS:  55047.2000  nickel2_V-N  VOID  1.42561e+04  4.2017e+02  17.115  0.032
+OBS:  55068.2000  nickel2_V-N  VOID  3.30522e+03  1.5221e+02  18.702  0.050
+OBS:  55047.2000  nickel2_R-O  VOID  1.56603e+04  2.1635e+02  17.013  0.015
+OBS:  55068.2000  nickel2_R-O  VOID  5.75970e+03  1.4854e+02  18.099  0.028
+OBS:  55047.2000  nickel2_I-P  VOID  1.50522e+04  4.5750e+02  17.056  0.033
+END_PHOTOMETRY: 
+

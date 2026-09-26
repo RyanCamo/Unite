@@ -1,0 +1,24 @@
+SN_SED: Hsiao07.dat
+AB_SED: flatnu.dat
+BD17_SED:     bd_17d4708_stisnic_007.dat
+
+MAGSYSTEM:  AB
+FILTSYSTEM: COUNT
+FILTPATH: $Unite/SALT3/filters/SDSS_Doi2010_CCDAVG/
+
+SURVEY: SDSS
+FILTER: SDSS-u u.dat     0
+FILTER: SDSS-g g.dat+15 -0.005-0.0186
+FILTER: SDSS-r r.dat    +0.006+0.0048
+FILTER: SDSS-i i.dat    +0.007+0.0007
+FILTER: SDSS-z z.dat    +0.007-0.0044
+FILTER: SDSS-U U.dat     0
+FILTER: SDSS-G G.dat    -0.005
+FILTER: SDSS-R R.dat    +0.006
+FILTER: SDSS-I I.dat    +0.007
+FILTER: SDSS-Z Z.dat    +0.007
+
+LAMBDA_RANGE: 2100 12500  # for SN templates
+
+
+OUTFILE: calib_Unite_SDSS.fits

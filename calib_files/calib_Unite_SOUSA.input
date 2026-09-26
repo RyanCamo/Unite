@@ -1,0 +1,19 @@
+#  Here the magsystem is vega
+
+SN_SED:    Hsiao07.dat   # spectral template for SN
+VEGA_SED: $SNDATA_ROOT/standards/alpha_lyr_stis_010.dat
+
+MAGSYSTEM:   VEGA
+FILTSYSTEM:  COUNT
+FILTPATH: $Unite/SALT3/filters/SWIFTNEW
+
+SURVEY: SWIFT
+FILTER: UVOT-U   U_UVOT_rev.txt   0.0
+FILTER: UVOT-B   B_UVOT_rev.txt   0.0-0.0218
+FILTER: UVOT-V   V_UVOT_rev.txt   0.0+0.0301
+
+
+LAMBDA_RANGE: 2100 11300  # for SN templates
+
+OUTFILE: calib_Unite_SOUSA.fits
+

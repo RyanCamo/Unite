@@ -1,0 +1,20 @@
+BD17_SED:     bd_17d4708_stisnic_007.dat
+
+SN_SED: Hsiao07.dat
+MAGSYSTEM:  BD17
+FILTSYSTEM: COUNT
+
+FILTPATH: $Unite/SALT3/filters/PS1_CFA4
+
+SURVEY: CFA4p1
+FILTER: CFA41-U            cfa4_U_p1.dat  9.724
+FILTER: CFA41-B cfa4_B_p1_modtran.dat_weighted 9.88605-0.0228
+FILTER: CFA41-V cfa4_V_p1_modtran.dat_weighted 9.47432-0.0015
+FILTER: CFA41-r cfa4_r_p1_modtran.dat_weighted 9.35252+0.0034
+FILTER: CFA41-i cfa4_i_p1_modtran.dat_weighted 9.25465-0.0019
+
+
+LAMBDA_RANGE: 2100 12500  # for SN templates
+
+
+OUTFILE: calib_Unite_CFA4P1N.fits

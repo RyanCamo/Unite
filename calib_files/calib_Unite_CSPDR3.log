@@ -1,0 +1,152 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_CSPDR3.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//ZPOFF.DAT => no ZP offsets. 
+    ( 1) CSP-u  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//u_tel_ccd_atm_ext_1.2.dat 
+    ( 2) CSP-g  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//g_tel_ccd_atm_ext_1.2.dat 
+    ( 3) CSP-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//r_tel_ccd_atm_ext_1.2.dat 
+    ( 4) CSP-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//i_tel_ccd_atm_ext_1.2.dat 
+    ( 5) CSP-B  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//B_tel_ccd_atm_ext_1.2.dat+50 
+    ( 6) CSP-V  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat+-50 
+    ( 7) CSP-o  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC3009_tel_ccd_atm_ext_1.2.dat 
+    ( 8) CSP-m  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC3014_tel_ccd_atm_ext_1.2.dat 
+    ( 9) CSP-n  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+    (10) CSP-Y  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Y_SWO_TAM_scan_atm.dat 
+    (11) CSP-y  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Y_DUP_TAM_scan_atm.dat 
+    (12) CSP-J  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Jrc1_SWO_TAM_scan_atm.dat 
+    (13) CSP-j  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Jrc2_SWO_TAM_scan_atm.dat 
+    (14) CSP-H  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//H_SWO_TAM_scan_atm.dat 
+    (15) CSP-h  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//H_DUP_TAM_scan_atm.dat 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  20000 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_CSPDR3.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//u_tel_ccd_atm_ext_1.2.dat 
+	 Filter-01      CSP-u :  51 values from  3040 to  4040 A, <lam>= 3629 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//g_tel_ccd_atm_ext_1.2.dat 
+	 Filter-02      CSP-g : 101 values from  3740 to  5740 A, <lam>= 4794 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//r_tel_ccd_atm_ext_1.2.dat 
+	 Filter-03      CSP-r : 186 values from  5340 to  7190 A, <lam>= 6240 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//i_tel_ccd_atm_ext_1.2.dat 
+	 Filter-04      CSP-i :  96 values from  6720 to  8620 A, <lam>= 7631 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//B_tel_ccd_atm_ext_1.2.dat+50 
+	 Filter-05      CSP-B : 112 values from  3530 to  6010 A, <lam>= 4456 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat+-50 
+	 Filter-06      CSP-V :  91 values from  4710 to  6510 A, <lam>= 5339 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC3009_tel_ccd_atm_ext_1.2.dat 
+	 Filter-07      CSP-o : 107 values from  4500 to  6620 A, <lam>= 5422 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC3014_tel_ccd_atm_ext_1.2.dat 
+	 Filter-08      CSP-m :  96 values from  4640 to  6540 A, <lam>= 5388 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//V_LC9844_tel_ccd_atm_ext_1.2.dat 
+	 Filter-09      CSP-n :  91 values from  4760 to  6560 A, <lam>= 5389 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Y_SWO_TAM_scan_atm.dat 
+	 Filter-10      CSP-Y : 812 values from  9000 to 12244 A, <lam>=10389 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Y_DUP_TAM_scan_atm.dat 
+	 Filter-11      CSP-y : 563 values from  9348 to 11596 A, <lam>=10466 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Jrc1_SWO_TAM_scan_atm.dat 
+	 Filter-12      CSP-J : 301 values from 11050 to 14050 A, <lam>=12516 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//Jrc2_SWO_TAM_scan_atm.dat 
+	 Filter-13      CSP-j : 875 values from 10500 to 13996 A, <lam>=12453 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//H_SWO_TAM_scan_atm.dat 
+	 Filter-14      CSP-H : 1212 values from 14000 to 18844 A, <lam>=16277 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/CSP_TAMU//H_DUP_TAM_scan_atm.dat 
+	 Filter-15      CSP-h : 1225 values from 14000 to 18896 A, <lam>=16264 
+
+ Global wave range of all filters: 3040 to 18896 A 
+ Final wavelength storage range: 3040 to 18896 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1791 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  20000 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat 
+   Read 3056 lambda bins from 1710 to 18879 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 3040 to 18900 A
+	 Flam(BD17,LAM=3040.0) = 4.395133e-13 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+               CSP-u (  BD17)   9.887e+00  10.4387  10.5180   0.0793  
+               CSP-g (  BD17)   1.546e+02   9.6194   9.6465   0.0271  
+               CSP-r (  BD17)   1.659e+02   9.3481   9.3494   0.0013  
+               CSP-i (  BD17)   1.303e+02   9.2611   9.2329  -0.0282  
+               CSP-B (  BD17)   6.071e+01   9.7325   9.8904   0.1579  
+               CSP-V (  BD17)   9.588e+01   9.4748   9.4813   0.0065  
+               CSP-o (  BD17)   9.250e+01   9.4586   9.4779   0.0193  
+               CSP-m (  BD17)   9.590e+01   9.4664   9.4948   0.0284  
+               CSP-n (  BD17)   9.595e+01   9.4638   9.4982   0.0344  
+               CSP-Y (  BD17)   1.313e+02   9.2548   8.6320  -0.6228  
+               CSP-y (  BD17)   1.155e+02   9.2557   8.6200  -0.6357  
+               CSP-J (  BD17)   1.430e+02   9.3246   8.4090  -0.9156  
+               CSP-j (  BD17)   1.466e+02   9.3222   8.4180  -0.9042  
+               CSP-H (  BD17)   1.429e+02   9.4650   8.1230  -1.3420  
+               CSP-h (  BD17)   1.417e+02   9.4642   8.1230  -1.3412  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   CSP-u                (  BD17)   0.4160    1.4448
+SNMAG:   CSP-g                (  BD17)  -0.0049    0.7739
+SNMAG:   CSP-r                (  BD17)   0.1299    0.6577
+SNMAG:   CSP-i                (  BD17)   0.7290    0.7319
+SNMAG:   CSP-B                (  BD17)   0.0594    0.9891
+SNMAG:   CSP-V                (  BD17)   0.0622    0.5595
+SNMAG:   CSP-o                (  BD17)   0.0638    0.5600
+SNMAG:   CSP-m                (  BD17)   0.0816    0.5660
+SNMAG:   CSP-n                (  BD17)   0.0783    0.5588
+SNMAG:   CSP-Y                (  BD17)   0.4514    0.6711
+SNMAG:   CSP-y                (  BD17)   0.4560    0.6880
+SNMAG:   CSP-J                (  BD17)   0.2505    1.6756
+SNMAG:   CSP-j                (  BD17)   0.2534    1.6560
+SNMAG:   CSP-H                (  BD17)   0.3448    0.4692
+SNMAG:   CSP-h                (  BD17)   0.3459    0.4738
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_CSPDR3.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 

@@ -1,0 +1,97 @@
+ SNANA_DIR   = /project2/rkessler/PRODUCTS/SNANA/SNANA 
+ SNDATA_ROOT = /project2/rkessler/PRODUCTS/SNDATA_ROOT 
+ --------------------------------------------------------
+  Read user input file: calib_Unite_CFA4P2N.input 
+
+	 Found MAGSYSTEM 'BD17' with offset =  -48.600 (INDX=1->1)
+	 Could not find default /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/ZPOFF.DAT => no ZP offsets. 
+    ( 1) CFA41-B  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p2_modtran.dat_weighted+-20 
+    ( 2) CFA41-V  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p2_modtran.dat_weighted+20 
+    ( 3) CFA41-r  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p2_modtran.dat_weighted+20 
+    ( 4) CFA41-i  COUNT-flux => /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p2_modtran.dat_weighted+20 
+	 NPRIMARY:          1 
+	 SN Ia templates:   Hsiao07.dat 
+	 SN SED Fudge file: NULL 
+	 TREF_EXPLODE =  -19.0 days (rest-frame)
+	 REDSHIFT range from 0.000 to 0.000 
+	 REDSHIFT binsize : 0.000 (NZBIN=1) 
+	 AV range from 0.00 to 0.00 
+	 AV binsize : 0.00  (NAVBIN=1) 
+	 RV = A(V)/E(B-V) : 0.00  
+	 Galactic extinction law: CCM89+ODonell94 
+	 AV option : 2  =>  convolve Kcor * A(lam)  
+	 MW Extinction slope measured at E(B-V)= 0.10, RVMW=0.000 
+	 User SN LAMBDA range from   2100 to  12500 Angstroms 
+	 User SN Trest range from    -30 to    100 days 
+
+  Done reading user input file.
+
+	 OUTFILE: calib_Unite_CFA4P2N.fits  ->  FITS format
+
+  ***** READ FILTER TRANSMISSIONS ***** 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_B_p2_modtran.dat_weighted+-20 
+	 Filter-01    CFA41-B : 222 values from  3560 to  5770 A, <lam>= 4503 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_V_p2_modtran.dat_weighted+20 
+	 Filter-02    CFA41-V : 182 values from  4800 to  6610 A, <lam>= 5487 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_r_p2_modtran.dat_weighted+20 
+	 Filter-03    CFA41-r : 234 values from  5220 to  7550 A, <lam>= 6314 
+	 Opened : /project2/rkessler/SURVEYS/DES/USERS/ryancamo/RyanCamosRepo/midway/PPDES/Unite/SALT3/filters/PS1_CFA4/cfa4_i_p2_modtran.dat_weighted+20 
+	 Filter-04    CFA41-i : 238 values from  6320 to  8690 A, <lam>= 7674 
+
+ Global wave range of all filters: 3560 to 8690 A 
+ Final wavelength storage range: 3560 to 8690 A 
+
+
+  ***** READ Supernova SED TEMPLATES ***** 
+  Read  K-cor  SED  from : 
+    /project2/rkessler/PRODUCTS/SNDATA_ROOT/snsed/Hsiao07.dat 
+  Finished reading Hsiao07.dat 
+  Found 106 epochs from day -20.0 to 85.0 . 
+  Each epoch has 1041 lambda bins with binsize = 10.00 A . 
+  Spectra stored between   2100 and  12500 A . 
+
+
+  ***** READ PRIMARY BD17 SED (INDX=1) ***** 
+	 Opened : /project2/rkessler/PRODUCTS/SNDATA_ROOT/standards/bd_17d4708_stisnic_007.dat 
+   Read 2524 lambda bins from 1710 to 8709 A  
+   Re-bin BD17 to uniform (10 A) lambda bins from 3560 to 8690 A
+	 Flam(BD17,LAM=3560.0) = 5.270377e-13 
+
+ ***** Compute BD17 flux and ZP in each filter ***** 
+                                            syn                    
+                                flux        BD17       system   final  
+         filter      (system) (Nph/s/cm^2)  mag       ZPoff     ZP    
+  ------------------------------------------------------------------ 
+             CFA41-B (  BD17)   9.101e+01   9.7042   9.8756   0.1715  
+             CFA41-V (  BD17)   1.755e+02   9.4481   9.4881   0.0400  
+             CFA41-r (  BD17)   2.009e+02   9.3424   9.3739   0.0315  
+             CFA41-i (  BD17)   1.658e+02   9.2605   9.2660   0.0055  
+  ----------------------------------------------------------------- 
+
+ Finished  kcor_ini  
+
+
+ ***** Compute SN magnitude in each filter/epoch ***** 
+
+ 
+                                         Synth MAG   Synth    
+          filter              (system)   at T=0      DM15    
+# ------------------------------------------------------------ 
+SNMAG:   CFA41-B              (  BD17)   0.0670    0.9668
+SNMAG:   CFA41-V              (  BD17)   0.0862    0.5644
+SNMAG:   CFA41-r              (  BD17)   0.1923    0.6604
+SNMAG:   CFA41-i              (  BD17)   0.7529    0.7359
+# ---------------------------------------------------------- 
+
+  ***** START LOOPING for KCOR GRID ***** 
+
+ wr_fits: WRITE CALIB/KCOR TO 'calib_Unite_CFA4P2N.fits' 
+	 wr_fits_HEAD: write header info.
+	 wr_fits_ZPT: write ZPT info 
+	 wr_fits_SNSED: write SN SED 
+	 wr_fits_KCOR: write KCOR tables 
+	 wr_fits_MAGS: write MAG+MWXT tables 
+	 wr_fits_FilterTrans: write filter transmissions. 
+	 wr_fits_PRIMARY: write Primary SED(s) 
+
+ Program stopping gracefully. Bye. 
