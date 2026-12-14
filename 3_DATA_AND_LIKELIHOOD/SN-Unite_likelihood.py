@@ -112,9 +112,12 @@ class UNITESNLikelihood(GaussianLikelihood):
         self.zCMB = data['zHD'][self.ww] 
         self.zHEL = data['zHEL'][self.ww]
         # distance modulus
-        self.mu_obs = data['MU'][self.ww]
+        if self.anchor:
+            self.mu_obs = data['mb_corr'][self.ww]
+        else: 
+            self.mu_obs = data['MU'][self.ww]
 
-        self.mu_obs_err = data['MUERR'][self.ww]
+        self.mu_obs_err = data['MUERR'][self.ww] # not used.
 
         # Return this to the parent class, which will use it
         # when working out the likelihood
